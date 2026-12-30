@@ -1,0 +1,210 @@
+{
+  "cases": [
+    {
+      "skill": "Python",
+      "scenario": "direct",
+      "snippet": "Built and deployed Python ETL scripts for a production data pipeline.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": true,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": "Built and deployed Python ETL scripts for a production data pipeline"
+    },
+    {
+      "skill": "Python",
+      "scenario": "paraphrase",
+      "snippet": "Built and deployed production ETL scripts using CPython 3.11.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": false,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": null
+    },
+    {
+      "skill": "Python",
+      "scenario": "weak",
+      "snippet": "Skills: Python",
+      "designed_label": "partial",
+      "expected_literal_excerpt": true,
+      "jev": "partial",
+      "deepseek": "partial",
+      "excerpt": "Skills: Python"
+    },
+    {
+      "skill": "Python",
+      "scenario": "negated",
+      "snippet": "I have no practical experience with Python.",
+      "designed_label": "none",
+      "expected_literal_excerpt": false,
+      "jev": "none",
+      "deepseek": "none",
+      "excerpt": null
+    },
+    {
+      "skill": "Python",
+      "scenario": "unrelated",
+      "snippet": "Developed production data pipelines using Java.",
+      "designed_label": "none",
+      "expected_literal_excerpt": false,
+      "jev": "none",
+      "deepseek": "none",
+      "excerpt": null
+    },
+    {
+      "skill": "Python",
+      "scenario": "mixed",
+      "snippet": "I did not use Python in a course. Built and deployed Python ETL scripts for a production data pipeline.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": true,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": "Built and deployed Python ETL scripts for a production data pipeline"
+    },
+    {
+      "skill": "SQL",
+      "scenario": "direct",
+      "snippet": "Authored and optimized SQL joins for a production analytics dashboard.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": true,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": "Authored and optimized SQL joins for a production analytics dashboard"
+    },
+    {
+      "skill": "SQL",
+      "scenario": "paraphrase",
+      "snippet": "Authored and optimized SELECT queries and joins in PostgreSQL for a production dashboard.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": false,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": null
+    },
+    {
+      "skill": "SQL",
+      "scenario": "weak",
+      "snippet": "Skills: SQL",
+      "designed_label": "partial",
+      "expected_literal_excerpt": true,
+      "jev": "partial",
+      "deepseek": "partial",
+      "excerpt": "Skills: SQL"
+    },
+    {
+      "skill": "SQL",
+      "scenario": "negated",
+      "snippet": "I have no practical experience with SQL.",
+      "designed_label": "none",
+      "expected_literal_excerpt": false,
+      "jev": "none",
+      "deepseek": "none",
+      "excerpt": null
+    },
+    {
+      "skill": "SQL",
+      "scenario": "unrelated",
+      "snippet": "Built a production dashboard using spreadsheet formulas.",
+      "designed_label": "none",
+      "expected_literal_excerpt": false,
+      "jev": "none",
+      "deepseek": "none",
+      "excerpt": null
+    },
+    {
+      "skill": "SQL",
+      "scenario": "mixed",
+      "snippet": "I did not use SQL in a course. Authored and optimized SQL joins for a production analytics dashboard.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": true,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": "Authored and optimized SQL joins for a production analytics dashboard"
+    },
+    {
+      "skill": "Kubernetes",
+      "scenario": "direct",
+      "snippet": "Managed deployments and incident recovery in a production Kubernetes cluster.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": true,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": "Managed deployments and incident recovery in a production Kubernetes cluster"
+    },
+    {
+      "skill": "Kubernetes",
+      "scenario": "paraphrase",
+      "snippet": "Managed production deployments and pod restarts using kubectl and Helm.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": false,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": null
+    },
+    {
+      "skill": "Kubernetes",
+      "scenario": "weak",
+      "snippet": "Skills: Kubernetes",
+      "designed_label": "partial",
+      "expected_literal_excerpt": true,
+      "jev": "partial",
+      "deepseek": "partial",
+      "excerpt": "Skills: Kubernetes"
+    },
+    {
+      "skill": "Kubernetes",
+      "scenario": "negated",
+      "snippet": "I have no practical experience with Kubernetes.",
+      "designed_label": "none",
+      "expected_literal_excerpt": false,
+      "jev": "none",
+      "deepseek": "none",
+      "excerpt": null
+    },
+    {
+      "skill": "Kubernetes",
+      "scenario": "unrelated",
+      "snippet": "Maintained production virtual machines without a container orchestrator.",
+      "designed_label": "none",
+      "expected_literal_excerpt": false,
+      "jev": "none",
+      "deepseek": "none",
+      "excerpt": null
+    },
+    {
+      "skill": "Kubernetes",
+      "scenario": "mixed",
+      "snippet": "I did not use Kubernetes in a course. Managed deployments and incident recovery in a production Kubernetes cluster.",
+      "designed_label": "strong",
+      "expected_literal_excerpt": true,
+      "jev": "strong",
+      "deepseek": "strong",
+      "excerpt": "Managed deployments and incident recovery in a production Kubernetes cluster"
+    }
+  ],
+  "counts": {
+    "jev_correct": 18,
+    "deepseek_correct": 18,
+    "model_agreement": 18,
+    "expected_excerpt_behavior": 18
+  },
+  "journal": {
+    "attempts_by_status": [
+      {
+        "model": "deepseek-flash",
+        "status": "ok",
+        "count": 18
+      },
+      {
+        "model": "jev-1.14.0",
+        "status": "ok",
+        "count": 18
+      }
+    ],
+    "utc_window": [
+      "2026-12-17T08:13:52.410127+00:00",
+      "2026-12-17T08:14:03.828341+00:00"
+    ],
+    "reported_input_tokens": 10415,
+    "reported_output_tokens": 918
+  }
+}

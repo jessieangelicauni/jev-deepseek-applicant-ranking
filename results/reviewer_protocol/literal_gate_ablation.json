@@ -1,0 +1,52 @@
+{
+  "ai-automation-specialist": {
+    "literal_only": 3,
+    "literal_or_nomic": 21,
+    "screened": 100
+  },
+  "analytics-engineer": {
+    "literal_only": 4,
+    "literal_or_nomic": 14,
+    "screened": 100
+  },
+  "cloud-engineer": {
+    "literal_only": 5,
+    "literal_or_nomic": 10,
+    "screened": 100
+  },
+  "data-analyst": {
+    "literal_only": 1,
+    "literal_or_nomic": 10,
+    "screened": 100
+  },
+  "data-engineer": {
+    "literal_only": 15,
+    "literal_or_nomic": 56,
+    "screened": 100
+  },
+  "data-scientist": {
+    "literal_only": 1,
+    "literal_or_nomic": 27,
+    "screened": 100
+  },
+  "devops-engineer": {
+    "literal_only": 15,
+    "literal_or_nomic": 22,
+    "screened": 100
+  },
+  "full-stack-ai-engineer": {
+    "literal_only": 1,
+    "literal_or_nomic": 26,
+    "screened": 100
+  },
+  "ml-engineer": {
+    "literal_only": 3,
+    "literal_or_nomic": 28,
+    "screened": 100
+  },
+  "systems-infrastructure-engineer": {
+    "literal_only": 3,
+    "literal_or_nomic": 17,
+    "screened": 100
+  }
+}

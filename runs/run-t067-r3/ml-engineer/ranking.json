@@ -1,0 +1,7061 @@
+{
+  "job_profile_id": "ml-engineer",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "daniel-adif-nugroho",
+      "final_score": 0.5877631578947369,
+      "criterion_score": 0.5752631578947369,
+      "profile": {
+        "strong": 0.5268421052631579,
+        "partial": 0.0968421052631579,
+        "none": 0.3763157894736842
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8250000000000001,
+          "probabilities": {
+            "strong": 0.79,
+            "partial": 0.07,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.865,
+          "probabilities": {
+            "strong": 0.74,
+            "partial": 0.25,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.315,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.63,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.75,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.32,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9500000000000001,
+          "probabilities": {
+            "strong": 0.91,
+            "partial": 0.08,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.985,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.03,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.02,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.03,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.02,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.985,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.03,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.955,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.01,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.10500000000000001,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.05,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.175,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.29,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.0,
+            "none": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00214",
+      "final_score": 0.5664473684210527,
+      "criterion_score": 0.5789473684210527,
+      "profile": {
+        "strong": 0.5273684210526316,
+        "partial": 0.1031578947368421,
+        "none": 0.3694736842105263
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.32999999999999996,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.18,
+            "none": 0.58
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9450000000000001,
+          "probabilities": {
+            "strong": 0.9,
+            "partial": 0.09,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.295,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.59,
+            "none": 0.41
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.02,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.65,
+            "partial": 0.22,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9049999999999999,
+          "probabilities": {
+            "strong": 0.83,
+            "partial": 0.15,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.725,
+          "probabilities": {
+            "strong": 0.61,
+            "partial": 0.23,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.02,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.86,
+          "probabilities": {
+            "strong": 0.73,
+            "partial": 0.26,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.05,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.13,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.905,
+          "probabilities": {
+            "strong": 0.9,
+            "partial": 0.01,
+            "none": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00272",
+      "final_score": 0.5305731116494162,
+      "criterion_score": 0.5213157894736841,
+      "profile": {
+        "strong": 0.4784210526315789,
+        "partial": 0.08578947368421053,
+        "none": 0.4357894736842105
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.67,
+            "partial": 0.18,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9400000000000001,
+          "probabilities": {
+            "strong": 0.89,
+            "partial": 0.1,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.285,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.57,
+            "none": 0.43
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.5449999999999999,
+          "probabilities": {
+            "strong": 0.48,
+            "partial": 0.13,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.71,
+          "probabilities": {
+            "strong": 0.64,
+            "partial": 0.14,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.05,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.02,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.01,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8250000000000001,
+          "probabilities": {
+            "strong": 0.66,
+            "partial": 0.33,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.86,
+          "probabilities": {
+            "strong": 0.85,
+            "partial": 0.02,
+            "none": 0.13
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00284",
+      "final_score": 0.49302631578947376,
+      "criterion_score": 0.48052631578947375,
+      "profile": {
+        "strong": 0.41157894736842104,
+        "partial": 0.13789473684210526,
+        "none": 0.4505263157894737
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.755,
+          "probabilities": {
+            "strong": 0.71,
+            "partial": 0.09,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.94,
+            "partial": 0.06,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.71,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.36,
+            "partial": 0.15,
+            "none": 0.49
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.835,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.13,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.72,
+          "probabilities": {
+            "strong": 0.57,
+            "partial": 0.3,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.26,
+            "partial": 0.48,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.23,
+            "partial": 0.63,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.965,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.01,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06999999999999999,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.02,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.955,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.01,
+            "none": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00270",
+      "final_score": 0.4875,
+      "criterion_score": 0.5,
+      "profile": {
+        "strong": 0.43052631578947365,
+        "partial": 0.13894736842105262,
+        "none": 0.43052631578947365
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.41,
+            "partial": 0.22,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.78,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.38,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.23,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.46,
+            "none": 0.54
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.88,
+          "probabilities": {
+            "strong": 0.83,
+            "partial": 0.1,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.44999999999999996,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.42,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.89,
+          "probabilities": {
+            "strong": 0.79,
+            "partial": 0.2,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.795,
+          "probabilities": {
+            "strong": 0.63,
+            "partial": 0.33,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17500000000000002,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.07,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7849999999999999,
+          "probabilities": {
+            "strong": 0.58,
+            "partial": 0.41,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.01,
+            "none": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00205",
+      "final_score": 0.4726315789473684,
+      "criterion_score": 0.46868421052631576,
+      "profile": {
+        "strong": 0.3889473684210526,
+        "partial": 0.1594736842105263,
+        "none": 0.4515789473684211
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.43,
+            "partial": 0.11,
+            "none": 0.46
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.06,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.26,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.52,
+            "none": 0.48
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8550000000000001,
+          "probabilities": {
+            "strong": 0.81,
+            "partial": 0.09,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7,
+          "probabilities": {
+            "strong": 0.58,
+            "partial": 0.24,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.45,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.855,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.17,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.34,
+          "probabilities": {
+            "strong": 0.32,
+            "partial": 0.04,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.415,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.73,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.77,
+          "probabilities": {
+            "strong": 0.55,
+            "partial": 0.44,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08499999999999999,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.09,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.72,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.04,
+            "none": 0.26
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00218",
+      "final_score": 0.4475328657035351,
+      "criterion_score": 0.4621052631578948,
+      "profile": {
+        "strong": 0.38842105263157894,
+        "partial": 0.14736842105263157,
+        "none": 0.46421052631578946
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.77,
+          "probabilities": {
+            "strong": 0.57,
+            "partial": 0.4,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.315,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.63,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.71,
+          "probabilities": {
+            "strong": 0.63,
+            "partial": 0.16,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.57,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.3,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.31,
+            "partial": 0.44,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.86,
+          "probabilities": {
+            "strong": 0.74,
+            "partial": 0.24,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.10500000000000001,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.01,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9,
+          "probabilities": {
+            "strong": 0.81,
+            "partial": 0.18,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.01,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.855,
+          "probabilities": {
+            "strong": 0.71,
+            "partial": 0.29,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.955,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.01,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.10500000000000001,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.01,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.08,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.01,
+            "none": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00213",
+      "final_score": 0.43950622524052063,
+      "criterion_score": 0.44421052631578944,
+      "profile": {
+        "strong": 0.3889473684210526,
+        "partial": 0.1105263157894737,
+        "none": 0.5005263157894737
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.33,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.12,
+            "none": 0.61
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.935,
+          "probabilities": {
+            "strong": 0.88,
+            "partial": 0.11,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.28,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.02,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.75,
+          "probabilities": {
+            "strong": 0.68,
+            "partial": 0.14,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9400000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.02,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.18,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.77,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.14,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.34500000000000003,
+          "probabilities": {
+            "strong": 0.33,
+            "partial": 0.03,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8949999999999999,
+          "probabilities": {
+            "strong": 0.82,
+            "partial": 0.15,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.75,
+          "probabilities": {
+            "strong": 0.6,
+            "partial": 0.3,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.71,
+          "probabilities": {
+            "strong": 0.46,
+            "partial": 0.5,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.82,
+          "probabilities": {
+            "strong": 0.73,
+            "partial": 0.18,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.02,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7050000000000001,
+          "probabilities": {
+            "strong": 0.68,
+            "partial": 0.05,
+            "none": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00259",
+      "final_score": 0.19960526315789473,
+      "criterion_score": 0.21210526315789474,
+      "profile": {
+        "strong": 0.13736842105263158,
+        "partial": 0.14947368421052631,
+        "none": 0.7131578947368421
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.72,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.8,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.115,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.03,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05500000000000001,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.07,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.81,
+          "probabilities": {
+            "strong": 0.74,
+            "partial": 0.14,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.32,
+            "partial": 0.45,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.85,
+          "probabilities": {
+            "strong": 0.82,
+            "partial": 0.06,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22999999999999998,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.36,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.47,
+          "probabilities": {
+            "strong": 0.37,
+            "partial": 0.2,
+            "none": 0.43
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00234",
+      "final_score": 0.1761842105263158,
+      "criterion_score": 0.1636842105263158,
+      "profile": {
+        "strong": 0.09421052631578948,
+        "partial": 0.13894736842105262,
+        "none": 0.7668421052631579
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.105,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.15,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.735,
+          "probabilities": {
+            "strong": 0.72,
+            "partial": 0.03,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.56,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.27,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.7,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.335,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.55,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7000000000000001,
+          "probabilities": {
+            "strong": 0.67,
+            "partial": 0.06,
+            "none": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "candidate_id": "cv-00255",
+      "final_score": 0.16087719298245612,
+      "criterion_score": 0.15421052631578946,
+      "profile": {
+        "strong": 0.07421052631578946,
+        "partial": 0.16,
+        "none": 0.7657894736842106
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.61,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.26,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.02,
+            "none": 0.73
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.18,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.3,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.42,
+            "none": 0.49
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.75,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.36,
+            "partial": 0.51,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.335,
+          "probabilities": {
+            "strong": 0.22,
+            "partial": 0.23,
+            "none": 0.55
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.06,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.05,
+            "none": 0.71
+          }
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "candidate_id": "cv-00276",
+      "final_score": 0.15463265406131868,
+      "criterion_score": 0.1594736842105263,
+      "profile": {
+        "strong": 0.09999999999999999,
+        "partial": 0.11894736842105262,
+        "none": 0.7810526315789473
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.13,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.635,
+          "probabilities": {
+            "strong": 0.29,
+            "partial": 0.69,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.0,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.815,
+          "probabilities": {
+            "strong": 0.69,
+            "partial": 0.25,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11499999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.21,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.405,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.53,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.655,
+          "probabilities": {
+            "strong": 0.62,
+            "partial": 0.07,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19499999999999998,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.35,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.01,
+            "none": 0.91
+          }
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "candidate_id": "cv-00216",
+      "final_score": 0.14226872545785113,
+      "criterion_score": 0.15289473684210528,
+      "profile": {
+        "strong": 0.09,
+        "partial": 0.12578947368421053,
+        "none": 0.7842105263157895
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.27,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.57,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.82,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.0,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.06,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.81,
+          "probabilities": {
+            "strong": 0.66,
+            "partial": 0.3,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.335,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.63,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.73,
+            "partial": 0.06,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11499999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.21,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.02,
+            "none": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "candidate_id": "cv-00203",
+      "final_score": 0.13635555995599027,
+      "criterion_score": 0.12710526315789475,
+      "profile": {
+        "strong": 0.06894736842105263,
+        "partial": 0.1163157894736842,
+        "none": 0.8147368421052632
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.93,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.73,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.28,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.4,
+            "none": 0.58
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.5850000000000001,
+          "probabilities": {
+            "strong": 0.54,
+            "partial": 0.09,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.14500000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.27,
+            "none": 0.72
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.02,
+            "none": 0.87
+          }
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "candidate_id": "cv-00267",
+      "final_score": 0.1361791267356283,
+      "criterion_score": 0.14842105263157893,
+      "profile": {
+        "strong": 0.09052631578947368,
+        "partial": 0.11578947368421051,
+        "none": 0.7936842105263158
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.43,
+            "none": 0.43
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.0,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.91,
+          "probabilities": {
+            "strong": 0.87,
+            "partial": 0.08,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.14,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.26,
+            "none": 0.73
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.415,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.57,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.61,
+          "probabilities": {
+            "strong": 0.38,
+            "partial": 0.46,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19499999999999998,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.35,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.02,
+            "none": 0.83
+          }
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "candidate_id": "cv-00243",
+      "final_score": 0.122941738064355,
+      "criterion_score": 0.12157894736842108,
+      "profile": {
+        "strong": 0.05894736842105262,
+        "partial": 0.12526315789473683,
+        "none": 0.8157894736842105
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.48,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.82,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.01,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43999999999999995,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.58,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46499999999999997,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.59,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.72,
+          "probabilities": {
+            "strong": 0.69,
+            "partial": 0.06,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09999999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.18,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "candidate_id": "cv-00241",
+      "final_score": 0.12185674857660872,
+      "criterion_score": 0.1355263157894737,
+      "profile": {
+        "strong": 0.05526315789473685,
+        "partial": 0.1605263157894737,
+        "none": 0.7842105263157895
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.93,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07500000000000001,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.01,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.395,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.65,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.27,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.3,
+            "none": 0.58
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.68,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.46,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.29500000000000004,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.53,
+            "none": 0.44
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.325,
+          "probabilities": {
+            "strong": 0.28,
+            "partial": 0.09,
+            "none": 0.63
+          }
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "candidate_id": "cv-00237",
+      "final_score": 0.12163855359938393,
+      "criterion_score": 0.11763157894736843,
+      "profile": {
+        "strong": 0.034736842105263156,
+        "partial": 0.16578947368421051,
+        "none": 0.7994736842105263
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.175,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.15,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.8,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.32,
+            "none": 0.67
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.98,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33499999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.61,
+            "none": 0.36
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.595,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.29,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "candidate_id": "cv-00279",
+      "final_score": 0.11591297592395262,
+      "criterion_score": 0.11894736842105265,
+      "profile": {
+        "strong": 0.06315789473684211,
+        "partial": 0.11157894736842106,
+        "none": 0.8252631578947368
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.74,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.0,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.02,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.47,
+            "none": 0.52
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.51,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.855,
+          "probabilities": {
+            "strong": 0.83,
+            "partial": 0.05,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.2,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.034999999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.01,
+            "none": 0.96
+          }
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "candidate_id": "cv-00256",
+      "final_score": 0.11207130238791424,
+      "criterion_score": 0.11578947368421054,
+      "profile": {
+        "strong": 0.06947368421052631,
+        "partial": 0.09263157894736843,
+        "none": 0.8378947368421052
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.38,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.0,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.03,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.315,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.55,
+            "none": 0.41
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.43,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.805,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.07,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11499999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.21,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.21000000000000002,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.02,
+            "none": 0.78
+          }
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "candidate_id": "cv-00285",
+      "final_score": 0.10438596491228071,
+      "criterion_score": 0.09868421052631579,
+      "profile": {
+        "strong": 0.024210526315789474,
+        "partial": 0.14894736842105263,
+        "none": 0.8268421052631578
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.64,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.49,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.98,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.14500000000000002,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.03,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.33,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.31,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.52,
+            "none": 0.43
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.16,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.13,
+            "none": 0.81
+          }
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "candidate_id": "cv-00235",
+      "final_score": 0.0824559068786885,
+      "criterion_score": 0.07947368421052631,
+      "profile": {
+        "strong": 0.035263157894736843,
+        "partial": 0.08842105263157894,
+        "none": 0.8763157894736842
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11499999999999999,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.15,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.11,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.35,
+            "partial": 0.33,
+            "none": 0.32
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.605,
+          "probabilities": {
+            "strong": 0.23,
+            "partial": 0.75,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13999999999999999,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.24,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "candidate_id": "cv-00273",
+      "final_score": 0.07975393647035937,
+      "criterion_score": 0.08184210526315788,
+      "profile": {
+        "strong": 0.034210526315789476,
+        "partial": 0.09526315789473684,
+        "none": 0.8705263157894736
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.75,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.01,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.22,
+            "none": 0.67
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.7050000000000001,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.51,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13999999999999999,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.24,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "candidate_id": "cv-00209",
+      "final_score": 0.078077161831288,
+      "criterion_score": 0.07526315789473685,
+      "profile": {
+        "strong": 0.009473684210526315,
+        "partial": 0.13157894736842105,
+        "none": 0.8589473684210527
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.395,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.75,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.98,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.72,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "candidate_id": "cv-00294",
+      "final_score": 0.060045805789270115,
+      "criterion_score": 0.07,
+      "profile": {
+        "strong": 0.059473684210526324,
+        "partial": 0.021052631578947368,
+        "none": 0.9194736842105262
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.0,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9550000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.05,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.02,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.09,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.01,
+            "none": 0.87
+          }
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "candidate_id": "cv-00258",
+      "final_score": 0.058224182257600135,
+      "criterion_score": 0.05605263157894737,
+      "profile": {
+        "strong": 0.003157894736842105,
+        "partial": 0.10578947368421052,
+        "none": 0.8910526315789473
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.12,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.175,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.29,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.36,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.395,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.77,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.46,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "candidate_id": "cv-00274",
+      "final_score": 0.05201754385964912,
+      "criterion_score": 0.05447368421052631,
+      "profile": {
+        "strong": 0.025263157894736845,
+        "partial": 0.05842105263157895,
+        "none": 0.9163157894736842
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.0,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.17,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.49,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09999999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.18,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.03,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09999999999999999,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.02,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.13,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.2,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.02,
+            "none": 0.79
+          }
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "candidate_id": "cv-00250",
+      "final_score": 0.04710526315789474,
+      "criterion_score": 0.04710526315789474,
+      "profile": {
+        "strong": 0.007368421052631578,
+        "partial": 0.07947368421052632,
+        "none": 0.9131578947368422
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Software Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.66,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "Feature Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Model Deployment",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.0,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Deep Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "RNNs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "LSTMs",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Reinforcement Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32999999999999996,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.48,
+            "none": 0.43
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.09,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "UI/UX",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Human-Machine Interaction",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.17,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Data Product Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.8783783783783784,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00214||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00270||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00272||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00270||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00205||cv-00218": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ],
+      "cv-00205||cv-00213": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ],
+      "cv-00213||cv-00218": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00234||cv-00259": [
+        "cv-00234",
+        "cv-00234",
+        "cv-00234"
+      ],
+      "cv-00255||cv-00276": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00216||cv-00276": [
+        "cv-00276",
+        "cv-00276",
+        "cv-00276"
+      ],
+      "cv-00267||cv-00276": [
+        "cv-00276",
+        "cv-00276",
+        "cv-00276"
+      ],
+      "cv-00241||cv-00276": [
+        "cv-00276",
+        "cv-00276",
+        "cv-00276"
+      ],
+      "cv-00203||cv-00276": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00243||cv-00276": [
+        "cv-00243",
+        "cv-00243",
+        "cv-00276"
+      ],
+      "cv-00276||cv-00279": [
+        "cv-00279",
+        "cv-00279",
+        "cv-00279"
+      ],
+      "cv-00237||cv-00276": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00256||cv-00276": [
+        "cv-00256",
+        "cv-00276",
+        "cv-00276"
+      ],
+      "cv-00216||cv-00255": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00255||cv-00267": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00241||cv-00255": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00203||cv-00255": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00255"
+      ],
+      "cv-00243||cv-00255": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00255||cv-00279": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00237||cv-00255": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00255||cv-00256": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00216||cv-00267": [
+        "cv-00216",
+        "cv-00216",
+        "cv-00267"
+      ],
+      "cv-00216||cv-00241": [
+        "cv-00216",
+        "cv-00216",
+        "cv-00216"
+      ],
+      "cv-00203||cv-00216": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00216||cv-00243": [
+        "cv-00243",
+        "cv-00243",
+        "cv-00243"
+      ],
+      "cv-00216||cv-00279": [
+        "cv-00279",
+        "cv-00279",
+        "cv-00279"
+      ],
+      "cv-00216||cv-00237": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00216||cv-00256": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00216"
+      ],
+      "cv-00241||cv-00267": [
+        "cv-00267",
+        "cv-00267",
+        "cv-00267"
+      ],
+      "cv-00203||cv-00267": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00243||cv-00267": [
+        "cv-00243",
+        "cv-00243",
+        "cv-00243"
+      ],
+      "cv-00267||cv-00279": [
+        "cv-00279",
+        "cv-00279",
+        "cv-00279"
+      ],
+      "cv-00237||cv-00267": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00256||cv-00267": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00256"
+      ],
+      "cv-00203||cv-00241": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00241||cv-00243": [
+        "cv-00243",
+        "cv-00243",
+        "cv-00243"
+      ],
+      "cv-00241||cv-00279": [
+        "cv-00279",
+        "cv-00279",
+        "cv-00279"
+      ],
+      "cv-00237||cv-00241": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00241||cv-00256": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00256"
+      ],
+      "cv-00203||cv-00243": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00203||cv-00279": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00203||cv-00237": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00203||cv-00256": [
+        "cv-00203",
+        "cv-00203",
+        "cv-00203"
+      ],
+      "cv-00243||cv-00279": [
+        "cv-00243",
+        "cv-00243",
+        "cv-00243"
+      ],
+      "cv-00237||cv-00243": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00243||cv-00256": [
+        "cv-00243",
+        "cv-00243",
+        "cv-00243"
+      ],
+      "cv-00237||cv-00279": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00256||cv-00279": [
+        "cv-00256",
+        "cv-00279",
+        "cv-00256"
+      ],
+      "cv-00237||cv-00256": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00273||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00235||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00209||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00285||cv-00294": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00258||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00274||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00235||cv-00273": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00209||cv-00273": [
+        "cv-00209",
+        "cv-00273",
+        "cv-00209"
+      ],
+      "cv-00273||cv-00294": [
+        "cv-00273",
+        "cv-00273",
+        "cv-00273"
+      ],
+      "cv-00258||cv-00273": [
+        "cv-00273",
+        "cv-00273",
+        "cv-00258"
+      ],
+      "cv-00273||cv-00274": [
+        "cv-00273",
+        "cv-00273",
+        "cv-00273"
+      ],
+      "cv-00209||cv-00235": [
+        "cv-00209",
+        "cv-00235",
+        "cv-00209"
+      ],
+      "cv-00235||cv-00294": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00235||cv-00258": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00235||cv-00274": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00209||cv-00294": [
+        "cv-00209",
+        "cv-00209",
+        "cv-00209"
+      ],
+      "cv-00209||cv-00258": [
+        "cv-00209",
+        "cv-00209",
+        "cv-00209"
+      ],
+      "cv-00209||cv-00274": [
+        "cv-00209",
+        "cv-00209",
+        "cv-00209"
+      ],
+      "cv-00258||cv-00294": [
+        "cv-00258",
+        "cv-00258",
+        "cv-00258"
+      ],
+      "cv-00274||cv-00294": [
+        "cv-00274",
+        "cv-00274",
+        "cv-00274"
+      ],
+      "cv-00258||cv-00274": [
+        "cv-00258",
+        "cv-00258",
+        "cv-00258"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00214||daniel-adif-nugroho": [
+        0.79,
+        0.77,
+        0.71
+      ],
+      "cv-00270||cv-00272": [
+        0.65,
+        0.84,
+        0.84
+      ],
+      "cv-00272||cv-00284": [
+        0.62,
+        0.57,
+        0.55
+      ],
+      "cv-00270||cv-00284": [
+        0.79,
+        0.54,
+        0.83
+      ],
+      "cv-00205||cv-00218": [
+        0.76,
+        0.8,
+        0.77
+      ],
+      "cv-00205||cv-00213": [
+        0.67,
+        0.78,
+        0.79
+      ],
+      "cv-00213||cv-00218": [
+        0.62,
+        0.6,
+        0.67
+      ],
+      "cv-00234||cv-00259": [
+        0.81,
+        0.75,
+        0.74
+      ],
+      "cv-00255||cv-00276": [
+        0.72,
+        0.83,
+        0.78
+      ],
+      "cv-00216||cv-00276": [
+        0.66,
+        0.62,
+        0.62
+      ],
+      "cv-00267||cv-00276": [
+        0.85,
+        0.75,
+        0.73
+      ],
+      "cv-00241||cv-00276": [
+        0.84,
+        0.85,
+        0.79
+      ],
+      "cv-00203||cv-00276": [
+        0.8,
+        0.8,
+        0.83
+      ],
+      "cv-00243||cv-00276": [
+        0.53,
+        0.54,
+        0.5
+      ],
+      "cv-00276||cv-00279": [
+        0.51,
+        0.56,
+        0.56
+      ],
+      "cv-00237||cv-00276": [
+        0.6,
+        0.61,
+        0.59
+      ],
+      "cv-00256||cv-00276": [
+        0.53,
+        0.72,
+        0.7
+      ],
+      "cv-00216||cv-00255": [
+        0.94,
+        0.8,
+        0.91
+      ],
+      "cv-00255||cv-00267": [
+        0.96,
+        0.91,
+        0.92
+      ],
+      "cv-00241||cv-00255": [
+        0.97,
+        0.96,
+        0.97
+      ],
+      "cv-00203||cv-00255": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "cv-00243||cv-00255": [
+        0.86,
+        0.78,
+        0.78
+      ],
+      "cv-00255||cv-00279": [
+        0.89,
+        0.89,
+        0.89
+      ],
+      "cv-00237||cv-00255": [
+        0.82,
+        0.81,
+        0.82
+      ],
+      "cv-00255||cv-00256": [
+        0.84,
+        0.87,
+        0.91
+      ],
+      "cv-00216||cv-00267": [
+        0.62,
+        0.51,
+        0.52
+      ],
+      "cv-00216||cv-00241": [
+        0.58,
+        0.56,
+        0.56
+      ],
+      "cv-00203||cv-00216": [
+        0.94,
+        0.92,
+        0.93
+      ],
+      "cv-00216||cv-00243": [
+        0.71,
+        0.7,
+        0.71
+      ],
+      "cv-00216||cv-00279": [
+        0.61,
+        0.77,
+        0.76
+      ],
+      "cv-00216||cv-00237": [
+        0.76,
+        0.77,
+        0.75
+      ],
+      "cv-00216||cv-00256": [
+        0.62,
+        0.51,
+        0.52
+      ],
+      "cv-00241||cv-00267": [
+        0.73,
+        0.59,
+        0.69
+      ],
+      "cv-00203||cv-00267": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "cv-00243||cv-00267": [
+        0.79,
+        0.8,
+        0.83
+      ],
+      "cv-00267||cv-00279": [
+        0.76,
+        0.77,
+        0.73
+      ],
+      "cv-00237||cv-00267": [
+        0.91,
+        0.91,
+        0.88
+      ],
+      "cv-00256||cv-00267": [
+        0.6,
+        0.63,
+        0.7
+      ],
+      "cv-00203||cv-00241": [
+        0.96,
+        0.95,
+        0.96
+      ],
+      "cv-00241||cv-00243": [
+        0.78,
+        0.86,
+        0.84
+      ],
+      "cv-00241||cv-00279": [
+        0.88,
+        0.87,
+        0.73
+      ],
+      "cv-00237||cv-00241": [
+        0.91,
+        0.96,
+        0.9
+      ],
+      "cv-00241||cv-00256": [
+        0.76,
+        0.73,
+        0.79
+      ],
+      "cv-00203||cv-00243": [
+        0.73,
+        0.61,
+        0.72
+      ],
+      "cv-00203||cv-00279": [
+        0.9,
+        0.86,
+        0.92
+      ],
+      "cv-00203||cv-00237": [
+        0.79,
+        0.79,
+        0.8
+      ],
+      "cv-00203||cv-00256": [
+        0.85,
+        0.85,
+        0.87
+      ],
+      "cv-00243||cv-00279": [
+        0.74,
+        0.79,
+        0.81
+      ],
+      "cv-00237||cv-00243": [
+        0.58,
+        0.75,
+        0.56
+      ],
+      "cv-00243||cv-00256": [
+        0.67,
+        0.58,
+        0.7
+      ],
+      "cv-00237||cv-00279": [
+        0.83,
+        0.85,
+        0.85
+      ],
+      "cv-00256||cv-00279": [
+        0.61,
+        0.76,
+        0.55
+      ],
+      "cv-00237||cv-00256": [
+        0.68,
+        0.72,
+        0.69
+      ],
+      "cv-00273||cv-00285": [
+        0.87,
+        0.87,
+        0.89
+      ],
+      "cv-00235||cv-00285": [
+        0.73,
+        0.77,
+        0.75
+      ],
+      "cv-00209||cv-00285": [
+        0.84,
+        0.84,
+        0.82
+      ],
+      "cv-00285||cv-00294": [
+        0.99,
+        0.98,
+        0.97
+      ],
+      "cv-00258||cv-00285": [
+        0.86,
+        0.85,
+        0.87
+      ],
+      "cv-00274||cv-00285": [
+        0.89,
+        0.94,
+        0.93
+      ],
+      "cv-00235||cv-00273": [
+        0.67,
+        0.64,
+        0.64
+      ],
+      "cv-00209||cv-00273": [
+        0.81,
+        0.56,
+        0.78
+      ],
+      "cv-00273||cv-00294": [
+        0.85,
+        0.83,
+        0.89
+      ],
+      "cv-00258||cv-00273": [
+        0.62,
+        0.64,
+        0.66
+      ],
+      "cv-00273||cv-00274": [
+        0.76,
+        0.59,
+        0.73
+      ],
+      "cv-00209||cv-00235": [
+        0.64,
+        0.75,
+        0.63
+      ],
+      "cv-00235||cv-00294": [
+        0.96,
+        0.96,
+        0.93
+      ],
+      "cv-00235||cv-00258": [
+        0.77,
+        0.73,
+        0.75
+      ],
+      "cv-00235||cv-00274": [
+        0.94,
+        0.71,
+        0.76
+      ],
+      "cv-00209||cv-00294": [
+        0.9,
+        0.92,
+        0.92
+      ],
+      "cv-00209||cv-00258": [
+        0.65,
+        0.6,
+        0.65
+      ],
+      "cv-00209||cv-00274": [
+        0.83,
+        0.8,
+        0.78
+      ],
+      "cv-00258||cv-00294": [
+        0.9,
+        0.83,
+        0.92
+      ],
+      "cv-00274||cv-00294": [
+        0.55,
+        0.8,
+        0.76
+      ],
+      "cv-00258||cv-00274": [
+        0.73,
+        0.74,
+        0.7
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00272",
+        "cv-00284",
+        "cv-00270",
+        "cv-00205",
+        "cv-00218",
+        "cv-00213",
+        "cv-00259",
+        "cv-00234",
+        "cv-00255",
+        "cv-00276",
+        "cv-00216",
+        "cv-00203",
+        "cv-00267",
+        "cv-00243",
+        "cv-00241",
+        "cv-00237",
+        "cv-00279",
+        "cv-00256",
+        "cv-00285",
+        "cv-00235",
+        "cv-00273",
+        "cv-00209",
+        "cv-00294",
+        "cv-00258",
+        "cv-00274",
+        "cv-00250"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00272",
+        "cv-00270",
+        "cv-00284",
+        "cv-00205",
+        "cv-00218",
+        "cv-00213",
+        "cv-00259",
+        "cv-00234",
+        "cv-00255",
+        "cv-00276",
+        "cv-00216",
+        "cv-00203",
+        "cv-00267",
+        "cv-00243",
+        "cv-00237",
+        "cv-00241",
+        "cv-00279",
+        "cv-00256",
+        "cv-00285",
+        "cv-00235",
+        "cv-00273",
+        "cv-00209",
+        "cv-00294",
+        "cv-00258",
+        "cv-00274",
+        "cv-00250"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00272",
+        "cv-00284",
+        "cv-00270",
+        "cv-00205",
+        "cv-00218",
+        "cv-00213",
+        "cv-00259",
+        "cv-00234",
+        "cv-00255",
+        "cv-00276",
+        "cv-00216",
+        "cv-00267",
+        "cv-00203",
+        "cv-00243",
+        "cv-00241",
+        "cv-00237",
+        "cv-00279",
+        "cv-00256",
+        "cv-00285",
+        "cv-00235",
+        "cv-00209",
+        "cv-00273",
+        "cv-00294",
+        "cv-00258",
+        "cv-00274",
+        "cv-00250"
+      ]
+    ]
+  }
+}

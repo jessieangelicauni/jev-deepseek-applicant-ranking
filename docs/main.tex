@@ -1,0 +1,483 @@
+% Final manuscript. IEEE conference template (conference_101719), US Letter.
+\documentclass[conference]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{array,booktabs}
+\usepackage{cite}
+\usepackage{xurl}
+\usepackage{pgfplots}
+% flafter keeps every table and figure after the text that first mentions it.
+\usepackage{flafter}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{cross}{HTML}{2A78D6}
+\definecolor{ink}{HTML}{333333}
+\definecolor{soft}{HTML}{767676}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\lab}[1]{\emph{#1}}
+\tikzset{
+  box/.style={draw=ink, rounded corners=1.5pt, align=center, font=\footnotesize,
+              inner sep=3pt, minimum height=4.6mm},
+  flow/.style={-{Stealth[length=1.6mm]}, draw=ink, semithick}}
+
+\begin{document}
+
+\title{How Consistent Are Jev and DeepSeek? A Rubric-Based Evaluation of Applicant Assessment and Ranking}
+
+% Define \DoubleBlindReview before inputting this file to build the review PDF.
+\ifdefined\DoubleBlindReview
+\author{}
+\else
+\author{\IEEEauthorblockN{1\textsuperscript{st} Jessie Angelica}
+\IEEEauthorblockA{\textit{Faculty of Artificial Intelligence} \\
+\textit{and Smart Manufacturing} \\
+\textit{President University} \\
+Bekasi, Indonesia \\
+0009-0005-8539-0494}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Hasanul Fahmi Zuhri*}
+\IEEEauthorblockA{\textit{Faculty of Artificial Intelligence} \\
+\textit{and Smart Manufacturing} \\
+\textit{President University} \\
+Bekasi, Indonesia \\
+\textit{Faculty of Artificial Intelligence} \\
+\textit{\& Frontier Technologies} \\
+\textit{UNITAR International University} \\
+Petaling Jaya, Selangor, Malaysia \\
+0000-0001-5951-4848 \\
+*Corresponding author}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Rusdianto Roestam}
+\IEEEauthorblockA{\textit{Information Technology} \\
+\textit{President University} \\
+Bekasi, Indonesia \\
+0009-0001-5873-2349}
+\and
+\IEEEauthorblockN{4\textsuperscript{th} Muhammad Arief}
+\IEEEauthorblockA{\textit{The National Research and} \\
+\textit{Innovation Agency of} \\
+\textit{The Republic of Indonesia} \\
+Jakarta, Indonesia \\
+0009-0007-9926-117X}}
+\fi
+
+\maketitle
+
+\begin{abstract}
+The problem is that two models can read the same curriculum vitae (CV) and assign different skill labels, and those differences can change who is shortlisted. The research objective aims to measure how consistently Jev and DeepSeek assess and rank applicants. The research method is a matched evaluation in which both models assessed and scored the same synthetic CVs against the same rubrics for ten technical roles, and each assessment was run twice. The result is that the two models gave the same label in 80.5 percent of criterion decisions, and their applicant rankings had a mean Spearman correlation of about 0.77. Jev repeated 99.0 percent of its own labels and DeepSeek repeated 97.5 percent, so each model was more consistent with itself than with the other. Jev also responded faster in the benchmark, while the cheaper model depended on DeepSeek's pricing conditions. Regenerating the rubrics changed the top five in six of ten roles, compared with two of ten when the rubrics were fixed. The conclusion is that these results describe consistency, not correctness, and that shortlists also depend on the steps around the models. Independent recruiter judgments are still needed to show whether either model identifies suitable applicants.
+\end{abstract}
+
+\begin{IEEEkeywords}
+applicant ranking, inference repeatability, inter-model agreement, rubric-based assessment, typed decision models
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Recruitment workflows use large language models (LLMs) to judge the evidence in CVs against predefined rubrics \cite{yuksel,tran,lo}. The skill judgments are then combined into scores that determine each applicant's rank. If two models judge the same evidence differently, the ranking can change.
+
+The way judgments become scores also matters. A rule that uses only the most probable label gives two \lab{strong} judgments the same score, even when the model is far more certain about one of them. A model interface that returns the full probability distribution lets the ranking reflect that difference. Jev returns option probabilities directly. DeepSeek can return the same fields through structured prompting.
+
+Little evidence shows how these two kinds of judgment compare when both models assess the same CVs against the same rubrics. Comparing final rankings alone is not enough, because rankings can differ for several reasons: the models may assign different labels, the scoring rules may differ, or different applicants may have been admitted to the comparison. This paper separates these causes and asks how often Jev and DeepSeek assign the same label to the same criterion, how similar the resulting applicant rankings are, and how well each model reproduces its own labels and rankings when the assessment is repeated.
+
+The paper contributes a matched evaluation across ten technical roles that follows agreement from single criterion labels to full rankings. Secondary experiments vary the screening threshold, the rubric, and an optional pairwise comparison stage. A paired benchmark measures response time and estimates cost. A pseudonymized replay file links the reported estimates to the evaluation records.
+
+The study measures agreement and repeatability. It does not measure whether either model selects suitable applicants, and a low score may simply reflect a sparsely documented CV.
+
+The rest of this paper is organized as follows. Section~\ref{sec:review} reviews related work. Section~\ref{sec:method} describes the evaluation. Section~\ref{sec:results} presents and discusses the results. Section~\ref{sec:conclusion} concludes the paper.
+
+\section{Literature Review}\label{sec:review}
+
+Five recent studies are closest to this work. Table~\ref{tab:related} lists what each one assesses and what it compares its output with.
+
+\begin{table}[!t]
+\caption{Closest studies on automated applicant assessment}
+\label{tab:related}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.20\columnwidth}>{\raggedright\arraybackslash}p{0.40\columnwidth}>{\raggedright\arraybackslash}p{0.32\columnwidth}@{}}
+\toprule
+Study & Method & Compared with \\
+\midrule
+Yuksel et al.\ \cite{yuksel} & LLM ranks small groups of applicants & Expert ratings and a human ranking \\
+\addlinespace
+Lo et al.\ \cite{lo} & Four LLM agents with document retrieval & Scores from HR professionals \\
+\addlinespace
+Chowdhury et al.\ \cite{chowdhury} & Three fine-tuned LLMs, one per CV section & Mean score of two annotators \\
+\addlinespace
+Frazzetto et al.\ \cite{frazzetto} & Graph neural network on candidate--job graphs & Recorded selection outcomes \\
+\addlinespace
+Hoque et al.\ \cite{hoque} & Fine-tuned DistilRoBERTa with Fuzzy-TOPSIS & Expert scores and rankings \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Yuksel et al.\ build a system in which one LLM agent writes a rubric for the job and another rates each candidate as low, medium, or high on every rubric dimension \cite{yuksel}. To rank candidates, the LLM orders small groups, typically of five to ten. A Plackett--Luce model merges these partial orders into one ranking, and active learning chooses the next group to compare. Across several roles, 87\% of the system's ratings were within one level of the human rating. In a separate ranking experiment, normalized discounted cumulative gain (nDCG) against a human ranking peaked at 0.57. The authors note that sparse or low-quality input can reduce accuracy.
+
+Lo et al.\ divide resume screening among four agents that extract the resume content, score it, summarize it, and format the scores \cite{lo}. The scoring agent retrieves hiring criteria from external documents, so the criteria can change without retraining the model. The test set contains 105 anonymized resumes, mainly for human resources (HR) positions, scored by HR professionals. With DeepSeek-V3, the mean absolute error fell from 1.08 for a single LLM to 0.90 for the full framework. The highest Pearson correlation with the HR scores was 0.84, measured only on resumes in the top and bottom 10\% of those scores.
+
+Chowdhury et al.\ score education, skills, and experience with three separately fine-tuned models and average the results \cite{chowdhury}. Their dataset has 302 resumes from six job fields, each scored from 0 to 1 by two annotators. They tested 125 combinations of models on 44 held-out resumes. The best one used Qwen~2.5-14B for education and skills and Gemma~7B for experience. It explained more of the variation in the annotators' mean score ($R^2=0.77$) than the best single fine-tuned LLM ($R^2=0.73$) or the best commercial model used without examples ($R^2=0.34$).
+
+Frazzetto et al.\ study 9,532 applications to 62 real selection processes, about 95\% of which ended in rejection \cite{frazzetto}. GPT-4 extracts skills, education, sector, and role from each CV and job description. These become nodes in a small graph for each candidate--job pair, and a graph neural network classifies the graph. In separating rejected candidates from those who advanced, the best network reached 65\% balanced accuracy, compared with 55\% for a network without graph structure. No model did meaningfully better than chance when asked to predict the exact stage that a candidate reached.
+
+Hoque et al.\ rank software engineers from 100 LinkedIn profiles scored by experts \cite{hoque}. DistilRoBERTa, a compact language model, classifies each candidate's experience, skills, education, and self-description as poor, fair, or excellent. Fuzzy-TOPSIS then combines the four results using expert weights, with skills weighted most heavily (0.60), and orders candidates by their closeness to an ideal profile. After the dataset was augmented, accuracy was 91\% for the overall label. The authors caution that the small, single-occupation dataset may limit generalization.
+
+All five studies measure how well a system matches human ratings or recorded hiring decisions. Lo et al.\ and Chowdhury et al.\ test several LLMs, but they compare each one with human scores, not with the other models. Yuksel et al.\ track how their ranking settles over 30 iterations, but the rubric is also refined at each iteration. None of the five reports how often two LLMs give an applicant the same label, or how often one LLM repeats its own label under a fixed rubric. The present study measures both, and it follows their effect on the rankings.
+
+Broader recruitment work uses occupational taxonomies for semantic matching \cite{alonso,rosenberger}, builds screening and retrieval tools \cite{tran,abhishek,chong}, and learns person--job fit or talent-search rankings from historical records \cite{xue,li}. Studies of explainability and bias motivate independent recruiter assessment and subgroup audits \cite{zhang,ip}.
+
+A decision model answers a closed question by assigning probabilities to the allowed options. Wolfe describes how independent questions can share one input prefix \cite{wolfe}. In Fig.~\ref{fig:interface}(a), the CV is that shared input, and Jev returns a label, option probabilities, and a confidence value for each rubric question \cite{almeida,choice}. Of Jev's question types, this study uses Choice, which selects among named options.
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[node distance=2.6mm]
+  \node[font=\footnotesize\bfseries] (ta) {(a) Jev interface used in this paper};
+  \node[box, below=1mm of ta] (a1) {One CV as shared input};
+  \node[box, below=of a1] (a2) {One Choice question per rubric criterion, evaluated in parallel};
+  \node[box, below=of a2] (a3) {Label and option probabilities for each criterion};
+  \draw[flow] (a1)--(a2); \draw[flow] (a2)--(a3);
+  \node[font=\footnotesize\bfseries, below=1.8mm of a3] (tb) {(b) Published option-scoring designs};
+  \node[box, below=1mm of tb, xshift=-21mm, text width=36mm] (b1) {\emph{Kev}: option markers scored by a pointer head};
+  \node[box, below=1mm of tb, xshift=21mm, text width=36mm] (b2) {\emph{Mammoth-1, Nimble}: option logits from a vocabulary head};
+  \node[box, below=13mm of tb] (b3) {Softmax over the allowed options};
+  \draw[flow] (b1.south)--(b3); \draw[flow] (b2.south)--(b3);
+\end{tikzpicture}
+\caption{(a) Jev's documented interface. (b) Two published ways to obtain option probabilities \cite{wolfe,choice,kev,mammoth,nimble}.}
+\label{fig:interface}
+\end{figure}
+
+Published systems obtain option probabilities in different ways (Fig.~\ref{fig:interface}(b)). Kev uses a pointer head that compares the final prompt token with a marker for each option \cite{wolfe,kev}. Mammoth-1 and Nimble normalize vocabulary logits over the valid option codes. Mammoth-1 allows bidirectional attention within each question block in its full-attention layers, while Nimble keeps causal attention \cite{mammoth,nimble}. Chinese-Jev uses an encoder to score options for Chinese-language decisions \cite{chinesejev}.
+
+TypeSafe names Reinforcement Learning for Calibrated Decisions as Jev's training objective, but the hosted model's scoring head, attention mask, and loss are undisclosed \cite{wolfe,almeida,primer}. DeepSeek generates its probabilities as prompted JSON text \cite{deepseekapi}. Any difference observed here therefore combines the effects of the model and of the way its probabilities are obtained.
+
+\section{Methodology}\label{sec:method}
+
+Fig.~\ref{fig:design} shows the design. The study uses two sets of assessments, which the results keep separate:
+\begin{itemize}
+  \item The \textbf{initial run} is one saved set of Jev responses and DeepSeek labels. It is used to compare scoring rules, with the DeepSeek labels as the reference.
+  \item The \textbf{live runs} are two new assessments per model on the same inputs, with probabilities from both models. They are used to measure agreement between the models and repeatability within each model.
+\end{itemize}
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[node distance=3mm]
+  \node[box, text width=33mm] (p) at (-20mm,0) {Job posting\\$\rightarrow$ shared rubric};
+  \node[box, text width=33mm] (c) at (20mm,0) {100 synthetic CVs\\$\rightarrow$ screened pool};
+  \node[box, text width=33mm] (j) at (-20mm,-12.5mm) {Jev\\Choice responses};
+  \node[box, text width=33mm] (d) at (20mm,-12.5mm) {DeepSeek\\structured responses};
+  \draw[flow] (p)--(j); \draw[flow] (c)--(d); \draw[flow] (p.south east)--(d.north west); \draw[flow] (c.south west)--(j.north east);
+  \node[box, text width=73mm] (l) at (0,-23.5mm) {Criterion labels: \lab{none}, \lab{partial}, \lab{strong}};
+  \node[box, text width=73mm] (r) at (0,-31.5mm) {Applicant scores and ranking for each role};
+  \draw[flow] (j)--(j|-l.north); \draw[flow] (d)--(d|-l.north); \draw[flow] (l)--(r);
+\end{tikzpicture}
+\caption{Matched design. Both models receive the same CVs and rubrics. They are compared at the label level and at the ranking level, and both calls are repeated to measure stability.}
+\label{fig:design}
+\end{figure}
+
+\subsection{Corpus, Rubrics, and Screening}
+
+The corpus contains 100 synthetic CVs from EraMatch v3.0 and ten technical job postings from a LinkedIn dataset \cite{kimaiyo,ahmad}. DeepSeek extracts one rubric per role from the posting. Each criterion in a rubric names a technical skill, explains how to judge the evidence, and defines the labels \lab{none}, \lab{partial}, and \lab{strong}. Both models assess the full CV text against the same saved rubric. Because DeepSeek also wrote the rubrics, its reading of a posting may influence the agreement results.
+
+A local screening gate decides which CVs are assessed for each role. A rubric skill counts as matched if it appears literally in the CV or if its name is close enough to a CV phrase in the Nomic embedding space, measured by cosine similarity. A CV enters a role's pool when at least five skills match. At the primary threshold of 0.67, 81 distinct CVs yield 231 role--CV observations, where an observation is one CV assessed for one role. A CV can enter several pools. The supplement records the input hashes and the encoder revision.
+
+\subsection{Scoring}
+
+The labels \lab{none}, \lab{partial}, and \lab{strong} are worth 0, 0.5, and 1. Two scoring rules are compared. \emph{Top-label scoring} uses the value of the selected label. \emph{Probability-weighted scoring} uses the whole distribution. For probabilities $(p_{j,n},p_{j,p},p_{j,s})$ of the three labels on criterion $j$, the expected strength $\mu_j$ is
+\begin{equation}
+  \mu_j = 0.5\,p_{j,p}+p_{j,s}.
+\end{equation}
+An applicant's score $S$ is the mean over all $m$ criteria in the rubric, with equal weights:
+\begin{equation}
+  S = \frac{1}{m}\sum_{j=1}^{m}\mu_j.
+\end{equation} Both rules use the same Jev outputs, so their comparison isolates the effect of the scoring rule.
+
+\subsection{Live Assessment}
+
+The live runs use \texttt{jev-1.14.0} and \texttt{deepseek-flash}. Each Jev request contains the CV and one Choice question per criterion. DeepSeek receives the same CV and rubric and returns coarse probabilities in steps of 0.25, at temperature zero and with thinking mode disabled. If two DeepSeek labels tie for the highest probability, the lower label is used. As a sensitivity check, the Jev probabilities are also rounded to the same steps. A response is accepted only if it covers every requested criterion with valid option values. The supplement reports format retries and invalid responses separately from disagreements between valid responses.
+
+Two baselines rank the same pools. The lexical baseline counts the distinct rubric skills mentioned in a CV. The listwise baseline asks DeepSeek to order overlapping groups of at most six CVs and combines the partial orders with a regularized Plackett--Luce fit \cite{yuksel}.
+
+\subsection{Measures}
+
+\emph{Label agreement} is the share of criterion decisions on which two assessments give the same label. \emph{Ranking agreement} is measured with Spearman's $\rho$, which compares rank positions and equals 1 when two rankings are identical. It is averaged over roles with equal weight, so large pools do not dominate. The \emph{Brier score} sums the squared differences between the three label probabilities and the initial DeepSeek label \cite{guo}. It measures closeness to that label, and lower is closer. Calibration against recruiter judgments would need an independent reference.
+
+Confidence intervals (CIs) are 95\% bootstrap intervals that resample CVs, so that repeated observations of the same CV stay together.
+
+\subsection{Secondary Experiments}
+
+\emph{Screening.} The threshold is lowered to 0.64, which adds observations assessed by both models, and raised to 0.70, which keeps a subset of the primary pool. Rubrics and the scores of retained CVs do not change.
+
+\emph{Rubric regeneration.} The workflow is repeated twice with fixed rubrics and twice with newly extracted rubrics. New rubrics also change the screened pool.
+
+\emph{Pairwise comparison.} An optional stage asks Jev to compare applicants with similar scores and makes a small, bounded adjustment to those scores. The supplement gives the exact limits. A capped variant compares only applicants near rank five. Shortlist quality is measured with nDCG@5 against the reference rubric scores. A separate test presents 40 applicant pairs in both orders. A follow-up test keeps the three response options fixed and varies the definition of fit.
+
+\emph{Evidence excerpts.} An extractor retrieves a CV segment that literally mentions the skill, if there is one. DeepSeek then judges the highest label that the excerpt supports, without seeing Jev's label.
+
+\emph{Latency and cost.} Three CVs per role are sampled from the primary pools. One client sends sequential requests to both models and alternates which model is called first. Latency covers the HTTP request and response validation. Costs use the published token prices and the reported token usage \cite{jevprice,deepseekprice}. Screening, rubric extraction, and pairwise comparison are excluded.
+
+\section{Results and Discussion}\label{sec:results}
+
+Three findings stand out. The models agree on about four of five labels, and most disagreements concern whether weak evidence counts as \lab{partial} or \lab{none}. Their rankings are similar on average, but the similarity varies widely between roles. Each model agrees with itself more than with the other, and Jev is slightly more repeatable than DeepSeek.
+
+\subsection{Do the Models Assign the Same Labels?}
+
+Mostly, yes. Table~\ref{tab:labels} shows that the models chose the same label in 86.6\% of 5,157 decisions in the initial run and in 80.5\% of 10,314 decisions in the live runs (95\% CI 79.5--81.6\%). These rates should be read with care, because \lab{none} is by far the most common label. Always answering \lab{none} would already match about two-thirds of the initial DeepSeek labels.
+
+\begin{table}[!t]
+\caption{How often Jev chose the same label as DeepSeek}
+\label{tab:labels}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+DeepSeek label & Initial run & Live runs\\
+\midrule
+None & 96.6\% & 96.9\%\\
+Partial & 61.6\% & 49.5\%\\
+Strong & 83.3\% & 81.2\%\\
+\midrule
+\textbf{All labels} & \textbf{86.6\%} & \textbf{80.5\%}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The disagreements follow a pattern. The models almost always agree when DeepSeek finds no evidence, and they agree least when DeepSeek answers \lab{partial}. The most common disagreement in both sets is a criterion that DeepSeek labels \lab{partial} and Jev labels \lab{none}. It accounts for more than half of all disagreements in each set. Jev is thus usually the stricter of the two when evidence is weak.
+
+This pattern affects scoring. Under top-label scoring, a Jev label of \lab{none} contributes nothing. Under probability weighting, the criterion still earns credit for any probability that Jev assigns to \lab{partial} or \lab{strong}.
+
+\subsection{Do the Models Rank Applicants Alike?}
+
+Broadly, but not for every role. The mean Spearman correlation between the two models was about 0.77 in both live runs. Fig.~\ref{fig:roles} shows what this mean hides. The correlation is about 0.9 for Data Scientist, Data Analyst, and Analytics Engineer, but only about 0.5 for Data Engineer and Full Stack AI Engineer. In every role, each model's ranking is closer to its own repeat than to the other model's ranking. Some pools are small, so the values for single roles are descriptive.
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.80\columnwidth, height=62mm,
+  xmin=0.45, xmax=1.02, ymin=0.4, ymax=10.6,
+  xtick={0.5,0.6,0.7,0.8,0.9,1.0},
+  x tick label style={/pgf/number format/fixed,/pgf/number format/precision=1,/pgf/number format/fixed zerofill},
+  ytick={1,...,10},
+  yticklabels={{Data Scientist},{Data Analyst},{Analytics Engineer},{AI Automation},{ML Engineer},{Systems/Infra.},{Cloud Engineer},{DevOps Engineer},{Full Stack AI},{Data Engineer}},
+  y dir=reverse, tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  xlabel={Spearman $\rho$ (1 = identical ranking)},
+  xmajorgrids, ymajorgrids, grid style={black!12}, axis line style={black!40}, tick style={draw=none},
+  legend style={at={(0.28,1.03)},anchor=south,legend columns=3,draw=none,font=\scriptsize,/tikz/every even column/.append style={column sep=4pt}},
+  legend cell align=left]
+\addplot[only marks,mark=*,mark size=2.4pt,color=cross] coordinates {(0.909,1) (0.897,2) (0.883,3) (0.847,4) (0.846,5) (0.816,6) (0.757,7) (0.721,8) (0.535,9) (0.497,10)};
+\addplot[only marks,mark=triangle,mark size=2.6pt,color=soft,semithick] coordinates {(0.970,1) (0.991,2) (0.987,3) (0.959,4) (0.979,5) (0.969,6) (0.906,7) (0.915,8) (0.932,9) (0.940,10)};
+\addplot[only marks,mark=square,mark size=2pt,color=ink,semithick] coordinates {(1.000,1) (1.000,2) (0.991,3) (0.995,4) (0.997,5) (0.980,6) (1.000,7) (0.999,8) (0.997,9) (0.997,10)};
+\legend{Jev vs.\ DeepSeek, DeepSeek repeat, Jev repeat}
+\end{axis}
+\end{tikzpicture}
+\caption{Ranking agreement by role in the live runs. Blue circles average the two between-model comparisons. Hollow markers compare each model with its own repeat. Each role has 10 to 56 CVs.}
+\label{fig:roles}
+\end{figure}
+
+Table~\ref{tab:methods} compares each method with the initial DeepSeek ranking, averaged over the ten roles. Probability weighting gives Jev the highest observed agreement. Its gain over top-label scoring is not conclusive, because the 95\% CI of the difference includes zero.
+
+\begin{table}[!t]
+\caption{Which ranking is closest to the initial DeepSeek ranking?}
+\label{tab:methods}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Method & How it ranks applicants & Spearman $\rho$\\
+\midrule
+Jev, weighted & Uses all label probabilities & \textbf{0.80}\\
+Jev, top label & Uses the most probable label & 0.75\\
+DeepSeek, listwise & Orders small groups of CVs & 0.66\\
+Lexical & Counts skill mentions & 0.50\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{How Repeatable Is Each Model?}
+
+Both models are highly repeatable, and Jev is slightly more so (Table~\ref{tab:repeat}). The difference in repeated labels is 1.5 percentage points (95\% CI 0.8--2.1). Jev's two rankings were also almost identical.
+
+\begin{table}[!t]
+\caption{How well each model reproduces its own results, and how close it is to the initial DeepSeek labels}
+\label{tab:repeat}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Measure & Jev & DeepSeek\\
+\midrule
+Same label in both runs & 99.0\% & 97.5\%\\
+Spearman $\rho$ between runs & 0.996 & 0.955\\
+Brier score (lower is closer) & 0.19 & 0.29\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+DeepSeek's coarse probability steps do not explain the whole difference. When Jev's probabilities were rounded to the same steps, its rankings were still more repeatable than DeepSeek's.
+
+Jev's lower Brier score means that its probabilities were closer to the initial DeepSeek labels than DeepSeek's own prompted probabilities were. It does not show that Jev is more accurate, because those labels are not a verified ground truth.
+
+\subsection{What Else Changes the Shortlist?}
+
+\emph{Screening.} A stricter gate lowered ranking agreement and removed applicants whom DeepSeek had placed in the top five (Table~\ref{tab:gate}). The reference is DeepSeek's top five in the broadest pool. A CV assessed for several roles is counted once per role.
+
+\begin{table}[!t]
+\caption{What changes as screening becomes stricter}
+\label{tab:gate}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+ & CVs & Spearman $\rho$ & Top five\\
+Threshold & assessed & between models & retained\\
+\midrule
+0.64 (loosest) & 456 & 0.79 & 100\%\\
+0.67 (primary) & 231 & 0.77 & 96\%\\
+0.70 (strictest) & 125 & 0.63 & 85\%\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\emph{Rubrics.} With fixed rubrics, the top five changed between repeats in two of ten roles. With regenerated rubrics, it changed in six of ten. New rubrics can change both who passes the gate and how each CV is scored.
+
+\emph{Pairwise comparison.} The benefit of this stage was not established. Jev and DeepSeek chose the same applicant, or both chose a tie, in about two-thirds of comparisons with the technical rubric. In the follow-up test, they agreed in half of the comparisons or fewer. Jev also changed its choice more often when the two CVs were shown in reverse order, although the CI for this effect includes zero. Comparing only applicants near rank five removed 97\% of the pairwise requests, with an uncertain effect on shortlist quality.
+
+\subsection{Do the Excerpts Support the Labels?}
+
+Often they do not. In the audited sample, DeepSeek judged that 28 of 59 retrieved excerpts supported Jev's label or a higher one. Literal retrieval also misses paraphrases. In three synthetic test cases that described a skill without naming it, both models answered \lab{strong} but no excerpt was found. An excerpt shown to a recruiter may therefore be missing or too weak to explain the label, even though the models read the full CV.
+
+\subsection{How Do Latency and Cost Compare?}
+
+Jev was faster, while the cheaper model depended on DeepSeek's pricing conditions (Table~\ref{tab:cost}). Jev's median latency was 62\% lower. Jev was cheaper at DeepSeek's peak rates and more expensive at its off-peak rates. DeepSeek's cost also relied on caching, because most of its input tokens were served from cache. Without caching, it would cost several times as much as Jev.
+
+\begin{table}[!t]
+\caption{Latency and estimated cost in 30 paired assessments}
+\label{tab:cost}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Measure & Jev & DeepSeek\\
+\midrule
+Median latency (ms) & 253 & 666\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{USD per 1,000 assessments}}\\
+Peak rates & 0.14 & 0.18\\
+Off-peak rates & 0.14 & 0.09\\
+Peak rates, no caching & 0.14 & 0.93\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Conclusion}\label{sec:conclusion}
+
+Jev and DeepSeek agreed on about four of five criterion labels and produced broadly similar rankings. Most disagreements were about weak evidence, which DeepSeek tended to label \lab{partial} and Jev \lab{none}. Each model was far more consistent with itself than with the other, and Jev was slightly more repeatable than DeepSeek. Jev also responded faster, but its cost advantage depended on DeepSeek's tariff and cache use.
+
+The choice of model was not the only source of change. A stricter screening gate and regenerated rubrics also altered the shortlist. Teams that use such systems should therefore check stability at the level of labels, rankings, and shortlists, and should keep rubrics fixed when they compare applicants.
+
+The limitation is the absence of independent recruiter ratings and independently validated rubrics. DeepSeek wrote the rubrics, supplied the reference labels, and judged the excerpts, so the results show agreement with a model, not recruitment validity. The CVs are synthetic, so the results may not carry over to real applicants. The two models also differ in both training and the way probabilities are obtained, so the differences apply to the tested configurations only. For the initial run, the exact DeepSeek checkpoint and the complete transport records are unknown.
+
+Future work is to collect blinded ratings from several recruiters using independently reviewed rubrics. The sample should include CVs rejected by the gate and cases near the shortlist boundary, and it should preserve ties and disagreements. With verified subgroup labels, the same reference could support an audit of group-specific errors. An experiment with an open decision model could hold the backbone and rubric fixed to isolate the effect of the scoring head.
+
+\section*{Data and Code Availability}
+The supplementary archive contains the full protocol, detailed tables, and response audits (\path{supplement.pdf}). It also contains \path{model_comparison_replay.json.gz} and \path{assessment_cost_benchmark.json}, which allow the agreement, latency, and cost estimates to be checked offline. The CVs and job postings come from public Kaggle datasets \cite{kimaiyo,ahmad}. \ifdefined\DoubleBlindReview The code repository is withheld for double-blind review.\else The code is available at \url{https://github.com/jessieangelicauni/jev-deepseek-applicant-ranking}.\fi
+
+\section*{Funding}
+This research received no external funding.
+
+\section*{Conflict of Interest}
+The authors declare no conflict of interest.
+
+\ifdefined\DoubleBlindReview\else
+\section*{Acknowledgment}
+The authors acknowledge TypeSafe AI and DeepSeek for their hosted model interfaces.
+\fi
+
+\begin{thebibliography}{99}
+\bibitem{yuksel}
+K.~A. Yuksel, A.~B. Anees, A.~H. Elneima, S.~Hewavitharana, M.~Al-Badrashiny, and H.~Sawaf, ``Agentic AI for human resources: LLM-driven candidate assessment,'' in \emph{Proc.\ 19th Conf.\ Eur.\ Chapter Assoc.\ Comput.\ Linguistics (EACL), Syst.\ Demonstrations}, Rabat, Morocco, Mar.~2026, pp.~341--348, doi: 10.18653/v1/2026.eacl-demo.24.
+
+\bibitem{tran}
+A.~C. Tran and N.~C. Tran, ``A recruitment support system based on large language models and retrieval-augmented generation,'' \emph{Procedia Comput.\ Sci.}, vol.~269, pp.~259--268, 2025, doi: 10.1016/j.procs.2025.08.278.
+
+\bibitem{lo}
+F.~P.-W. Lo \emph{et al.}, ``AI hiring with LLMs: A context-aware and explainable multi-agent framework for resume screening,'' in \emph{Proc.\ IEEE/CVF Conf.\ Comput.\ Vis.\ Pattern Recognit.\ Workshops (CVPRW)}, Nashville, TN, USA, Jun.~2025, pp.~4184--4193, doi: 10.1109/CVPRW67362.2025.00402.
+
+\bibitem{chowdhury}
+M.~S. Chowdhury, A.~F. Chowdhury, A.~Banu, R.~Hossain, and M.~Chowdhury, ``Automated resume evaluation using large language models: A multi-agent framework with fine-tuning and prompt engineering,'' \emph{IEEE Access}, vol.~14, pp.~84085--84102, 2026, doi: 10.1109/ACCESS.2026.3696456.
+
+\bibitem{frazzetto}
+P.~Frazzetto, M.~U. Ul~Haq, F.~Fabris, and A.~Sperduti, ``Graph neural networks for candidate-job matching: An inductive learning approach,'' \emph{Data Sci.\ Eng.}, vol.~11, no.~2, pp.~360--377, Jun.~2026, doi: 10.1007/s41019-025-00293-y.
+
+\bibitem{hoque}
+S.~Hoque, A.~A.~J. Karim, M.~G.~R. Alam, and N.~Gope, ``When LLM meets fuzzy-TOPSIS for personnel selection through automated profile analysis,'' \emph{IEEE Access}, vol.~14, pp.~15778--15794, 2026, doi: 10.1109/ACCESS.2026.3658575.
+
+\bibitem{alonso}
+R.~Alonso, D.~Dess\'i, A.~Meloni, and D.~Reforgiato~Recupero, ``A novel approach for job matching and skill recommendation using transformers and the O*NET database,'' \emph{Big Data Res.}, vol.~39, Feb.~2025, Art.\ no.~100509, doi: 10.1016/j.bdr.2025.100509.
+
+\bibitem{rosenberger}
+J.~Rosenberger, L.~Wolfrum, S.~Weinzierl, M.~Kraus, and P.~Zschech, ``CareerBERT: Matching resumes to ESCO jobs in a shared embedding space for generic job recommendations,'' \emph{Expert Syst.\ Appl.}, vol.~275, May~2025, Art.\ no.~127043, doi: 10.1016/j.eswa.2025.127043.
+
+\bibitem{abhishek}
+K.~L. Abhishek \emph{et al.}, ``Developing an intelligent resume screening tool with AI-driven analysis and recommendation features,'' \emph{Appl.\ AI Lett.}, vol.~6, no.~2, Apr.~2025, Art.\ no.~e116, doi: 10.1002/ail2.116.
+
+\bibitem{chong}
+K.~W. Chong, K.~W. Ng, and Y.~H. Fu, ``Resume data extract and job recruitment chatbot features for AI-based resume screening \& analytics,'' \emph{MethodsX}, vol.~16, Jun.~2026, Art.\ no.~103775, doi: 10.1016/j.mex.2025.103775.
+
+\bibitem{xue}
+X.~Xue \emph{et al.}, ``Graph-based adaptive feature fusion neural network model for person-job fit,'' \emph{Complex Intell.\ Syst.}, vol.~11, no.~5, May~2025, Art.\ no.~234, doi: 10.1007/s40747-025-01834-8.
+
+\bibitem{li}
+J.~Li \emph{et al.}, ``Enhancing talent search ranking with role-aware expert mixtures and LLM-based fine-grained job descriptions,'' in \emph{Proc.\ Conf.\ Empirical Methods Natural Lang.\ Process.\ (EMNLP), Ind.\ Track}, Suzhou, China, 2025, pp.~185--194, doi: 10.18653/v1/2025.emnlp-industry.13.
+
+\bibitem{zhang}
+G.~Zhang, L.~Pan, F.~Tang, and F.~Yao, ``Explainable artificial intelligence in the talent recruitment process---A literature review,'' \emph{Cogent Bus.\ Manag.}, vol.~12, no.~1, 2025, Art.\ no.~2570881, doi: 10.1080/23311975.2025.2570881.
+
+\bibitem{ip}
+E.~Ip, ``Fair AI in hiring: Experimental evidence on how biased hiring algorithms and different debiasing methods affect the quality and diversity of applicants,'' \emph{Behav.\ Sci.\ Policy}, vol.~11, no.~1, pp.~44--54, Apr.~2025, doi: 10.1177/23794607251353585.
+
+\bibitem{wolfe}
+C.~R. Wolfe, ``Decision models: Jev, Kev, Mammoth, Nimble, and more,'' \emph{Deep (Learning) Focus}, Dec.~14, 2026. Accessed: Dec.~30, 2026. [Online]. Available: \url{https://cameronrwolfe.substack.com/p/decision-models}
+
+\bibitem{almeida}
+D.~Almeida, ``Introducing System One Models \& Jev,'' TypeSafe AI, Sep.~15, 2026. Accessed: Dec.~18, 2026. [Online]. Available: \url{https://typesafe.ai/blog/introducing-system-one-models-and-jev}
+
+\bibitem{choice}
+TypeSafe AI. ``Choice.'' TypeSafe AI Documentation. Accessed: Dec.~18, 2026. [Online]. Available: \url{https://docs.typesafe.ai/primitives/choice}
+
+\bibitem{kev}
+J.~Palmer, ``Introducing Kev,'' Oct.~1, 2026. Accessed: Dec.~30, 2026. [Online]. Available: \url{https://jaredpalmer.com/blog/introducing-kev}
+
+\bibitem{mammoth}
+M.~Kirkby, M.~Psenka, T.~Villeneuve, A.~Sharma, and C.~O'Neill, ``Mammoth-1 and Elephant-1: Frontier decision models,'' Base Labs, Oct.~21, 2026. Accessed: Dec.~30, 2026. [Online]. Available: \url{https://labs.baseten.co/articles/mammoth-1-and-elephant-1-frontier-decision-models}
+
+\bibitem{nimble}
+Bespoke Labs, S.~Pimpalgaonkar, A.~Ramesh, P.~Dalal, and M.~Sathiamoorthy, ``Nimble,'' 2026. Accessed: Dec.~30, 2026. [Online]. Available: \url{https://github.com/bespokelabsai/nimble}
+
+\bibitem{chinesejev}
+Z.~Wang \emph{et al.}, ``Chinese-Jev: Bringing System One model to Chinese-language tasks,'' 2026, \emph{arXiv:2609.36965}.
+
+\bibitem{primer}
+TypeSafe AI. ``AI primer.'' TypeSafe AI Documentation. Accessed: Dec.~30, 2026. [Online]. Available: \url{https://docs.typesafe.ai/introduction/machine-learning-primer}
+
+\bibitem{deepseekapi}
+DeepSeek. ``Chat Completions API.'' DeepSeek API Docs. Accessed: Dec.~18, 2026. [Online]. Available: \url{https://api-docs.deepseek.com/api/create-chat-completion/}
+
+\bibitem{kimaiyo}
+J.~Kimaiyo, ``LinkedIn data jobs dataset,'' Kaggle, 2025. Accessed: Dec.~18, 2026. [Online]. Available: \url{https://www.kaggle.com/datasets/joykimaiyo18/linkedin-data-jobs-dataset}
+
+\bibitem{ahmad}
+A.~Ahmad, ``Resumes for parsing benchmarking (EraMatch v3.0),'' Kaggle, 2026. Accessed: Dec.~18, 2026. [Online]. Available: \url{https://www.kaggle.com/datasets/anasahmad25/cv-parsing-eramatch}
+
+\bibitem{guo}
+C.~Guo, G.~Pleiss, Y.~Sun, and K.~Q. Weinberger, ``On calibration of modern neural networks,'' in \emph{Proc.\ 34th Int.\ Conf.\ Mach.\ Learn.\ (ICML)}, vol.~70, Aug.~2017, pp.~1321--1330.
+
+\bibitem{jevprice}
+TypeSafe AI. ``Models.'' TypeSafe AI Documentation. Accessed: Dec.~17, 2026. [Online]. Available: \url{https://docs.typesafe.ai/models}
+
+\bibitem{deepseekprice}
+DeepSeek. ``Models \& Pricing.'' DeepSeek API Docs. Accessed: Dec.~17, 2026. [Online]. Available: \url{https://api-docs.deepseek.com/quick_start/pricing/}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,16 @@
+# The saved SHA-256 fingerprints were taken from files with Windows line endings.
+# These rules give every checkout the same bytes, so the checks pass on any system.
+results/**/*.csv text eol=crlf
+results/**/*.json text eol=crlf
+results/**/*.txt text eol=crlf
+runs/**/*.json text eol=crlf
+runs/**/*.md text eol=crlf
+rubrics/**/*.json text eol=crlf
+job-profile/*.txt text eol=crlf
+job-profile/*.csv text eol=crlf
+
+*.gz binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.zip binary

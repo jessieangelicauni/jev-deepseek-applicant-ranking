@@ -1,0 +1,25 @@
+# Ranking: ai-automation-specialist
+
+> Ranked primarily by a transparent, per-criterion evidence score; Jev's pairwise judgment only breaks ties among candidates the transparent score alone can't separate.
+
+1. **daniel-adif-nugroho** (score=0.706 [strong=0.68 partial=0.05 none=0.27], final_score=0.7063)
+2. **cv-00270** (score=0.565 [strong=0.50 partial=0.13 none=0.37], final_score=0.5772)
+3. **cv-00214** (score=0.556 [strong=0.49 partial=0.13 none=0.38], final_score=0.5435)
+4. **cv-00284** (score=0.473 [strong=0.37 partial=0.20 none=0.43], final_score=0.4853)
+5. **cv-00231** (score=0.469 [strong=0.34 partial=0.25 none=0.40], final_score=0.4784)
+6. **cv-00205** (score=0.483 [strong=0.36 partial=0.24 none=0.40], final_score=0.4776)
+7. **cv-00234** (score=0.473 [strong=0.35 partial=0.25 none=0.40], final_score=0.4727)
+8. **cv-00213** (score=0.462 [strong=0.30 partial=0.32 none=0.38], final_score=0.4498)
+9. **cv-00224** (score=0.314 [strong=0.19 partial=0.25 none=0.56], final_score=0.3234)
+10. **cv-00254** (score=0.301 [strong=0.19 partial=0.23 none=0.58], final_score=0.3154)
+11. **cv-00285** (score=0.296 [strong=0.16 partial=0.27 none=0.57], final_score=0.3026)
+12. **cv-00253** (score=0.289 [strong=0.20 partial=0.19 none=0.62], final_score=0.2854)
+13. **cv-00210** (score=0.264 [strong=0.24 partial=0.05 none=0.71], final_score=0.2619)
+14. **cv-00247** (score=0.247 [strong=0.14 partial=0.22 none=0.64], final_score=0.2597)
+15. **cv-00297** (score=0.248 [strong=0.18 partial=0.14 none=0.68], final_score=0.2506)
+16. **cv-00261** (score=0.258 [strong=0.15 partial=0.21 none=0.64], final_score=0.2457)
+17. **cv-00242** (score=0.248 [strong=0.18 partial=0.14 none=0.68], final_score=0.2391)
+18. **cv-00258** (score=0.173 [strong=0.06 partial=0.23 none=0.71], final_score=0.1860)
+19. **cv-00259** (score=0.180 [strong=0.14 partial=0.08 none=0.78], final_score=0.1675)
+20. **cv-00286** (score=0.155 [strong=0.07 partial=0.17 none=0.76], final_score=0.1464)
+21. **cv-00283** (score=0.123 [strong=0.06 partial=0.13 none=0.81], final_score=0.1232)

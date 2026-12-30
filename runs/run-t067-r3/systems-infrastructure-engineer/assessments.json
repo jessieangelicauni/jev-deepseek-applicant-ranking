@@ -1,0 +1,3844 @@
+{
+  "cv-00201": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00201",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Skilled in Go, Python, LangChain",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.96,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Config Manager [Go, Python, Flask] \u2014 Created Data Sync Platform leveraging Go for core functionality",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 1.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.93,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.72,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.69,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.45,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.06,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.75,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "RabbitMQ, Kubernetes, Heroku, Fly.io, GCP, AWS, Anthropic, Replicate, Agile, LLM Integration, Scrum, CI/",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.94,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "Health Check Service [Go, Python, Flask] \u2014 Created gRPC Services leveraging Go for core functionality",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.98,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      }
+    ]
+  },
+  "cv-00202": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00202",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Built event-driven architecture using Java, processing 100000+ events daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.9,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.48,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.85,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.85,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.82,
+          "partial": 0.18,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.61,
+          "partial": 0.39,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.81,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.02,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.21,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.72,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "GraphQL",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.76,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Azure",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.87,
+          "none": 0.11
+        }
+      }
+    ]
+  },
+  "cv-00214": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00214",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Engineering leader with deep technical background in Python, SQL, and Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.58,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Engineering leader with deep technical background in Python, SQL, and Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.71,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.49,
+          "none": 0.51
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.67,
+          "none": 0.22
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.13,
+          "none": 0.87
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.19,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.86,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.39,
+          "none": 0.59
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.07,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "Spark",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.8,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Developed data visualization tools using Azure ML, used by 1000+ analysts",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.99,
+          "none": 0.0
+        }
+      }
+    ]
+  },
+  "cv-00221": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00221",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Engineering leader with deep technical background in Kotlin, Node.js, and Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.78,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.85,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.86,
+          "partial": 0.14,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.36,
+          "partial": 0.64,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.68,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.04,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.85,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "gRPC",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.54,
+          "none": 0.46
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "Built event-driven architecture using GraphQL, processing 10000+ events daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.23,
+          "partial": 0.76,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Azure OpenAI",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.62,
+          "none": 0.37
+        }
+      }
+    ]
+  },
+  "cv-00224": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00224",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Experienced software engineer with expertise in PHP, Java, and Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.7,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "AutoScale Monitor \u2014 Built Data Sync Platform using Go and Java, enabling automated processing and",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.98,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.88,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.49,
+          "partial": 0.51,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.52,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.67,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.14,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.84,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "Designed and implemented message queue system using gRPC, processing 5000+ messages/hour",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.95,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "Event Sourcing Engine \u2014 Developed GraphQL Server using Actix, reducing processing time by 60% through",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.82,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Hugging Face, OpenAI API, Replicate, Azure OpenAI, CI/CD, TDD, Scrum, Microservices, Agile",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.73,
+          "none": 0.26
+        }
+      }
+    ]
+  },
+  "cv-00228": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00228",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.54,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.56,
+          "partial": 0.32,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.23,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.83,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.45,
+          "partial": 0.54,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.6,
+          "partial": 0.39,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "Anthropic AWS Bedrock OpenAI API REST API Design CI/CD RAG Architecture Scrum",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.39,
+          "partial": 0.6,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.12,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.94,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Designed and implemented microservices architecture using Azure OpenAI, handling 500+ concurrent users",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.86,
+          "none": 0.09
+        }
+      }
+    ]
+  },
+  "cv-00231": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00231",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.52,
+          "none": 0.48
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python, Go, Spring Boot, LangChain, FastAPI, Supabase, SQLite, CockroachDB, gRPC, Docker, Ansible,",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.1,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Config Manager [Go, FastAPI, Spring Boot] \u2014 Created Payment Processing System leveraging Spring Boot",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.96,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.91,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.38,
+          "partial": 0.61,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.55,
+          "partial": 0.45,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "AWS, GCP, Claude API, Azure OpenAI, RAG Architecture, TDD, Microservices, REST API Design, Event-",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.79,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.05,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.15,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.83,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "Python, Go, Spring Boot, LangChain, FastAPI, Supabase, SQLite, CockroachDB, gRPC, Docker, Ansible,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.64,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "AWS, GCP, Claude API, Azure OpenAI, RAG Architecture, TDD, Microservices, REST API Design, Event-",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.74,
+          "none": 0.25
+        }
+      }
+    ]
+  },
+  "cv-00234": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00234",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Proficiency in Node.js, Java, Python",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.65,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Proficiency in Node.js, Java, Python",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.29,
+          "partial": 0.62,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.86,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.71,
+          "partial": 0.28,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.84,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.23,
+          "partial": 0.74,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.95,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.33,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "Supabase MongoDB PostgreSQL RabbitMQ Helm Docker Jenkins gRPC Fly.io Railway",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.6,
+          "none": 0.4
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Built event-driven architecture using Azure OpenAI, processing 5000+ events daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.98,
+          "none": 0.0
+        }
+      }
+    ]
+  },
+  "cv-00244": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00244",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.4,
+          "none": 0.6
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.42,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Senior technical leader specializing in backend engineering with expertise in C#, PHP, Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.78,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.87,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.75,
+          "partial": 0.25,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.69,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "REST API Design",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.7,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.1,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.41,
+          "partial": 0.59,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Implemented caching layer with Azure, reducing database load by 20%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.98,
+          "none": 0.0
+        }
+      }
+    ]
+  },
+  "cv-00252": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00252",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Designed Notification Service leveraging Java microservices architecture with Actix for caching",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.62,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.12,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Designed and implemented message queue system using Go, processing 500+ messages/hour",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.9,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.89,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.81,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.45,
+          "partial": 0.54,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "API Design Competition",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.59,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.13,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.82,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.36,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      }
+    ]
+  },
+  "cv-00254": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00254",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Optimized database queries using Java, improving query performance by 48%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.91,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.21,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.87,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.76,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.52,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.66,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.05,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.61,
+          "partial": 0.39,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "MySQL, Kubernetes, Git, Helm, Ansible, Azure, GCP, DigitalOcean, Render, Heroku, Replicate, OpenAI API,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.89,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "MySQL, Kubernetes, Git, Helm, Ansible, Azure, GCP, DigitalOcean, Render, Heroku, Replicate, OpenAI API,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.92,
+          "none": 0.07
+        }
+      }
+    ]
+  },
+  "cv-00266": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00266",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.28,
+          "none": 0.71
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Resume Parser \u2014 Created Database Proxy leveraging Go for core functionality and Rust for optimization",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.96,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.88,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.75,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.42,
+          "partial": 0.58,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.35,
+          "partial": 0.64,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.11,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.78,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Kotlin, Rust, Go, Python, LlamaIndex, Django, PostgreSQL, Elasticsearch, Jenkins, Kubernetes, ArgoCD,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.87,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "Created authentication and authorization system using GraphQL, securing 5000+ user accounts",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.87,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      }
+    ]
+  },
+  "cv-00271": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00271",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Built automated CI/CD pipelines with Java, reducing deployment time by 32%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.92,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.45,
+          "none": 0.55
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.93,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.29,
+          "partial": 0.7,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.68,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "Microservices, REST API Design, GraphQL, Event-Driven Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.78,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.19,
+          "partial": 0.35,
+          "none": 0.46
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.89,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "PlanetScale, Kubernetes, gRPC, Kafka, AWS, Azure, Render, Google Gemini, Claude API, Agile,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.72,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.49,
+          "none": 0.51
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "Microservices, REST API Design, GraphQL, Event-Driven Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.76,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.45,
+          "none": 0.54
+        }
+      }
+    ]
+  },
+  "cv-00275": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00275",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.26,
+          "none": 0.73
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.83,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.79,
+          "partial": 0.2,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.26,
+          "partial": 0.68,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "REST API Design",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.61,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.17,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.87,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Kubernetes",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.81,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "gRPC",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.56,
+          "none": 0.43
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Azure",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.63,
+          "none": 0.36
+        }
+      }
+    ]
+  },
+  "cv-00277": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00277",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "Created Auth Service leveraging Java for core functionality and C# for optimization",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.64,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.66,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.73,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.89,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.55,
+          "partial": 0.44,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.52,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.56,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.07,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.81,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Built automated CI/CD pipelines with Kubernetes, reducing deployment time by 16%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 1.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      }
+    ]
+  },
+  "cv-00285": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "cv-00285",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.71,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Task Scheduler [Flask, Gin, Python] \u2014 Designed and implemented Search Engine with Python, integrating",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.74,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.69,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.85,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.69,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.88,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.85,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.2,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.43,
+          "none": 0.57
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "Git, Jenkins, gRPC, Azure, Render, Fly.io, GCP, Railway, Azure OpenAI, Anthropic, Google Gemini, OpenAI",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.56,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Built automated CI/CD pipelines with Azure, reducing deployment time by 20%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.97,
+          "none": 0.0
+        }
+      }
+    ]
+  },
+  "daniel-adif-nugroho": {
+    "job_profile_id": "systems-infrastructure-engineer",
+    "candidate_id": "daniel-adif-nugroho",
+    "evaluations": [
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Results-driven Digital Transformation Engineer with 4+ years at PT Mattel Indonesia, specializing in Python-",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.68,
+          "partial": 0.32,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Scala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Distributed systems",
+        "evidence": "Practices: Distributed systems, scalable APIs, OEE optimization, production lifecycle analytics",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.76,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Backend infrastructure",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.78,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Backend APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.97,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "API design",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.75,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Distributed algorithms",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Data replication",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.98,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "MapReduce",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.22,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "YARN",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "HDFS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "gRPC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GraphQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  }
+}

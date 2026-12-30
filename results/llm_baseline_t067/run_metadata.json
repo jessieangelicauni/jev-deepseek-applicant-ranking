@@ -1,0 +1,74 @@
+{
+  "updated_at_utc": "2026-11-24T06:15:22.641166+00:00",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "pool_run": "runs/run-t067-r3",
+  "system_prompt_sha256": "e6276e429bbb269efe1e33181de51e098b29d1537ecbb9c7963602649c655cf1",
+  "scoring": {
+    "strong": 1,
+    "partial": 0.5,
+    "none": 0
+  },
+  "roles": {
+    "ai-automation-specialist": {
+      "n_expected": 21,
+      "n_scored": 21,
+      "n_criteria": 20,
+      "rubric_sha256": "7d3095c3dcc609e928fd4a50a0302a386a0173d9e78352cf2213ecda5c7d7088"
+    },
+    "analytics-engineer": {
+      "n_expected": 14,
+      "n_scored": 14,
+      "n_criteria": 27,
+      "rubric_sha256": "188aae0ea35c9206b74dd7a5999b56092c58a88a876871d577137fa144dbeb8c"
+    },
+    "cloud-engineer": {
+      "n_expected": 10,
+      "n_scored": 10,
+      "n_criteria": 19,
+      "rubric_sha256": "ada671fbd03a4bb207ab723f33ac6ed7ccf0d4dff628804cf757474b9f4516fb"
+    },
+    "data-analyst": {
+      "n_expected": 10,
+      "n_scored": 10,
+      "n_criteria": 16,
+      "rubric_sha256": "1da88fde97646551d66696f9f6b03fdc08b775648730dc6a02bc240021ba3fbf"
+    },
+    "data-engineer": {
+      "n_expected": 56,
+      "n_scored": 56,
+      "n_criteria": 24,
+      "rubric_sha256": "29af4063e0e23032e199b4f924591905e1f0754d75331151a3cf31293c87a66e"
+    },
+    "data-scientist": {
+      "n_expected": 27,
+      "n_scored": 27,
+      "n_criteria": 17,
+      "rubric_sha256": "5e36942a334ba89d3762a055d46119ddfadec8b2ec886eded4f34273fac32075"
+    },
+    "devops-engineer": {
+      "n_expected": 22,
+      "n_scored": 22,
+      "n_criteria": 26,
+      "rubric_sha256": "28dec4982c04d422a907376dabbe5323d437e0d158ebb06bd3925b7dc6445fe8"
+    },
+    "full-stack-ai-engineer": {
+      "n_expected": 26,
+      "n_scored": 26,
+      "n_criteria": 28,
+      "rubric_sha256": "fa598bf87d33ef12f336e2f216ff19e72ca299e979fa4f8d1d204b93a6fc4c20"
+    },
+    "ml-engineer": {
+      "n_expected": 28,
+      "n_scored": 28,
+      "n_criteria": 19,
+      "rubric_sha256": "79a156e1264c37a40cb1da839486024a3b682bcd83b005540a30b3db2eccbac0"
+    },
+    "systems-infrastructure-engineer": {
+      "n_expected": 17,
+      "n_scored": 17,
+      "n_criteria": 22,
+      "rubric_sha256": "39fceec8f29c05741e1d0266125da4306fb8fc04620c990f5f784599455ea18a"
+    }
+  }
+}

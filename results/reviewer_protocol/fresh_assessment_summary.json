@@ -1,0 +1,203 @@
+{
+  "plan": {
+    "scenario": "reassess-archived",
+    "roles": [
+      "ai-automation-specialist",
+      "analytics-engineer",
+      "cloud-engineer",
+      "data-analyst",
+      "data-engineer",
+      "data-scientist",
+      "devops-engineer",
+      "full-stack-ai-engineer",
+      "ml-engineer",
+      "systems-infrastructure-engineer"
+    ],
+    "cv_count": 100,
+    "controlled_pairs": 120,
+    "order_repeats": 2,
+    "thresholds": [
+      0.64,
+      0.67,
+      0.7
+    ],
+    "jev": "jev-1.14.0",
+    "deepseek": "deepseek-flash",
+    "dataset_digest": "2d794a268b8b9a0fde5c8711",
+    "encoder_revision": null,
+    "input_digest": "1fcde1351947f7f6dc07e72f",
+    "archived_pool_digest": "a36da632947d308c1d3d6df8",
+    "planned_jev_calls_excluding_retries": 462
+  },
+  "roles": {
+    "ai-automation-specialist": {
+      "cvs": 21,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.961904761904762,
+          "new_top_five_members": 0,
+          "criterion_matches": 415,
+          "criterion_comparisons": 420
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        1,
+        1
+      ]
+    },
+    "analytics-engineer": {
+      "cvs": 14,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9560439560439562,
+          "new_top_five_members": 0,
+          "criterion_matches": 374,
+          "criterion_comparisons": 378
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "cloud-engineer": {
+      "cvs": 10,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9999999999999999,
+          "new_top_five_members": 0,
+          "criterion_matches": 190,
+          "criterion_comparisons": 190
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "data-analyst": {
+      "cvs": 10,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9999999999999999,
+          "new_top_five_members": 0,
+          "criterion_matches": 158,
+          "criterion_comparisons": 160
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "data-engineer": {
+      "cvs": 56,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9729906144851377,
+          "new_top_five_members": 0,
+          "criterion_matches": 1335,
+          "criterion_comparisons": 1344
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "data-scientist": {
+      "cvs": 27,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 1.0,
+          "new_top_five_members": 0,
+          "criterion_matches": 453,
+          "criterion_comparisons": 459
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "devops-engineer": {
+      "cvs": 22,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9891563402146231,
+          "new_top_five_members": 0,
+          "criterion_matches": 565,
+          "criterion_comparisons": 572
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "full-stack-ai-engineer": {
+      "cvs": 26,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9753846153846154,
+          "new_top_five_members": 1,
+          "criterion_matches": 716,
+          "criterion_comparisons": 728
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        1
+      ]
+    },
+    "ml-engineer": {
+      "cvs": 28,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9788359788359787,
+          "new_top_five_members": 0,
+          "criterion_matches": 525,
+          "criterion_comparisons": 532
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        0
+      ]
+    },
+    "systems-infrastructure-engineer": {
+      "cvs": 17,
+      "between_fresh_runs": [
+        {
+          "kendall_tau_b": 0.9117647058823529,
+          "new_top_five_members": 2,
+          "criterion_matches": 373,
+          "criterion_comparisons": 374
+        }
+      ],
+      "new_top_five_members_vs_archive": [
+        0,
+        2
+      ]
+    }
+  },
+  "journal": {
+    "attempts_by_status": [
+      {
+        "model": "jev-1.14.0",
+        "status": "ok",
+        "count": 462
+      }
+    ],
+    "utc_window": [
+      "2026-12-17T03:25:22.160509+00:00",
+      "2026-12-17T03:27:26.115394+00:00"
+    ],
+    "reported_input_tokens": 1590874,
+    "reported_output_tokens": 450582
+  },
+  "mean_kendall_tau_b": 0.9746080972751425,
+  "criterion_matches": 5104,
+  "criterion_comparisons": 5157,
+  "roles_with_changed_top_five": 2
+}

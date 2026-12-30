@@ -1,0 +1,5854 @@
+{
+  "cv-00211": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00211",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.72,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Kubernetes, Docker, GitLab CI, CircleCI, GitHub Actions, Grafana, Thanos, AWS, Hetzner, Kubeflow,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.36,
+          "partial": 0.63,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Kubernetes, Docker, GitLab CI, CircleCI, GitHub Actions, Grafana, Thanos, AWS, Hetzner, Kubeflow,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.32,
+          "partial": 0.62,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built CI/CD pipelines using CircleCI, reducing deployment time from 16s to 355ms",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.92,
+          "partial": 0.08,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Seasoned software professional with deep expertise in Rust, YAML, and Python",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.75,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Rust, YAML, Python, Go, CloudFormation, Ansible, Pulumi, ArgoCD, Helm, Buildah, Linkerd, Podman,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.69,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.66,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00226": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00226",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.61,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.16,
+          "none": 0.84
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.59,
+          "partial": 0.3,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Docker",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.38,
+          "partial": 0.56,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.74,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python, Bash, YAML and proven ability to influence C-level decisions",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.52,
+          "partial": 0.43,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "Python, Bash, YAML and proven ability to influence C-level decisions",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.72,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.26,
+          "partial": 0.55,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00227": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00227",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.49,
+          "none": 0.51
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.07,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.37,
+          "partial": 0.59,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.59,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.77,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Seasoned software professional with deep expertise in PowerShell, Python, and HCL",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.32,
+          "partial": 0.65,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.64,
+          "none": 0.34
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.52,
+          "none": 0.42
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00228": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00228",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.2,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.21,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.33,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Anthropic AWS Bedrock OpenAI API REST API Design CI/CD RAG Architecture Scrum",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.72,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.22,
+          "none": 0.73
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.35,
+          "partial": 0.42,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "PostgreSQL Nginx Ansible Git Terraform DigitalOcean Cloudflare Fly.io Vercel Replicate",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.78,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "PostgreSQL Nginx Ansible Git Terraform DigitalOcean Cloudflare Fly.io Vercel Replicate",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.55,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00231": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00231",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.1,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.35,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Python, Go, Spring Boot, LangChain, FastAPI, Supabase, SQLite, CockroachDB, gRPC, Docker, Ansible,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.8,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built automated CI/CD pipelines with Cassandra, reducing deployment time by 66%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.81,
+          "partial": 0.19,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python, Go, Spring Boot, LangChain, FastAPI, Supabase, SQLite, CockroachDB, gRPC, Docker, Ansible,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.43,
+          "partial": 0.53,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Config Manager [Go, FastAPI, Spring Boot] \u2014 Created Payment Processing System leveraging Spring Boot",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.71,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "Mentored team of 2 junior developers on Git best practices",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.8,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.37,
+          "none": 0.62
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00234": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00234",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "Implemented caching layer with Terraform, reducing database load by 49%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.72,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.18,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Supabase MongoDB PostgreSQL RabbitMQ Helm Docker Jenkins gRPC Fly.io Railway",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.82,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built automated CI/CD pipelines with RabbitMQ, reducing deployment time by 44%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.67,
+          "partial": 0.33,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Proficiency in Node.js, Java, Python",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.73,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "Supabase MongoDB PostgreSQL RabbitMQ Helm Docker Jenkins gRPC Fly.io Railway",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.75,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00235": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00235",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.4,
+          "none": 0.6
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built secure CI/CD pipeline using SonarQube, preventing 500+ security issues",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.59,
+          "partial": 0.41,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Created vulnerability management program using Python, reducing CVEs by 54%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.58,
+          "partial": 0.4,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "Seasoned software professional with deep expertise in C, PowerShell, and Bash",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.71,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "C, PowerShell, Bash, Python, Go, Snort, OWASP ZAP, SonarQube, Hashicorp Vault, Elasticsearch,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.65,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "PostgreSQL, Redis, MongoDB, GCP Security Command Center, AWS Security Hub, Azure Sentinel,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.72,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "Implemented security monitoring using Elasticsearch, detecting 100+ threats",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.99,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00236": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00236",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.61,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.41,
+          "partial": 0.55,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.65,
+          "partial": 0.28,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.66,
+          "partial": 0.33,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "Expertise in YAML, Bash, Rust with",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.67,
+          "none": 0.16
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Feature Store \u2014 Designed Secrets Management leveraging Go microservices architecture with Rust for caching",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.1,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.35,
+          "partial": 0.48,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00239": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00239",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.47,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.13,
+          "none": 0.87
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.2,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built automated CI/CD pipelines with Kafka, reducing deployment time by 17%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.77,
+          "partial": 0.23,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "Git",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.76,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.61,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "Created authentication and authorization system using Elasticsearch, securing 500+ user accounts",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.99,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00240": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00240",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.71,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Established chaos engineering practices using Kubernetes, improving system resilience",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.63,
+          "partial": 0.36,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Rust Go Bash Python Crossplane CloudFormation ArgoCD Docker Istio Kubernetes",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.64,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built CI/CD pipelines using Kubernetes, reducing deployment time from 19s to 491ms",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.88,
+          "partial": 0.12,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Rust Go Bash Python Crossplane CloudFormation ArgoCD Docker Istio Kubernetes",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.78,
+          "none": 0.16
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "Proficiency in Rust, Go, Bash",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.38,
+          "partial": 0.61,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Proficiency in Rust, Go, Bash",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.74,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.57,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00244": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00244",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.46,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.17,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "Built event-driven architecture using Ansible, processing 100+ events daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.8,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built automated CI/CD pipelines with Railway, reducing deployment time by 69%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.83,
+          "partial": 0.17,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.23,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.14,
+          "none": 0.84
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Senior technical leader specializing in backend engineering with expertise in C#, PHP, Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.81,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.66,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "Mentored team of 8 junior developers on PostgreSQL best practices",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.96,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00245": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00245",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.54,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.16,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Kubernetes",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.75,
+          "partial": 0.24,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.21,
+          "none": 0.76
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.36,
+          "partial": 0.61,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Engineering leader with deep technical background in Python, HCL, and YAML",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.47,
+          "partial": 0.5,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.61,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.26,
+          "partial": 0.56,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00255": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00255",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.22,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Resume Parser [Python, C, Burp Suite] \u2014 Designed Security Dashboard leveraging Python microservices",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.87,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "Seasoned software professional with deep expertise in Bash, C, and PowerShell",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.8,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Vector Search API [PowerShell, Go, Metasploit] \u2014 Implemented Security Compliance Tool using",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.82,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "Built security automation using PostgreSQL, reducing incident response time by 19%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 1.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "Created security awareness training using Elasticsearch, reducing phishing clicks by 31%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.98,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00265": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00265",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.15,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built secure CI/CD pipeline using SAST/DAST, preventing 100000+ security issues",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.59,
+          "partial": 0.41,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Proficiency in C, Python, Rust",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.84,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.45,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "Redis, PostgreSQL, Elasticsearch, MongoDB, AWS Security Hub, GCP Security Command Center,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.84,
+          "none": 0.16
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "Redis, PostgreSQL, Elasticsearch, MongoDB, AWS Security Hub, GCP Security Command Center,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.86,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00266": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00266",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Kotlin, Rust, Go, Python, LlamaIndex, Django, PostgreSQL, Elasticsearch, Jenkins, Kubernetes, ArgoCD,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.8,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.88,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Kotlin, Rust, Go, Python, LlamaIndex, Django, PostgreSQL, Elasticsearch, Jenkins, Kubernetes, ArgoCD,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.79,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Resume Parser \u2014 Created Database Proxy leveraging Go for core functionality and Rust for optimization",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.83,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.53,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "Kotlin, Rust, Go, Python, LlamaIndex, Django, PostgreSQL, Elasticsearch, Jenkins, Kubernetes, ArgoCD,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.86,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "Kotlin, Rust, Go, Python, LlamaIndex, Django, PostgreSQL, Elasticsearch, Jenkins, Kubernetes, ArgoCD,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.8,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00268": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00268",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.67,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.26,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Created monitoring and alerting system using Kubernetes, reducing MTTR by 34%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.53,
+          "partial": 0.46,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.24,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.79,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Implemented log aggregation using Python, processing 50000+ logs/day",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.69,
+          "partial": 0.3,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Expert in HCL, Go, Terraform with track record of building and scaling engineering teams",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.76,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.56,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00280": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00280",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.15,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "Built automation scripts using Ansible, saving 14+ hours/month",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.84,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Docker",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.56,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Created user training materials using Python, training 1000+ employees",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.18,
+          "partial": 0.8,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.45,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.39,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00281": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00281",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.3,
+          "none": 0.7
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.24,
+          "none": 0.76
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "CI/CD",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.73,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "Git",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.76,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "PostgreSQL",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.93,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "Elasticsearch",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.75,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00283": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00283",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.85,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.16,
+          "none": 0.84
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Implemented security scanning using Kubernetes, identifying 5000+ vulnerabilities",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.53,
+          "partial": 0.46,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.63,
+          "partial": 0.31,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built CI/CD pipelines using Buildah, reducing deployment time from 19s to 460ms",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.79,
+          "partial": 0.21,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "solutions using YAML, Python, Bash",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.82,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "solutions using YAML, Python, Bash",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.81,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.42,
+          "none": 0.56
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00286": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00286",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.81,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.19,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.06,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "Kubernetes",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.61,
+          "partial": 0.36,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.48,
+          "none": 0.46
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "Built CI/CD pipelines using Alibaba Cloud, reducing deployment time from 15s to 434ms",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.78,
+          "partial": 0.22,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.07,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.1,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "Built automated backup solution using Go, ensuring 100% data protection",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.92,
+          "partial": 0.07,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.53,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.86,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00296": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00296",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.73,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "Created monitoring and alerting system using Ansible, reducing MTTR by 29%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.79,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "YAML, PowerShell, Bash, HCL, Pulumi, Ansible, CloudFormation, CDK, Helm, Envoy, Kubernetes, Docker,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.45,
+          "partial": 0.54,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "YAML, PowerShell, Bash, HCL, Pulumi, Ansible, CloudFormation, CDK, Helm, Envoy, Kubernetes, Docker,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.67,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.56,
+          "partial": 0.43,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "YAML, PowerShell, Bash, HCL, Pulumi, Ansible, CloudFormation, CDK, Helm, Envoy, Kubernetes, Docker,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.7,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.56,
+          "none": 0.16
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.27,
+          "none": 0.71
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00299": {
+    "job_profile_id": "devops-engineer",
+    "candidate_id": "cv-00299",
+    "evaluations": [
+      {
+        "requirement": "Linux",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.82,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Terraform",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.34,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Ansible",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.14,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Puppet",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "EC2",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "EBS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "S3",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Lambda",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Kubernetes",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.44,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "EKS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Docker",
+        "evidence": "Docker",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.18,
+          "partial": 0.76,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Diode",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "CI/CD",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.92,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python, HCL, Bash with track record of building and scaling engineering teams",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.59,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "Bash",
+        "evidence": "Python, HCL, Bash with track record of building and scaling engineering teams",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.73,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Go",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Git",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.26,
+          "none": 0.72
+        }
+      },
+      {
+        "requirement": "Hadoop",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Spark",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "PostgreSQL",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.63,
+          "none": 0.34
+        }
+      },
+      {
+        "requirement": "Elasticsearch",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Hive",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Drill",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Impala",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Trino",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Presto",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  }
+}

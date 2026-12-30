@@ -1,0 +1,35 @@
+[project]
+name = "candidate-ranking"
+version = "0.1.0"
+description = "Code and data for: How Consistent Are Jev and DeepSeek? A Rubric-Based Evaluation of Applicant Assessment and Ranking"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "langfuse>=2.0.0,<3.0.0",
+    "pydantic>=2.9.0",
+    "pypdf>=5.1.0",
+    "requests>=2.32.0",
+    "torch>=2.13.0",
+    "sentence-transformers>=5.7.0",
+    "transformers<5",
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "python-dotenv>=1.2.3",
+    "einops>=0.8.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+figures = [
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

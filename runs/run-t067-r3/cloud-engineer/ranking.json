@@ -1,0 +1,2401 @@
+{
+  "job_profile_id": "cloud-engineer",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "cv-00240",
+      "final_score": 0.2836842105263158,
+      "criterion_score": 0.2836842105263158,
+      "profile": {
+        "strong": 0.13736842105263158,
+        "partial": 0.29263157894736846,
+        "none": 0.57
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.215,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.43,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.27,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.5,
+            "none": 0.48
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.94,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.4,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.74,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.14,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.16,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.17,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9299999999999999,
+          "probabilities": {
+            "strong": 0.87,
+            "partial": 0.12,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.66,
+          "probabilities": {
+            "strong": 0.32,
+            "partial": 0.68,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.63,
+          "probabilities": {
+            "strong": 0.35,
+            "partial": 0.56,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.855,
+          "probabilities": {
+            "strong": 0.72,
+            "partial": 0.27,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5900000000000001,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.8,
+            "none": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00211",
+      "final_score": 0.2448684210526316,
+      "criterion_score": 0.23236842105263159,
+      "profile": {
+        "strong": 0.08578947368421053,
+        "partial": 0.2931578947368421,
+        "none": 0.6210526315789474
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.305,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.61,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.46,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.84,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.76,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.16,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.88,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.22,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5700000000000001,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.86,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45999999999999996,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.7,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.7,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.56,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.3,
+            "none": 0.69
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00201",
+      "final_score": 0.19748248745935051,
+      "criterion_score": 0.20973684210526314,
+      "profile": {
+        "strong": 0.08736842105263158,
+        "partial": 0.24473684210526317,
+        "none": 0.6678947368421052
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.205,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.41,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.14,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7849999999999999,
+          "probabilities": {
+            "strong": 0.57,
+            "partial": 0.43,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9099999999999999,
+          "probabilities": {
+            "strong": 0.83,
+            "partial": 0.16,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.23,
+            "partial": 0.55,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.8,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.97,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00231",
+      "final_score": 0.18201754385964913,
+      "criterion_score": 0.18526315789473685,
+      "profile": {
+        "strong": 0.05894736842105264,
+        "partial": 0.25263157894736843,
+        "none": 0.6884210526315789
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.25,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.5,
+            "none": 0.5
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.94,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.93,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.95,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.25,
+            "none": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00266",
+      "final_score": 0.1787719298245614,
+      "criterion_score": 0.17552631578947367,
+      "profile": {
+        "strong": 0.01842105263157895,
+        "partial": 0.31421052631578944,
+        "none": 0.6673684210526316
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.71,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.92,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.365,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.45,
+            "none": 0.41
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.63,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.38,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.76,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.95,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.27,
+            "none": 0.73
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00224",
+      "final_score": 0.15695439179343706,
+      "criterion_score": 0.1557894736842105,
+      "profile": {
+        "strong": 0.02368421052631579,
+        "partial": 0.26421052631578945,
+        "none": 0.7121052631578947
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.89,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.06,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.3,
+            "partial": 0.69,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.32,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.86,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.97,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00255",
+      "final_score": 0.14230362534242583,
+      "criterion_score": 0.14394736842105263,
+      "profile": {
+        "strong": 0.03789473684210526,
+        "partial": 0.21210526315789474,
+        "none": 0.75
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.28,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.56,
+            "none": 0.44
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.10500000000000001,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.11,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.12,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.95,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.81,
+          "probabilities": {
+            "strong": 0.63,
+            "partial": 0.36,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.115,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.23,
+            "none": 0.77
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.15,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.69,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.34500000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.67,
+            "none": 0.32
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00271",
+      "final_score": 0.13532133822929415,
+      "criterion_score": 0.1318421052631579,
+      "profile": {
+        "strong": 0.01368421052631579,
+        "partial": 0.23631578947368423,
+        "none": 0.75
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.305,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.61,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.325,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.25,
+            "none": 0.55
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.17,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.56,
+            "none": 0.4
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.55,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.94,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.97,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00289",
+      "final_score": 0.12798245614035086,
+      "criterion_score": 0.1326315789473684,
+      "profile": {
+        "strong": 0.01842105263157895,
+        "partial": 0.22842105263157894,
+        "none": 0.7531578947368421
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.87,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.20500000000000002,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.21,
+            "none": 0.69
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5700000000000001,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.86,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24000000000000002,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.28,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.24,
+            "none": 0.76
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.365,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.73,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.69,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00242",
+      "final_score": 0.12026315789473682,
+      "criterion_score": 0.12026315789473682,
+      "profile": {
+        "strong": 0.04473684210526316,
+        "partial": 0.15105263157894738,
+        "none": 0.8042105263157895
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.87,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "VPC Design",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Subnetting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Security Groups",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Routing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Load Balancers",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Network Gateways",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "IPv6",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "C++",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9199999999999999,
+          "probabilities": {
+            "strong": 0.85,
+            "partial": 0.14,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Network Protocols",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Troubleshooting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Network Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.84,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Microservices",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Distributed Systems",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.205,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.41,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "Temporal",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.115,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.23,
+            "none": 0.77
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.9230769230769231,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00201||cv-00211": [
+        "cv-00211",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00211||cv-00231": [
+        "cv-00211",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00201||cv-00231": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00224||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00255||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00266||cv-00289": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00266||cv-00271": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00224||cv-00255": [
+        "cv-00224",
+        "cv-00224",
+        "cv-00224"
+      ],
+      "cv-00224||cv-00289": [
+        "cv-00224",
+        "cv-00224",
+        "cv-00224"
+      ],
+      "cv-00224||cv-00271": [
+        "cv-00224",
+        "cv-00224",
+        "cv-00224"
+      ],
+      "cv-00255||cv-00289": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00255||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00255"
+      ],
+      "cv-00271||cv-00289": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00201||cv-00211": [
+        0.85,
+        0.91,
+        0.92
+      ],
+      "cv-00211||cv-00231": [
+        0.87,
+        0.86,
+        0.89
+      ],
+      "cv-00201||cv-00231": [
+        0.78,
+        0.74,
+        0.7
+      ],
+      "cv-00224||cv-00266": [
+        0.84,
+        0.85,
+        0.82
+      ],
+      "cv-00255||cv-00266": [
+        0.93,
+        0.91,
+        0.92
+      ],
+      "cv-00266||cv-00289": [
+        0.94,
+        0.92,
+        0.93
+      ],
+      "cv-00266||cv-00271": [
+        0.81,
+        0.95,
+        0.8
+      ],
+      "cv-00224||cv-00255": [
+        0.78,
+        0.77,
+        0.73
+      ],
+      "cv-00224||cv-00289": [
+        0.91,
+        0.88,
+        0.89
+      ],
+      "cv-00224||cv-00271": [
+        0.52,
+        0.8,
+        0.55
+      ],
+      "cv-00255||cv-00289": [
+        0.69,
+        0.71,
+        0.74
+      ],
+      "cv-00255||cv-00271": [
+        0.52,
+        0.51,
+        0.54
+      ],
+      "cv-00271||cv-00289": [
+        0.85,
+        0.83,
+        0.84
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "cv-00240",
+        "cv-00211",
+        "cv-00201",
+        "cv-00231",
+        "cv-00266",
+        "cv-00224",
+        "cv-00255",
+        "cv-00271",
+        "cv-00289",
+        "cv-00242"
+      ],
+      [
+        "cv-00240",
+        "cv-00211",
+        "cv-00201",
+        "cv-00231",
+        "cv-00266",
+        "cv-00224",
+        "cv-00255",
+        "cv-00271",
+        "cv-00289",
+        "cv-00242"
+      ],
+      [
+        "cv-00240",
+        "cv-00211",
+        "cv-00201",
+        "cv-00231",
+        "cv-00266",
+        "cv-00224",
+        "cv-00255",
+        "cv-00271",
+        "cv-00289",
+        "cv-00242"
+      ]
+    ]
+  }
+}

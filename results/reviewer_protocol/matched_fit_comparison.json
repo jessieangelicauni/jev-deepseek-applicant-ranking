@@ -1,0 +1,7939 @@
+{
+  "arms": {
+    "overall": {
+      "n_jev": 160,
+      "n_deepseek": 80,
+      "match": 80,
+      "mean_jev_selected_probability": 0.67675,
+      "jev_brier_vs_deepseek_label": 0.6921875,
+      "n_non_tied_archive": 140,
+      "jev_agreement_with_non_tied_archive": 0.5285714285714286,
+      "by_archived_gap": {
+        "close": {
+          "decisions": 76,
+          "match": 36
+        },
+        "separated": {
+          "decisions": 64,
+          "match": 32
+        },
+        "tied": {
+          "decisions": 20,
+          "match": 12
+        }
+      }
+    },
+    "technical": {
+      "n_jev": 160,
+      "n_deepseek": 80,
+      "match": 64,
+      "mean_jev_selected_probability": 0.6503125,
+      "jev_brier_vs_deepseek_label": 0.76148375,
+      "n_non_tied_archive": 140,
+      "jev_agreement_with_non_tied_archive": 0.5071428571428571,
+      "by_archived_gap": {
+        "close": {
+          "decisions": 76,
+          "match": 28
+        },
+        "separated": {
+          "decisions": 64,
+          "match": 24
+        },
+        "tied": {
+          "decisions": 20,
+          "match": 12
+        }
+      }
+    }
+  },
+  "technical_minus_overall_agreement_ci95": [
+    -0.2785924369747899,
+    0.10526315789473684
+  ],
+  "unique_pairs": 40,
+  "request_journals": [
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:53:51.336728+00:00",
+        "2026-12-17T08:54:13.035714+00:00"
+      ],
+      "reported_input_tokens": 214086,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:53:51.376802+00:00",
+        "2026-12-17T08:54:13.758157+00:00"
+      ],
+      "reported_input_tokens": 274394,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:53:51.344611+00:00",
+        "2026-12-17T08:54:11.962940+00:00"
+      ],
+      "reported_input_tokens": 220332,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:53:51.360314+00:00",
+        "2026-12-17T08:54:10.646805+00:00"
+      ],
+      "reported_input_tokens": 193642,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:53:51.354533+00:00",
+        "2026-12-17T08:54:10.673402+00:00"
+      ],
+      "reported_input_tokens": 247774,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:53:51.368840+00:00",
+        "2026-12-17T08:54:13.611490+00:00"
+      ],
+      "reported_input_tokens": 247108,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:54:10.969866+00:00",
+        "2026-12-17T08:54:33.087432+00:00"
+      ],
+      "reported_input_tokens": 237786,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:54:11.008626+00:00",
+        "2026-12-17T08:54:33.478564+00:00"
+      ],
+      "reported_input_tokens": 245958,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:54:12.273741+00:00",
+        "2026-12-17T08:54:31.939950+00:00"
+      ],
+      "reported_input_tokens": 245196,
+      "reported_output_tokens": 1296
+    },
+    {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 16
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 32
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:54:13.329844+00:00",
+        "2026-12-17T08:54:35.894436+00:00"
+      ],
+      "reported_input_tokens": 191390,
+      "reported_output_tokens": 1296
+    }
+  ],
+  "observations": [
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.06,
+        "right": 0.92,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.07,
+        "right": 0.91,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.04,
+        "right": 0.95,
+        "tie": 0.01
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.06,
+        "right": 0.93,
+        "tie": 0.01
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.73,
+        "right": 0.24,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.76,
+        "right": 0.21,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.8,
+        "right": 0.18,
+        "tie": 0.02
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.79,
+        "right": 0.19,
+        "tie": 0.02
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.22499999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-004",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.24,
+        "right": 0.67,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.24,
+        "right": 0.66,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.76,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.74,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.12,
+        "right": 0.83,
+        "tie": 0.05
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.14,
+        "right": 0.81,
+        "tie": 0.05
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.48,
+        "right": 0.45,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.53,
+        "right": 0.42,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04999999999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.46,
+        "right": 0.41,
+        "tie": 0.13
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.44,
+        "right": 0.43,
+        "tie": 0.13
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.54,
+        "right": 0.37,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.56,
+        "right": 0.35,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.08,
+        "right": 0.88,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.1,
+        "right": 0.86,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.78,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.78,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-012",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.6,
+        "right": 0.32,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.59,
+        "right": 0.33,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.69,
+        "right": 0.29,
+        "tie": 0.02
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.7,
+        "right": 0.28,
+        "tie": 0.02
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.16,
+        "right": 0.72,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.12,
+        "right": 0.78,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.8,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.2,
+        "right": 0.77,
+        "tie": 0.03
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.07500000000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-024",
+        "paircv-034"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.52,
+        "right": 0.34,
+        "tie": 0.14
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.54,
+        "right": 0.31,
+        "tie": 0.15
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.64,
+        "right": 0.29,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.62,
+        "right": 0.31,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.2,
+        "right": 0.67,
+        "tie": 0.13
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.21,
+        "right": 0.67,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.2,
+        "right": 0.73,
+        "tie": 0.07
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.74,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.018518000000000007,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.57,
+        "right": 0.2,
+        "tie": 0.23
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.52,
+        "right": 0.22,
+        "tie": 0.26
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.59,
+        "right": 0.25,
+        "tie": 0.16
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.63,
+        "right": 0.22,
+        "tie": 0.15
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.24,
+        "right": 0.52,
+        "tie": 0.24
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.24,
+        "right": 0.5,
+        "tie": 0.26
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.31,
+        "right": 0.49,
+        "tie": 0.2
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.37,
+        "right": 0.44,
+        "tie": 0.19
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-006",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.36,
+        "right": 0.44,
+        "tie": 0.2
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.39,
+        "right": 0.41,
+        "tie": 0.2
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.37,
+        "right": 0.46,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.34,
+        "right": 0.5,
+        "tie": 0.16
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.22,
+        "right": 0.62,
+        "tie": 0.16
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.22,
+        "right": 0.61,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.25,
+        "right": 0.63,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.25,
+        "right": 0.61,
+        "tie": 0.14
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05555600000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.21,
+        "right": 0.65,
+        "tie": 0.14
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.21,
+        "right": 0.65,
+        "tie": 0.14
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.16,
+        "right": 0.77,
+        "tie": 0.07
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.16,
+        "right": 0.76,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.67,
+        "right": 0.18,
+        "tie": 0.15
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.64,
+        "right": 0.21,
+        "tie": 0.15
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.69,
+        "right": 0.21,
+        "tie": 0.1
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.7,
+        "right": 0.19,
+        "tie": 0.11
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.83,
+        "right": 0.08,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.85,
+        "right": 0.07,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.85,
+        "right": 0.1,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.84,
+        "right": 0.1,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.12,
+        "right": 0.75,
+        "tie": 0.13
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.1,
+        "right": 0.77,
+        "tie": 0.13
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.16,
+        "right": 0.71,
+        "tie": 0.13
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.16,
+        "right": 0.72,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-012"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.74,
+        "right": 0.02,
+        "tie": 0.24
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.72,
+        "right": 0.03,
+        "tie": 0.25
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.84,
+        "right": 0.02,
+        "tie": 0.14
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.86,
+        "right": 0.02,
+        "tie": 0.12
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.12,
+        "right": 0.57,
+        "tie": 0.31
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.1,
+        "right": 0.62,
+        "tie": 0.28
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.07,
+        "right": 0.74,
+        "tie": 0.19
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.1,
+        "right": 0.71,
+        "tie": 0.19
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05263200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.87,
+        "right": 0.06,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.87,
+        "right": 0.05,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.92,
+        "right": 0.04,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.9,
+        "right": 0.05,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.09,
+        "right": 0.82,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.1,
+        "right": 0.8,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.05,
+        "right": 0.9,
+        "tie": 0.05
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.06,
+        "right": 0.88,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-025",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.64,
+        "right": 0.21,
+        "tie": 0.15
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.63,
+        "right": 0.21,
+        "tie": 0.16
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.66,
+        "right": 0.23,
+        "tie": 0.11
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.66,
+        "right": 0.25,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.18,
+        "right": 0.65,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.17,
+        "right": 0.68,
+        "tie": 0.15
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.12,
+        "right": 0.77,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.13,
+        "right": 0.77,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-028",
+        "paircv-035"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.27,
+        "right": 0.29,
+        "tie": 0.44
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.21,
+        "right": 0.32,
+        "tie": 0.47
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.29,
+        "right": 0.4,
+        "tie": 0.31
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.3,
+        "right": 0.39,
+        "tie": 0.31
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.14,
+        "right": 0.42,
+        "tie": 0.44
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.13,
+        "right": 0.43,
+        "tie": 0.44
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.23,
+        "right": 0.45,
+        "tie": 0.32
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.18,
+        "right": 0.48,
+        "tie": 0.34
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-006"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.54,
+        "right": 0.24,
+        "tie": 0.22
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.53,
+        "right": 0.25,
+        "tie": 0.22
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.54,
+        "right": 0.29,
+        "tie": 0.17
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.6,
+        "right": 0.24,
+        "tie": 0.16
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.05,
+        "right": 0.77,
+        "tie": 0.18
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.05,
+        "right": 0.77,
+        "tie": 0.18
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.07,
+        "right": 0.82,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.05,
+        "right": 0.84,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-008"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.37,
+        "right": 0.26,
+        "tie": 0.37
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.37,
+        "right": 0.25,
+        "tie": 0.38
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.43,
+        "right": 0.37,
+        "tie": 0.2
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.45,
+        "right": 0.34,
+        "tie": 0.21
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.35,
+        "right": 0.28,
+        "tie": 0.37
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.34,
+        "right": 0.26,
+        "tie": 0.4
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.48,
+        "right": 0.32,
+        "tie": 0.2
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.39,
+        "right": 0.37,
+        "tie": 0.24
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.09375,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.23,
+        "right": 0.68,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.27,
+        "right": 0.65,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.29,
+        "right": 0.65,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.29,
+        "right": 0.66,
+        "tie": 0.05
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.65,
+        "right": 0.3,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.67,
+        "right": 0.28,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.68,
+        "right": 0.29,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.64,
+        "right": 0.32,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.28,
+        "right": 0.61,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.28,
+        "right": 0.6,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.36,
+        "right": 0.56,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.35,
+        "right": 0.55,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.72,
+        "right": 0.18,
+        "tie": 0.1
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.77,
+        "right": 0.15,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.64,
+        "right": 0.27,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.62,
+        "right": 0.29,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.04166700000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-019"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.42,
+        "right": 0.5,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.49,
+        "right": 0.45,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.38,
+        "right": 0.58,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.35,
+        "right": 0.61,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.48,
+        "right": 0.44,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.49,
+        "right": 0.44,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.56,
+        "right": 0.39,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.57,
+        "right": 0.38,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.71,
+        "right": 0.22,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.71,
+        "right": 0.22,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.55,
+        "right": 0.37,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.53,
+        "right": 0.38,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.14,
+        "right": 0.8,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.17,
+        "right": 0.75,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.22,
+        "right": 0.69,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.25,
+        "right": 0.67,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.062499999999999986,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-003",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.47,
+        "right": 0.49,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.51,
+        "right": 0.46,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.4,
+        "right": 0.56,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.4,
+        "right": 0.57,
+        "tie": 0.03
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.49,
+        "right": 0.47,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 1.0,
+        "left": 0.0,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.42,
+        "right": 0.53,
+        "tie": 0.05
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 1.0,
+        "left": 0.0,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.52,
+        "right": 0.45,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.54,
+        "right": 0.43,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.75,
+        "left": 0.25,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.08333299999999999,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-019",
+        "paircv-038"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.42,
+        "right": 0.29,
+        "tie": 0.29
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.43,
+        "right": 0.31,
+        "tie": 0.26
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.43,
+        "right": 0.35,
+        "tie": 0.22
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.46,
+        "right": 0.33,
+        "tie": 0.21
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.16,
+        "right": 0.61,
+        "tie": 0.23
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.16,
+        "right": 0.58,
+        "tie": 0.26
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.24,
+        "right": 0.56,
+        "tie": 0.2
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.3,
+        "right": 0.52,
+        "tie": 0.18
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-032"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.16,
+        "right": 0.63,
+        "tie": 0.21
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.18,
+        "right": 0.65,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.21,
+        "right": 0.63,
+        "tie": 0.16
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.22,
+        "right": 0.63,
+        "tie": 0.15
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.63,
+        "right": 0.17,
+        "tie": 0.2
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.67,
+        "right": 0.16,
+        "tie": 0.17
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.7,
+        "right": 0.19,
+        "tie": 0.11
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.73,
+        "right": 0.18,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.029411999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-027"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.05,
+        "right": 0.78,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.04,
+        "right": 0.81,
+        "tie": 0.15
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.04,
+        "right": 0.84,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.06,
+        "right": 0.81,
+        "tie": 0.13
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.69,
+        "right": 0.16,
+        "tie": 0.15
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.68,
+        "right": 0.13,
+        "tie": 0.19
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.79,
+        "right": 0.12,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.77,
+        "right": 0.13,
+        "tie": 0.1
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.02941100000000002,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-008",
+        "paircv-029"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.14,
+        "right": 0.48,
+        "tie": 0.38
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.13,
+        "right": 0.53,
+        "tie": 0.34
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.14,
+        "right": 0.64,
+        "tie": 0.22
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.14,
+        "right": 0.62,
+        "tie": 0.24
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.62,
+        "right": 0.12,
+        "tie": 0.26
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.6,
+        "right": 0.13,
+        "tie": 0.27
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.54,
+        "right": 0.21,
+        "tie": 0.25
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 1.0,
+        "left": 0.0,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.53,
+        "right": 0.22,
+        "tie": 0.25
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 1.0,
+        "left": 0.0,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.058823,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-023",
+        "paircv-036"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.65,
+        "right": 0.23,
+        "tie": 0.12
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.66,
+        "right": 0.21,
+        "tie": 0.13
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.73,
+        "right": 0.2,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.74,
+        "right": 0.19,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.25,
+        "right": 0.58,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.28,
+        "right": 0.53,
+        "tie": 0.19
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.31,
+        "right": 0.59,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.3,
+        "right": 0.59,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-005",
+        "paircv-015"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.57,
+        "right": 0.32,
+        "tie": 0.11
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.6,
+        "right": 0.3,
+        "tie": 0.1
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.8,
+        "right": 0.15,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.8,
+        "right": 0.16,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.18,
+        "right": 0.72,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.15,
+        "right": 0.76,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.12,
+        "right": 0.84,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.12,
+        "right": 0.84,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-010",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.53,
+        "right": 0.06,
+        "tie": 0.41
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.57,
+        "right": 0.06,
+        "tie": 0.37
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.58,
+        "right": 0.09,
+        "tie": 0.33
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.56,
+        "right": 0.12,
+        "tie": 0.32
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.3,
+        "right": 0.28,
+        "tie": 0.42
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.29,
+        "right": 0.29,
+        "tie": 0.42
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.49,
+        "right": 0.25,
+        "tie": 0.26
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.55,
+        "right": 0.22,
+        "tie": 0.23
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.03846100000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-022"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.25,
+        "right": 0.63,
+        "tie": 0.12
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.21,
+        "right": 0.68,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.23,
+        "right": 0.7,
+        "tie": 0.07
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.21,
+        "right": 0.72,
+        "tie": 0.07
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.56,
+        "right": 0.31,
+        "tie": 0.13
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.63,
+        "right": 0.26,
+        "tie": 0.11
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.78,
+        "right": 0.17,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.74,
+        "right": 0.2,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.019230999999999998,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-015",
+        "paircv-026"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.8,
+        "right": 0.16,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.81,
+        "right": 0.15,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.73,
+        "right": 0.23,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.75,
+        "right": 0.21,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.03,
+        "right": 0.95,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.02,
+        "right": 0.96,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.04,
+        "right": 0.94,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.04,
+        "right": 0.94,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.125,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-002",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.77,
+        "right": 0.2,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.79,
+        "right": 0.18,
+        "tie": 0.03
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.63,
+        "right": 0.33,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.61,
+        "right": 0.35,
+        "tie": 0.04
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.12,
+        "right": 0.85,
+        "tie": 0.03
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.12,
+        "right": 0.85,
+        "tie": 0.03
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.3,
+        "right": 0.68,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.26,
+        "right": 0.72,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-002",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.47,
+        "right": 0.39,
+        "tie": 0.14
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.46,
+        "right": 0.4,
+        "tie": 0.14
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.38,
+        "right": 0.51,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.4,
+        "right": 0.5,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.28,
+        "right": 0.63,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.29,
+        "right": 0.64,
+        "tie": 0.07
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.5,
+        "right": 0.45,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.49,
+        "right": 0.45,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.05357200000000001,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-011",
+        "paircv-013"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.62,
+        "right": 0.29,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.56,
+        "right": 0.35,
+        "tie": 0.09
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.77,
+        "right": 0.18,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.73,
+        "right": 0.21,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.1,
+        "right": 0.84,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.1,
+        "right": 0.84,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.1,
+        "right": 0.86,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.11,
+        "right": 0.85,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.03571399999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-012",
+        "paircv-018"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.79,
+        "right": 0.04,
+        "tie": 0.17
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.8,
+        "right": 0.04,
+        "tie": 0.16
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.9,
+        "right": 0.02,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.91,
+        "right": 0.02,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.01,
+        "right": 0.83,
+        "tie": 0.16
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.01,
+        "right": 0.86,
+        "tie": 0.13
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.01,
+        "right": 0.89,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.01,
+        "right": 0.9,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.026316000000000006,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-014",
+        "paircv-037"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.03,
+        "right": 0.61,
+        "tie": 0.36
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.04,
+        "right": 0.66,
+        "tie": 0.3
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.05,
+        "right": 0.78,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.04,
+        "right": 0.8,
+        "tie": 0.16
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.54,
+        "right": 0.08,
+        "tie": 0.38
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.6,
+        "right": 0.06,
+        "tie": 0.34
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.74,
+        "right": 0.06,
+        "tie": 0.2
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.72,
+        "right": 0.07,
+        "tie": 0.21
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.131579,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-016",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.15,
+        "right": 0.25,
+        "tie": 0.6
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.14,
+        "right": 0.27,
+        "tie": 0.59
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.31,
+        "right": 0.37,
+        "tie": 0.32
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.34,
+        "right": 0.36,
+        "tie": 0.3
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.38,
+        "right": 0.12,
+        "tie": 0.5
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.32,
+        "right": 0.14,
+        "tie": 0.54
+      },
+      "jev_label": "tie",
+      "deepseek": {
+        "tie": 0.5,
+        "left": 0.5,
+        "right": 0.0
+      },
+      "deepseek_label": "tie",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.46,
+        "right": 0.22,
+        "tie": 0.32
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.46,
+        "right": 0.23,
+        "tie": 0.31
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.105263,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-017",
+        "paircv-030"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.04,
+        "right": 0.78,
+        "tie": 0.18
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.06,
+        "right": 0.71,
+        "tie": 0.23
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.06,
+        "right": 0.87,
+        "tie": 0.07
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.05,
+        "right": 0.89,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.64,
+        "right": 0.12,
+        "tie": 0.24
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.69,
+        "right": 0.1,
+        "tie": 0.21
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.79,
+        "right": 0.16,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.78,
+        "right": 0.16,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.5,
+        "right": 0.5
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-024",
+        "paircv-033"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.13,
+        "right": 0.78,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.19,
+        "right": 0.71,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.11,
+        "right": 0.81,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.1,
+        "right": 0.84,
+        "tie": 0.06
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.62,
+        "right": 0.27,
+        "tie": 0.11
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.65,
+        "right": 0.25,
+        "tie": 0.1
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.84,
+        "right": 0.11,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.8,
+        "right": 0.14,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.045454999999999995,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-001",
+        "paircv-028"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.22,
+        "right": 0.74,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.19,
+        "right": 0.77,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.2,
+        "right": 0.76,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.19,
+        "right": 0.77,
+        "tie": 0.04
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.25,
+        "right": 0.75
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.61,
+        "right": 0.33,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.6,
+        "right": 0.35,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.62,
+        "right": 0.33,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.56,
+        "right": 0.39,
+        "tie": 0.05
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.0,
+        "left": 0.0,
+        "right": 1.0
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.045453999999999994,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-007",
+        "paircv-020"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.74,
+        "right": 0.19,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.79,
+        "right": 0.15,
+        "tie": 0.06
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.74,
+        "right": 0.18,
+        "tie": 0.08
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.74,
+        "right": 0.19,
+        "tie": 0.07
+      },
+      "jev_label": "left",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.01,
+        "right": 0.97,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.02,
+        "right": 0.96,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.03,
+        "right": 0.94,
+        "tie": 0.03
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.02,
+        "right": 0.96,
+        "tie": 0.02
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.0,
+      "archived_winner": "tie",
+      "pair": [
+        "paircv-009",
+        "paircv-021"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.22,
+        "right": 0.69,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.19,
+        "right": 0.71,
+        "tie": 0.1
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.29,
+        "right": 0.62,
+        "tie": 0.09
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 0,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.24,
+        "right": 0.68,
+        "tie": 0.08
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "right",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "technical",
+      "jev": {
+        "left": 0.32,
+        "right": 0.53,
+        "tie": 0.15
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "technical",
+      "jev": {
+        "left": 0.4,
+        "right": 0.43,
+        "tie": 0.17
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.5,
+        "right": 0.25
+      },
+      "deepseek_label": "left",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 0,
+      "arm": "overall",
+      "jev": {
+        "left": 0.4,
+        "right": 0.46,
+        "tie": 0.14
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": 1,
+      "repeat": 1,
+      "arm": "overall",
+      "jev": {
+        "left": 0.38,
+        "right": 0.51,
+        "tie": 0.11
+      },
+      "jev_label": "right",
+      "deepseek": {
+        "tie": 0.25,
+        "left": 0.25,
+        "right": 0.5
+      },
+      "deepseek_label": "right",
+      "archived_strength_gap": 0.022726999999999997,
+      "archived_winner": "left",
+      "pair": [
+        "paircv-018",
+        "paircv-031"
+      ]
+    }
+  ]
+}

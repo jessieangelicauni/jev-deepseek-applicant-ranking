@@ -1,0 +1,7438 @@
+{
+  "cv-00202": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00202",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.85,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.42,
+          "none": 0.56
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.47,
+          "none": 0.48
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.2,
+          "none": 0.77
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.49,
+          "none": 0.47
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.53,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.74,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.55,
+          "none": 0.41
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "OpenAI API",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.19,
+          "partial": 0.51,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Hugging Face",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.67,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.06,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "Seasoned software professional with deep expertise in TypeScript, Java, and Python",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.06,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.5,
+          "partial": 0.08,
+          "none": 0.42
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.13,
+          "none": 0.87
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00205": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00205",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.68,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.75,
+          "partial": 0.1,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.2,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.54,
+          "partial": 0.35,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "AI, Hugging Face Endpoints, RAG, NLP, Statistical Modeling, LLM Evaluation, Prompt Engineering",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.8,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.07,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.39,
+          "none": 0.6
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.83,
+          "partial": 0.15,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.87,
+          "partial": 0.08,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.3,
+          "none": 0.55
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "AI, Hugging Face Endpoints, RAG, NLP, Statistical Modeling, LLM Evaluation, Prompt Engineering",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.65,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "Python, Scala, SQL, Julia, LlamaIndex, LangChain, Keras, Claude API, XGBoost, Dagster, Dask,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.42,
+          "none": 0.42
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.02,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.06,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      }
+    ]
+  },
+  "cv-00213": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00213",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.03,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.28,
+          "none": 0.71
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.31,
+          "none": 0.56
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.18,
+          "partial": 0.18,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.59,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "Labs, Fine-tuning, Prompt Engineering, MLOps, Computer Vision, RAG",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.74,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.27,
+          "none": 0.46
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.77,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.06,
+          "none": 0.87
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Scala, Python, R, SQL, MATLAB, Keras, LlamaIndex, OpenAI API, Weights & Biases, MLflow, Redshift,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.64,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.07,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.0,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.21,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.34,
+          "partial": 0.05,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.4,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      }
+    ]
+  },
+  "cv-00214": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00214",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.92,
+          "partial": 0.06,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.58,
+          "partial": 0.39,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.86,
+          "partial": 0.06,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.16,
+          "none": 0.6
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.67,
+          "partial": 0.23,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.16,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "Fine-tuning",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.54,
+          "partial": 0.14,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.37,
+          "none": 0.62
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "Vector Databases",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.06,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.29,
+          "partial": 0.16,
+          "none": 0.55
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Hugging Face Endpoints",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.23,
+          "partial": 0.55,
+          "none": 0.22
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.38,
+          "none": 0.6
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.02,
+          "none": 0.87
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.19,
+          "none": 0.76
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      }
+    ]
+  },
+  "cv-00221": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00221",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.33,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.46,
+          "partial": 0.25,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.19,
+          "none": 0.72
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.09,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.24,
+          "none": 0.76
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.19,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.26,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.02,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Engineering leader with deep technical background in Kotlin, Node.js, and Go",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.73,
+          "partial": 0.11,
+          "none": 0.16
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.19,
+          "partial": 0.23,
+          "none": 0.58
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.54,
+          "partial": 0.45,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.14,
+          "none": 0.83
+        }
+      }
+    ]
+  },
+  "cv-00224": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00224",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.32,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.36,
+          "partial": 0.25,
+          "none": 0.39
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Hugging Face, OpenAI API, Replicate, Azure OpenAI, CI/CD, TDD, Scrum, Microservices, Agile",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.51,
+          "none": 0.41
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Hugging Face, OpenAI API, Replicate, Azure OpenAI, CI/CD, TDD, Scrum, Microservices, Agile",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.61,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.02,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.35,
+          "partial": 0.21,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.77,
+          "partial": 0.09,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.23,
+          "partial": 0.16,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.62,
+          "partial": 0.37,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.59,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.18,
+          "none": 0.73
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.19,
+          "none": 0.78
+        }
+      }
+    ]
+  },
+  "cv-00228": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00228",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.58,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.47,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.83,
+          "partial": 0.14,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.29,
+          "none": 0.65
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.43,
+          "partial": 0.39,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "Reduced infrastructure costs by 16% through optimization using RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.69,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.09,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.51,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Anthropic AWS Bedrock OpenAI API REST API Design CI/CD RAG Architecture Scrum",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.86,
+          "partial": 0.05,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.05,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.01,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Expert in Node.js, PHP, LlamaIndex with track record of building and scaling engineering teams",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.39,
+          "partial": 0.27,
+          "none": 0.34
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.22,
+          "none": 0.7
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      }
+    ]
+  },
+  "cv-00231": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00231",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.62,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.63,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.88,
+          "partial": 0.07,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.23,
+          "none": 0.7
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.56,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "AWS, GCP, Claude API, Azure OpenAI, RAG Architecture, TDD, Microservices, REST API Design, Event-",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.79,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.15,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.48,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.41,
+          "partial": 0.32,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "Health Check Service [LangChain, FastAPI, Python] \u2014 Built Microservices Platform with LangChain and",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.74,
+          "partial": 0.24,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.01,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.08,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.58,
+          "none": 0.34
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.42,
+          "partial": 0.2,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.37,
+          "none": 0.54
+        }
+      }
+    ]
+  },
+  "cv-00234": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00234",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.68,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.34,
+          "none": 0.65
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.09,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.53,
+          "partial": 0.43,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.31,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.18,
+          "partial": 0.5,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "Render AWS Bedrock Anthropic OpenAI API Azure OpenAI Hugging Face RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.76,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.49,
+          "none": 0.46
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Render AWS Bedrock Anthropic OpenAI API Azure OpenAI Hugging Face RAG Architecture",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.09,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Render AWS Bedrock Anthropic OpenAI API Azure OpenAI Hugging Face RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.7,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.33,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.06,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Proficiency in Node.js, Java, Python",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.2,
+          "none": 0.77
+        }
+      }
+    ]
+  },
+  "cv-00239": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00239",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.55,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.25,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.64,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.6,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.54,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.43,
+          "none": 0.56
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.44,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Mentored team of 8 junior developers on OpenAI API best practices",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.64,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.32,
+          "none": 0.65
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.01,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.93,
+          "partial": 0.03,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.26,
+          "partial": 0.16,
+          "none": 0.58
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.29,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.16,
+          "none": 0.78
+        }
+      }
+    ]
+  },
+  "cv-00241": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00241",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.09,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.22,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "Improved website accessibility score to 22% using TypeScript",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.03,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "Designed and implemented React Component Library with Dart, integrating with HTML for seamless data flow",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.74,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.44,
+          "none": 0.55
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.1,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.24,
+          "none": 0.65
+        }
+      }
+    ]
+  },
+  "cv-00244": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00244",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.74,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.43,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.93,
+          "partial": 0.06,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.66,
+          "partial": 0.19,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.26,
+          "none": 0.69
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.5,
+          "none": 0.39
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.74,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.08,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.56,
+          "none": 0.41
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Architected and built RESTful APIs serving 100+ requests/day using OpenAI API, reducing response time by",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.05,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Led migration from monolithic to microservices using Hugging Face, improving system scalability by 52%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.73,
+          "partial": 0.16,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.01,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.68,
+          "partial": 0.03,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.02,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.22,
+          "none": 0.48
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.73,
+          "partial": 0.26,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.09,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.19,
+          "none": 0.76
+        }
+      }
+    ]
+  },
+  "cv-00249": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00249",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.75,
+          "partial": 0.22,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.35,
+          "partial": 0.56,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.05,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.66,
+          "partial": 0.2,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.12,
+          "none": 0.68
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.52,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "Developed computer vision models using Fine-tuning, achieving 43% accuracy",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.78,
+          "partial": 0.05,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.07,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.81,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.77,
+          "partial": 0.11,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Engineering leader with deep technical background in Go, MATLAB, and OpenAI API",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.65,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.0,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.14,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.81,
+          "partial": 0.02,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.23,
+          "none": 0.77
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.73,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.06,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.21,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.05,
+          "none": 0.94
+        }
+      }
+    ]
+  },
+  "cv-00252": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00252",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.68,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.48,
+          "none": 0.49
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.03,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.62,
+          "partial": 0.24,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.27,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.54,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "OpenAI API Claude API Replicate Agile RAG Architecture Scrum Microservices",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.72,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.51,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "OpenAI API Claude API Replicate Agile RAG Architecture Scrum Microservices",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.39,
+          "partial": 0.4,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.02,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.29,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "Java TypeScript C# Actix LangChain FastAPI LlamaIndex Supabase SQLite Cassandra",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.84,
+          "partial": 0.15,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.65,
+          "partial": 0.13,
+          "none": 0.22
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.3,
+          "none": 0.59
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.85,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.21,
+          "none": 0.7
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.18,
+          "none": 0.78
+        }
+      }
+    ]
+  },
+  "cv-00254": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00254",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.71,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.22,
+          "none": 0.77
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.45,
+          "partial": 0.25,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.32,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.21,
+          "none": 0.77
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.39,
+          "none": 0.59
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.26,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.32,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "MySQL, Kubernetes, Git, Helm, Ansible, Azure, GCP, DigitalOcean, Render, Heroku, Replicate, OpenAI API,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.64,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.02,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "Seasoned software professional with deep expertise in TypeScript, Node.js, and Kotlin",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.76,
+          "partial": 0.17,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Seasoned software professional with deep expertise in TypeScript, Node.js, and Kotlin",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.49,
+          "partial": 0.19,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.02,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.63,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      }
+    ]
+  },
+  "cv-00262": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00262",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.39,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.43,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.32,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.55,
+          "none": 0.42
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.42,
+          "none": 0.58
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.52,
+          "none": 0.46
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "OpenAI API",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.59,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.22,
+          "none": 0.77
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "TypeScript",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.44,
+          "partial": 0.42,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Experienced software engineer with expertise in C#, Node.js, and Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.23,
+          "partial": 0.41,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.13,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.73,
+          "partial": 0.09,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.05,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.46,
+          "partial": 0.21,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.83,
+          "partial": 0.16,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.63,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      }
+    ]
+  },
+  "cv-00266": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00266",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.62,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.49,
+          "none": 0.48
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.04,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.38,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.37,
+          "none": 0.51
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.54,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.42,
+          "none": 0.57
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.06,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.3,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.05,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.12,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Built event-driven architecture using Hugging Face, processing 50000+ events daily",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.07,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.01,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Architected and built RESTful APIs serving 5000+ requests/day using Node.js, reducing response time by 42%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.84,
+          "partial": 0.05,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.33,
+          "partial": 0.23,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.74,
+          "partial": 0.25,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.05,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.23,
+          "none": 0.72
+        }
+      }
+    ]
+  },
+  "cv-00270": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00270",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.84,
+          "partial": 0.15,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.43,
+          "partial": 0.55,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.76,
+          "partial": 0.21,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.34,
+          "none": 0.42
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.39,
+          "none": 0.31
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "Created recommendation system using RAG, increasing user engagement by 16%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.59,
+          "partial": 0.39,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.11,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.32,
+          "none": 0.68
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.73,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.8,
+          "partial": 0.18,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.18,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Developed computer vision models using OpenAI API, achieving 66% accuracy",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.58,
+          "partial": 0.4,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Created recommendation system using Hugging Face Endpoints, increasing user engagement by 69%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.03,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.0,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.35,
+          "partial": 0.48,
+          "none": 0.17
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.5,
+          "partial": 0.11,
+          "none": 0.39
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.41,
+          "none": 0.49
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      }
+    ]
+  },
+  "cv-00271": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00271",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.69,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.53,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.42,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.38,
+          "partial": 0.39,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.16,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.25,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.23,
+          "none": 0.71
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.16,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.01,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "Optimized database queries using Node.js, improving query performance by 31%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.53,
+          "partial": 0.28,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.15,
+          "none": 0.84
+        }
+      }
+    ]
+  },
+  "cv-00272": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00272",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.58,
+          "partial": 0.4,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.6,
+          "partial": 0.16,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.25,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.36,
+          "partial": 0.49,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "Labs, Databricks, Hugging Face Endpoints, Bedrock, GCP Vertex AI, RAG, Deep Learning, Feature",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.79,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.34,
+          "partial": 0.08,
+          "none": 0.58
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.17,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.82,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.14,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.05,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Established MLOps practices using Hugging Face Endpoints, reducing model deployment time by 59%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.64,
+          "partial": 0.27,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.05,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.0,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.25,
+          "partial": 0.45,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.02,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.05,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.13,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.07,
+          "none": 0.92
+        }
+      }
+    ]
+  },
+  "cv-00275": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00275",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.62,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.25,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.91,
+          "partial": 0.08,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.84,
+          "partial": 0.13,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.15,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.47,
+          "none": 0.51
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.7,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.46,
+          "none": 0.52
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Developed real-time data processing pipeline using OpenAI API, handling 100+ records/second",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "TypeScript, Rust and proven ability to influence C-level decisions",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.84,
+          "partial": 0.1,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.09,
+          "none": 0.87
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.38,
+          "partial": 0.39,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.92,
+          "partial": 0.03,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.17,
+          "none": 0.56
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.81,
+          "partial": 0.18,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.16,
+          "none": 0.78
+        }
+      }
+    ]
+  },
+  "cv-00277": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00277",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.55,
+          "none": 0.43
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.4,
+          "none": 0.59
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.44,
+          "partial": 0.53,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.65,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.31,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.62,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "MongoDB, Kubernetes, Helm, Kafka, Railway, Fly.io, Render, AWS, Replicate, Anthropic, RAG",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.74,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.57,
+          "none": 0.39
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Optimized database queries using OpenAI API, improving query performance by 57%",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.67,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.05,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.31,
+          "none": 0.67
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "Mentored team of 6 junior developers on TypeScript best practices",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.23,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.03,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.56,
+          "partial": 0.08,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.02,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.72,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.42,
+          "none": 0.42
+        }
+      }
+    ]
+  },
+  "cv-00284": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00284",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.28,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.33,
+          "partial": 0.55,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.06,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.29,
+          "none": 0.51
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.78,
+          "partial": 0.12,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.13,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "Testing, Fine-tuning",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.52,
+          "partial": 0.18,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "Databricks, Qdrant, Databricks, AWS SageMaker, Azure ML, Feature Engineering, Prompt Engineering, A/B",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.65,
+          "none": 0.34
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.09,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.06,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "Python, MATLAB, OpenCV, PyTorch, Hugging Face, Scikit-learn, JAX, Weights & Biases, Dask, MongoDB,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.7,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.21,
+          "none": 0.69
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.22,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.09,
+          "none": 0.9
+        }
+      }
+    ]
+  },
+  "cv-00285": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00285",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.35,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.48,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "Seasoned software professional with deep expertise in TypeScript, Python, and Spring Boot",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.02,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.67,
+          "partial": 0.1,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.05,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.19,
+          "partial": 0.61,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.1,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      }
+    ]
+  },
+  "cv-00295": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "cv-00295",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.72,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.46,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.04,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.54,
+          "partial": 0.34,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.11,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "DigitalOcean, OpenAI API, Google Gemini, Claude API, LLM Integration, Agile, Microservices, Scrum",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.44,
+          "partial": 0.47,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "Developed real-time data processing pipeline using LangChain, handling 500+ requests/second",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.77,
+          "partial": 0.21,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.02,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.25,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.03,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.82,
+          "partial": 0.09,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.22,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.61,
+          "partial": 0.38,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.12,
+          "none": 0.87
+        }
+      }
+    ]
+  },
+  "daniel-adif-nugroho": {
+    "job_profile_id": "full-stack-ai-engineer",
+    "candidate_id": "daniel-adif-nugroho",
+    "evaluations": [
+      {
+        "requirement": "Machine learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.02,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Natural language processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.47,
+          "partial": 0.52,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Applied AI",
+        "evidence": "Interests: Applied AI in manufacturing, cloud-native ML deployment, digital transformation, business",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "LLMs",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Transformers",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.22,
+          "partial": 0.44,
+          "none": 0.34
+        }
+      },
+      {
+        "requirement": "Embeddings",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.13,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "RAG",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.5,
+          "none": 0.4
+        }
+      },
+      {
+        "requirement": "Fine-tuning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.32,
+          "partial": 0.11,
+          "none": 0.57
+        }
+      },
+      {
+        "requirement": "Prompt engineering",
+        "evidence": "AI / ML: LLM integration, Prompt Engineering, Predictive Modeling, MLP, Computer Vision, Anomaly",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.65,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "Vector databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Model evaluation",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.53,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Data quality",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.09,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.87,
+          "partial": 0.02,
+          "none": 0.11
+        }
+      },
+      {
+        "requirement": "Hugging Face",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "LangChain",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "TypeScript",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Node.js",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "React",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Redux",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "REST APIs",
+        "evidence": "FastAPI, Flask, REST APIs",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.83,
+          "partial": 0.16,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Message queues",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Storage systems",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "RBAC",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Encryption",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Application security",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Automated testing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Monitoring",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.18,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Technical documentation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.3,
+          "none": 0.69
+        }
+      }
+    ]
+  }
+}

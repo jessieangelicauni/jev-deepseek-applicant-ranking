@@ -1,0 +1,4328 @@
+{
+  "cv-00205": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00205",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Python, Scala, SQL with track record of building and scaling engineering teams",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.77,
+          "partial": 0.03,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.26,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.13,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.07,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.46,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.65,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.01,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.39,
+          "partial": 0.31,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "PostgreSQL, Weaviate, Databricks, ChromaDB, Pinecone, Azure ML, AWS SageMaker, GCP Vertex",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.88,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "PostgreSQL, Weaviate, Databricks, ChromaDB, Pinecone, Azure ML, AWS SageMaker, GCP Vertex",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.96,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.03,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.03,
+          "none": 0.27
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "AI, Hugging Face Endpoints, RAG, NLP, Statistical Modeling, LLM Evaluation, Prompt Engineering",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.9,
+          "none": 0.03
+        }
+      }
+    ]
+  },
+  "cv-00210": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00210",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Created design system using Python, used across 100+ products",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.91,
+          "partial": 0.08,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.0,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.05,
+          "none": 0.71
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.02,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.83,
+          "partial": 0.03,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.64,
+          "partial": 0.17,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.58,
+          "partial": 0.13,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.02,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.03,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "Designed Data Visualization leveraging Python microservices architecture with InVision for caching",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.53,
+          "partial": 0.39,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      }
+    ]
+  },
+  "cv-00213": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00213",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Python, R with track record of building and scaling engineering teams",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.45,
+          "partial": 0.15,
+          "none": 0.4
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.71,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Scala, Python, R, SQL, MATLAB, Keras, LlamaIndex, OpenAI API, Weights & Biases, MLflow, Redshift,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.99,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.34,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.51,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.62,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.53,
+          "partial": 0.1,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.55,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "ChromaDB, PostgreSQL, Qdrant, Databricks, Bedrock, Databricks, Azure ML, AWS SageMaker, Lambda",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.49,
+          "partial": 0.49,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.06,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "ChromaDB, PostgreSQL, Qdrant, Databricks, Bedrock, Databricks, Azure ML, AWS SageMaker, Lambda",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.84,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "Developed data visualization tools using NumPy, used by 50000+ analysts",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.91,
+          "partial": 0.07,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.0,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "Labs, Fine-tuning, Prompt Engineering, MLOps, Computer Vision, RAG",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.89,
+          "none": 0.08
+        }
+      }
+    ]
+  },
+  "cv-00214": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00214",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.1,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.95,
+          "partial": 0.04,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.15,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.05,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.93,
+          "partial": 0.04,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.32,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.0,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.52,
+          "partial": 0.3,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Designed data warehousing solution using AWS SageMaker, enabling analytics on 100+ records",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.04,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.84,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Developed data visualization tools using Azure ML, used by 1000+ analysts",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "Developed data visualization tools using Azure ML, used by 1000+ analysts",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.03,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.01,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.68,
+          "none": 0.19
+        }
+      }
+    ]
+  },
+  "cv-00224": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00224",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.01,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "Experienced software engineer with expertise in PHP, Java, and Go",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.93,
+          "partial": 0.07,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.42,
+          "partial": 0.28,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Hugging Face, OpenAI API, Replicate, Azure OpenAI, CI/CD, TDD, Scrum, Microservices, Agile",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.95,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.42,
+          "none": 0.55
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.39,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.47,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.01,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.33,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Designed and implemented microservices architecture using AWS, handling 50000+ concurrent users",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.79,
+          "partial": 0.2,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Hugging Face, OpenAI API, Replicate, Azure OpenAI, CI/CD, TDD, Scrum, Microservices, Agile",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.89,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.19,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.46,
+          "none": 0.48
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.3,
+          "none": 0.7
+        }
+      }
+    ]
+  },
+  "cv-00231": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00231",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Python, Go, Spring Boot, LangChain, FastAPI, Supabase, SQLite, CockroachDB, gRPC, Docker, Ansible,",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.1,
+          "none": 0.8
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.95,
+          "partial": 0.04,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.73,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.03,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.86,
+          "partial": 0.04,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.54,
+          "partial": 0.26,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.0,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.89,
+          "partial": 0.07,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.23,
+          "partial": 0.2,
+          "none": 0.57
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "AWS, GCP, Claude API, Azure OpenAI, RAG Architecture, TDD, Microservices, REST API Design, Event-",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.92,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.44,
+          "partial": 0.52,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "AWS, GCP, Claude API, Azure OpenAI, RAG Architecture, TDD, Microservices, REST API Design, Event-",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.89,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.04,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.44,
+          "partial": 0.41,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.78,
+          "none": 0.19
+        }
+      }
+    ]
+  },
+  "cv-00234": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00234",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Proficiency in Node.js, Java, Python",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.55,
+          "partial": 0.23,
+          "none": 0.22
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "Proficiency in Node.js, Java, Python",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.96,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.92,
+          "partial": 0.07,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Render AWS Bedrock Anthropic OpenAI API Azure OpenAI Hugging Face RAG Architecture",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.91,
+          "partial": 0.09,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.59,
+          "partial": 0.22,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.55,
+          "partial": 0.27,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.61,
+          "none": 0.22
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.91,
+          "partial": 0.08,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Render AWS Bedrock Anthropic OpenAI API Azure OpenAI Hugging Face RAG Architecture",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.24,
+          "partial": 0.75,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Built event-driven architecture using Azure OpenAI, processing 5000+ events daily",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.14,
+          "none": 0.84
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.6,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.84,
+          "none": 0.15
+        }
+      }
+    ]
+  },
+  "cv-00242": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00242",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Python, C#, Ruby, Java, TestNG, Appium, Playwright, Jira, BrowserStack, Sauce Labs, Docker, PostgreSQL,",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "Config Manager \u2014 Built Accessibility Testing using Playwright and Java, enabling automated processing and",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.88,
+          "partial": 0.11,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.09,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Implemented shift-left testing using AWS, reducing bug escape rate by 47%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.65,
+          "partial": 0.34,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.93,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "MongoDB, MySQL, Redis, AWS, GCP, Azure, Test Planning, Agile Testing, Performance Testing, Security",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.96,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.34,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00247": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00247",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "JavaScript, Python, Ruby with demonstrated leadership in cross-functional teams",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "JavaScript, Python, Ruby, Java, C#, TestNG, Appium, Selenium, Playwright, PyTest, Postman,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.99,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Built mobile testing automation using AWS, testing on 50000+ devices",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.29,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.94,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "SoapUI, Jira, MongoDB, PostgreSQL, Redis, Azure, AWS, GCP, Performance Testing, Agile Testing,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.97,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.61,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.37,
+          "none": 0.6
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.15,
+          "none": 0.85
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00253": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00253",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.0,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.0,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.12,
+          "none": 0.72
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.88,
+          "partial": 0.07,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.66,
+          "partial": 0.14,
+          "none": 0.2
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.1,
+          "none": 0.7
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.13,
+          "none": 0.71
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Alibaba Cloud, Hetzner, Azure, AWS, Kale, Seldon, Triton Inference Server, Kubeflow, MLflow,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.84,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.07,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Alibaba Cloud, Hetzner, Azure, AWS, Kale, Seldon, Triton Inference Server, Kubeflow, MLflow,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.85,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.25,
+          "none": 0.64
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.59,
+          "none": 0.35
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.39,
+          "partial": 0.54,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.04,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00254": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00254",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.1,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "Optimized database queries using Java, improving query performance by 48%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.07,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.39,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "MySQL, Kubernetes, Git, Helm, Ansible, Azure, GCP, DigitalOcean, Render, Heroku, Replicate, OpenAI API,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.97,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.09,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.29,
+          "partial": 0.31,
+          "none": 0.4
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.32,
+          "none": 0.58
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.03,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.51,
+          "partial": 0.17,
+          "none": 0.32
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "Google Cloud Professional Cloud Developer (Google, 2025)",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.04,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "MySQL, Kubernetes, Git, Helm, Ansible, Azure, GCP, DigitalOcean, Render, Heroku, Replicate, OpenAI API,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.92,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.17,
+          "partial": 0.55,
+          "none": 0.28
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.35,
+          "none": 0.65
+        }
+      }
+    ]
+  },
+  "cv-00258": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00258",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.28,
+          "none": 0.69
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "Experienced software engineer with expertise in Java, Python, and JUnit",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.86,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.02,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Redis PostgreSQL Azure GCP AWS Security Testing TDD Test Automation Test Planning",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.97,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.97,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Redis PostgreSQL Azure GCP AWS Security Testing TDD Test Automation Test Planning",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.97,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.47,
+          "none": 0.52
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00259": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00259",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Designed and implemented Real-time Chat with Vue.js, integrating with Python for seamless data flow",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.78,
+          "partial": 0.13,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.02,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.11,
+          "none": 0.77
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.49,
+          "partial": 0.14,
+          "none": 0.37
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.25,
+          "partial": 0.02,
+          "none": 0.73
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.47,
+          "none": 0.44
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Created progressive web app using AWS Amplify, increasing user engagement by 46%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.27,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.29,
+          "partial": 0.48,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00261": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00261",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Built accessibility testing using Python, ensuring compliance for 100000+ pages",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.98,
+          "partial": 0.01,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "Java, JavaScript, Python, C#, Ruby, Selenium, TestNG, Git, Sauce Labs, PostgreSQL, MySQL, Azure, GCP,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.9,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.06,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "AWS, Security Testing, Performance Testing",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.97,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.94,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Java, JavaScript, Python, C#, Ruby, Selenium, TestNG, Git, Sauce Labs, PostgreSQL, MySQL, Azure, GCP,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.97,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.21,
+          "none": 0.52
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.66,
+          "partial": 0.19,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00270": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00270",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Seasoned software professional with deep expertise in SQL, Go, and Python",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.85,
+          "partial": 0.14,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "Developed computer vision models using OpenAI API, achieving 66% accuracy",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.87,
+          "partial": 0.12,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.07,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.47,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.95,
+          "partial": 0.04,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Developed computer vision models using AWS SageMaker, achieving 23% accuracy",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.9,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.0,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "Built Predictive Analytics Platform with SQL and Python, serving 10,000+ daily active users",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.02,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "GCP Vertex AI Databricks Prompt Engineering MLOps Statistical Modeling NLP",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.84,
+          "none": 0.03
+        }
+      }
+    ]
+  },
+  "cv-00283": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00283",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Alibaba Cloud, AWS, Oracle Cloud, TorchServe, Kale, Triton Inference Server, GitOps, Chaos",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.93,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.1,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Linkerd, Azure DevOps, Jenkins, CircleCI, GitLab CI, Argo Workflows, PagerDuty, Thanos, Azure,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.92,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.51,
+          "none": 0.47
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00284": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00284",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Seasoned software professional with deep expertise in Python, MATLAB, and OpenCV",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.79,
+          "partial": 0.2,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.74,
+          "partial": 0.16,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.46,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.73,
+          "partial": 0.03,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.47,
+          "partial": 0.23,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "Databricks, Qdrant, Databricks, AWS SageMaker, Azure ML, Feature Engineering, Prompt Engineering, A/B",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.84,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Databricks, Qdrant, Databricks, AWS SageMaker, Azure ML, Feature Engineering, Prompt Engineering, A/B",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.94,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.42,
+          "partial": 0.2,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.91,
+          "partial": 0.01,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "Databricks, Qdrant, Databricks, AWS SageMaker, Azure ML, Feature Engineering, Prompt Engineering, A/B",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.78,
+          "none": 0.01
+        }
+      }
+    ]
+  },
+  "cv-00285": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00285",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Task Scheduler [Flask, Gin, Python] \u2014 Designed and implemented Search Engine with Python, integrating",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.96,
+          "partial": 0.03,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.18,
+          "partial": 0.07,
+          "none": 0.75
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.29,
+          "none": 0.7
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.97,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.66,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.07,
+          "none": 0.93
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.36,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.43,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "API, AWS Bedrock, CI/CD, Scrum",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.07,
+          "partial": 0.88,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.92,
+          "none": 0.02
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "Built automated CI/CD pipelines with Azure, reducing deployment time by 20%",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.86,
+          "partial": 0.14,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.2,
+          "none": 0.79
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.09,
+          "none": 0.91
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.28,
+          "none": 0.72
+        }
+      }
+    ]
+  },
+  "cv-00286": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00286",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.01,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.01,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.14,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.06,
+          "none": 0.9
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "AWS",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.08,
+          "partial": 0.89,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.91,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.2,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.49,
+          "none": 0.36
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.65,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "cv-00297": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "cv-00297",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.13,
+          "none": 0.73
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "VictoriaMetrics, Azure, Oracle Cloud, AWS, Alibaba Cloud, Seldon, Kubeflow, MLflow, TorchServe, Kale,",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.92,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "Google Cloud Professional Cloud Engineer \u2014 Google, 2023",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.92,
+          "partial": 0.08,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "VictoriaMetrics, Azure, Oracle Cloud, AWS, Alibaba Cloud, Seldon, Kubeflow, MLflow, TorchServe, Kale,",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.94,
+          "partial": 0.06,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.47,
+          "none": 0.4
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.44,
+          "none": 0.52
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.62,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.15,
+          "none": 0.83
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      }
+    ]
+  },
+  "daniel-adif-nugroho": {
+    "job_profile_id": "ai-automation-specialist",
+    "candidate_id": "daniel-adif-nugroho",
+    "evaluations": [
+      {
+        "requirement": "Python",
+        "evidence": "Results-driven Digital Transformation Engineer with 4+ years at PT Mattel Indonesia, specializing in Python-",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Java",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Large Language Models",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "OpenAI API",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.47,
+          "partial": 0.11,
+          "none": 0.42
+        }
+      },
+      {
+        "requirement": "GPT",
+        "evidence": "LLM Manufacturing Assistant: GPT-based production assistant enabling real-time shop-floor guidance,",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Natural Language Processing",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Conversational AI",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Workflow Automation",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Chatbot Development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.4,
+          "partial": 0.01,
+          "none": 0.59
+        }
+      },
+      {
+        "requirement": "Virtual Assistants",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.54,
+          "partial": 0.08,
+          "none": 0.38
+        }
+      },
+      {
+        "requirement": "API Integration",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.95,
+          "partial": 0.04,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Telephony Integration",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "AWS",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Google Cloud",
+        "evidence": "Cloud & Infrastructure: Google Cloud Platform (GCP) \u2014 AI model execution, backend architecture, cloud-",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Azure",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data Analysis",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data Visualization",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Machine Learning",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Predictive Analytics",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Prompt Engineering",
+        "evidence": "AI / ML: LLM integration, Prompt Engineering, Predictive Modeling, MLP, Computer Vision, Anomaly",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.29,
+          "partial": 0.71,
+          "none": 0.0
+        }
+      }
+    ]
+  }
+}

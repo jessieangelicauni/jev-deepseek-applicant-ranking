@@ -1,0 +1,187 @@
+{
+  "input_hash": "9c7e8046831bf8ba",
+  "value": {
+    "id": "systems-infrastructure-engineer",
+    "raw_text": "Senior Software Engineer, Systems Infrastructure\n\nLinkedIn\n\nLinkedIn is the world’s largest professional network, built to create economic opportunity for every member of the global workforce. Our products help people make powerful connections, discover exciting opportunities, build necessary skills, and gain valuable insights every day. We’re also committed to providing transformational opportunities for our own employees by investing in their growth. We aspire to create a culture that’s built on trust, care, inclusion, and fun, where everyone can succeed.\n\nJoin us to transform the way the world works.\n\nThis role will be based in Bangalore, India.\n\nAt LinkedIn, our approach to flexible work is centered on trust and optimized for culture, connection, clarity, and the evolving needs of our business. The work location of this role is hybrid, meaning it will be performed both from home and from a LinkedIn office on select days, as determined by the business needs of the team.\n\nAs part of our world-class software engineering team, you will be charged with building the next-generation infrastructure and platforms for LinkedIn, including but not limited to: an application and service delivery platform, massively scalable data storage and replication systems, cutting-edge search platform, best-in-class AI platform, experimentation platform, privacy and compliance platform etc. You will work and learn among the best, putting to use your passion for distributed technologies and algorithms, API design and systems-design, and your passion for writing code that performs at an extreme scale. LinkedIn has already pioneered well-known open-source infrastructure projects like Apache Kafka, Pinot, Azkaban, Samza, Venice, Datahub, Feather, etc. We also work with industry standard open source infrastructure products like Kubernetes, GRPC and GraphQL - come join our infrastructure teams and share the knowledge with a broader community while making a real impact within our company.\n\nResponsibilities\n- You will design, build and operate one of the online data infra platforms that power all of Linkedin’s core applications.\n- You will participate in design and code reviews to maintain our high development standards.\n- You will partner with peers, leads and internal customers to define scope, prioritize and build impactful features at a high velocity.\n- You will mentor other engineers and will help build a fast-growing team.\n- You will work closely with the open-source community to participate and influence cutting edge open-source projects\n\nBasic Qualifications\n- BA/BS Degree in Computer Science or related technical discipline, or related practical experience\n- 5+ years industry experience in software design, development, and algorithm related solutions.\n- 5+ years experience programming in object-oriented languages such as Java, Python, Go, and/or Functional languages such as Scala or other relevant coding languages\n- Hands on experience developing distributed systems, large-scale systems, databases and/or Backend APIs\n\nPreferred Qualifications\n- Experience with Hadoop (or similar) Ecosystem (MapReduce, Yarn, HDFS, Hive, Spark, Presto)\n- Experience with industry, open-source projects and/or academic research in data management, relational databases, and/or large-data, parallel and distributed systems\n- Experience with open-source project management and governance\n- Experience with cloud computing (e.g., Azure) is a plus.\n\nSuggested Skills:\n- Distributed systems\n- Backend Systems Infrastructure\n- Java\n\nYou will Benefit from our Culture:\nWe strongly believe in the well-being of our employees and their families. That is why we offer generous health and wellness programs and time away for employees of all levels.\n\nIndia Disability Policy\nLinkedIn is an equal employment opportunity employer offering opportunities to all job seekers, including individuals with disabilities. For more information on our equal opportunity policy, please visit https://legal.linkedin.com/content/dam/legal/Policy_India_EqualOppPWD_9-12-2023.pdf\n\nGlobal Data Privacy Notice for Job Candidates\nThis document provides transparency around the way in which LinkedIn handles personal data of employees and job applicants: https://legal.linkedin.com/candidate-portal\nShow more",
+    "technical_skills": [
+      "Java",
+      "Python",
+      "Go",
+      "Scala",
+      "Distributed systems",
+      "Backend infrastructure",
+      "Backend APIs",
+      "API design",
+      "Distributed algorithms",
+      "Data replication",
+      "Relational databases",
+      "Hadoop",
+      "MapReduce",
+      "YARN",
+      "HDFS",
+      "Hive",
+      "Spark",
+      "Presto",
+      "Kubernetes",
+      "gRPC",
+      "GraphQL",
+      "Azure"
+    ],
+    "evaluation_criteria": [
+      {
+        "label": "Java",
+        "instructions": "Assess depth and recency of Java for building and operating large backend services; distinguish framework usage from language, concurrency, and performance mastery.",
+        "strong": "5+ years of production Java with concurrency, JVM performance tuning, and ownership of high-scale services.",
+        "partial": "3-4 years of Java or primarily framework-level work without large-scale performance ownership.",
+        "none": "No Java evidence or only coursework/tutorials."
+      },
+      {
+        "label": "Python",
+        "instructions": "Look for Python used for backend services, automation, or data infrastructure rather than only notebooks and one-off scripts.",
+        "strong": "5+ years of Python in production services or infrastructure tooling, with packaging, testing, and operational ownership.",
+        "partial": "Python scripting for automation or data tasks, but limited service ownership.",
+        "none": "No Python usage or only academic exercises."
+      },
+      {
+        "label": "Go",
+        "instructions": "Judge Go experience in networked or distributed backend systems; note concurrency, goroutine, and production debugging evidence.",
+        "strong": "5+ years of Go building production distributed services, with concurrency and reliability ownership.",
+        "partial": "Go used in smaller services or tools, or fewer than 5 years without deep scale exposure.",
+        "none": "No Go experience."
+      },
+      {
+        "label": "Scala",
+        "instructions": "Check for Scala in functional or data-intensive systems; weigh production data pipelines and distributed frameworks more than syntax familiarity.",
+        "strong": "Production Scala in large data or distributed systems with functional abstractions and performance consideration.",
+        "partial": "Scala projects or coursework, or limited production use in non-critical systems.",
+        "none": "No Scala exposure."
+      },
+      {
+        "label": "Distributed systems",
+        "instructions": "Seek evidence of designing and operating systems spanning nodes, including failure handling, consistency, sharding, and scaling.",
+        "strong": "Owned distributed system components at scale, handled partitions or failures, and reasoned about consistency and availability.",
+        "partial": "Contributed to a distributed system or studied concepts without end-to-end production ownership.",
+        "none": "No distributed-system design or operational evidence."
+      },
+      {
+        "label": "Backend infrastructure",
+        "instructions": "Evaluate ownership of online service delivery or storage infrastructure, not just application feature code.",
+        "strong": "Designed and operated backend infrastructure or platforms serving core applications with reliability and capacity ownership.",
+        "partial": "Built backend services with some infrastructure responsibilities, but limited platform ownership.",
+        "none": "Only application-layer or frontend work."
+      },
+      {
+        "label": "Backend APIs",
+        "instructions": "Assess building and running backend APIs under load, including error handling, versioning, and dependency management.",
+        "strong": "Implemented high-throughput backend APIs with production SLOs, versioning, and cross-team client needs.",
+        "partial": "Built CRUD or internal APIs without high-scale or reliability ownership.",
+        "none": "No backend API development evidence."
+      },
+      {
+        "label": "API design",
+        "instructions": "Look for interface and schema design decisions, compatibility, and evolution across internal or external consumers.",
+        "strong": "Led API or schema design at scale, balancing compatibility, performance, and consumer ergonomics.",
+        "partial": "Contributed to API design or implemented specs authored by others.",
+        "none": "No evidence of API or schema design responsibility."
+      },
+      {
+        "label": "Distributed algorithms",
+        "instructions": "Judge hands-on algorithm work relevant to replication, consensus, partitioning, scheduling, or query execution.",
+        "strong": "Developed or optimized distributed algorithms with production impact and correctness reasoning.",
+        "partial": "Implemented known distributed algorithms in projects or research without production deployment.",
+        "none": "No algorithm work beyond general coding."
+      },
+      {
+        "label": "Data replication",
+        "instructions": "Look for replication design or operations across storage systems, including consistency, lag, failover, and recovery.",
+        "strong": "Designed or operated replication for large data stores with consistency and failover handling.",
+        "partial": "Implemented basic replication or used replicated databases without deep design ownership.",
+        "none": "No replication experience."
+      },
+      {
+        "label": "Relational databases",
+        "instructions": "Check for relational database use or internals work, including query optimization, transactions, and large deployments.",
+        "strong": "Deep relational database experience: schema and query tuning, transactions, and large production deployments.",
+        "partial": "Used relational databases via ORM or SQL with routine application work.",
+        "none": "No relational database experience."
+      },
+      {
+        "label": "Hadoop",
+        "instructions": "Assess Hadoop platform experience, not just one component; look for cluster jobs, operations, or ecosystem integration.",
+        "strong": "Built or operated Hadoop-based data systems in production at scale.",
+        "partial": "Used Hadoop components in projects or limited batch jobs.",
+        "none": "No Hadoop exposure."
+      },
+      {
+        "label": "MapReduce",
+        "instructions": "Look for writing or debugging MapReduce jobs, or equivalent batch computation, for large datasets.",
+        "strong": "Authored and tuned production MapReduce jobs for large datasets.",
+        "partial": "Academic or project MapReduce use, or simple batch jobs.",
+        "none": "No MapReduce experience."
+      },
+      {
+        "label": "YARN",
+        "instructions": "Judge resource-management experience with YARN, including cluster scheduling, queues, and multi-tenant workloads.",
+        "strong": "Operated or tuned YARN clusters for production multi-tenant workloads.",
+        "partial": "Used YARN clusters as a consumer or configured basic jobs.",
+        "none": "No YARN knowledge."
+      },
+      {
+        "label": "HDFS",
+        "instructions": "Evaluate HDFS storage usage or operations, including data layout, replication, and large-file workloads.",
+        "strong": "Managed HDFS data at scale, including replication, capacity, and failure handling.",
+        "partial": "Used HDFS for storage in batch projects.",
+        "none": "No HDFS experience."
+      },
+      {
+        "label": "Hive",
+        "instructions": "Check Hive SQL or warehouse experience for large datasets, including partitioning and query performance.",
+        "strong": "Built or tuned production Hive warehouse tables and queries at scale.",
+        "partial": "Wrote Hive queries for ad hoc or project analysis.",
+        "none": "No Hive exposure."
+      },
+      {
+        "label": "Spark",
+        "instructions": "Assess Spark for large-scale batch or stream processing, including tuning, fault tolerance, and production jobs.",
+        "strong": "Owned production Spark pipelines with performance tuning and reliability.",
+        "partial": "Used Spark in projects or limited jobs without scale tuning.",
+        "none": "No Spark experience."
+      },
+      {
+        "label": "Presto",
+        "instructions": "Look for Presto or Trino query-engine experience on large datasets, including federation and performance troubleshooting.",
+        "strong": "Operated or optimized Presto queries or clusters for production analytics at scale.",
+        "partial": "Used Presto for ad hoc queries or basic SQL.",
+        "none": "No Presto or Trino experience."
+      },
+      {
+        "label": "Kubernetes",
+        "instructions": "Judge container orchestration depth: deployments alone are weaker than operating clusters, controllers, or multi-tenant platforms.",
+        "strong": "Ran production Kubernetes clusters or platforms, including scaling, networking, and operations.",
+        "partial": "Deployed services to Kubernetes without cluster or platform ownership.",
+        "none": "No Kubernetes experience."
+      },
+      {
+        "label": "gRPC",
+        "instructions": "Check production gRPC and protobuf service design, streaming, and cross-language interface work.",
+        "strong": "Designed or operated production gRPC APIs with protobuf, streaming, and reliability concerns.",
+        "partial": "Used gRPC in services or projects at limited scale.",
+        "none": "No gRPC exposure."
+      },
+      {
+        "label": "GraphQL",
+        "instructions": "Assess GraphQL schema and API design and production serving, not just consuming queries.",
+        "strong": "Built or operated production GraphQL APIs with schema governance and performance considerations.",
+        "partial": "Consumed GraphQL or built small schemas.",
+        "none": "No GraphQL experience."
+      },
+      {
+        "label": "Azure",
+        "instructions": "Since cloud is a plus, weigh hands-on Azure infrastructure or deployment experience without making it mandatory.",
+        "strong": "Operated production workloads on Azure, including networking, storage, and identity.",
+        "partial": "Used Azure services in projects or limited deployments.",
+        "none": "No Azure experience."
+      }
+    ]
+  }
+}

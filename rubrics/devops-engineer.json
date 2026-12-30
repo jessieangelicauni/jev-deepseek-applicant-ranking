@@ -1,0 +1,219 @@
+{
+  "input_hash": "6108bee243d12cbe",
+  "value": {
+    "id": "devops-engineer",
+    "raw_text": "DevOps Engineer - $20K Sign-On Bonus - 23302\n\nEnlighten, honored as a Top Workplace from USA Today, is a leader in big data solution development and deployment, with expertise in cloud\\-based services, software and systems engineering, cyber capabilities, and data science. Enlighten provides continued innovation and proactivity in meeting our customers’ greatest challenges.\n   \n\n  \n\n Why Enlighten?\n   \n\n  \n\n**Benefits**\n At Enlighten, our team’s unwavering work ethic, top talent and celebration of innovative ideas have helped us thrive. We know that our employees are essential to our company’s success, so we seek to take care of you as much as you take care of us. Here are a few highlights of our benefits package:\n   \n\n  \n\n* 100% paid employee premium for healthcare, vision and dental plans.\n* 10% 401k benefit.\n* Generous PTO \\+ 10 paid holidays.\n* Education/training allowances.\n\n\n**This position will include a $20K Sign On Bonus, if hired as an employee for Enlighten.** \n Anticipated Salary Range: $119,574\\.00 \\- $170,000\\.00\\. The salary range for this role is intended as a good faith estimate based on the role's location, expectations, and responsibilities. When extending an offer, Enlighten takes a variety of factors into consideration which include, but are not limited to, the role's function, internal equity and a candidate's education or training, work experience, certifications and key skills. Occasionally positions/roles may include additional non\\-recurrent compensation and will be addressed by the recruiter during the interview process.\n   \n\n  \n\n**Job Description**\n Enlighten is seeking a highly motivated and experienced DevOps Engineer to join our fast\\-paced development team. The ideal candidate will have strong working knowledge in Linux systems administration, and a background in Big Data solutions, configuration management, automation, scripting, containers, and AWS. The DevOps Engineer will be responsible for implementing infrastructure, automating deployment processes, and ensuring the reliability and scalability of our services. This role is primarily based on\\-site in Augusta, GA, with occasional travel required both within the continental U.S. (CONUS) and internationally (OCONUS).\n   \n\n  \n\n If you have a passion for DevOps and are interested in working with a dynamic and innovative team, we encourage you to apply for this exciting opportunity.\n   \n\n  \n\n \\#Mid\\-Senior Level\n   \n\n  \n\n**Essential Job Responsibilities**\n* Support development and deployment of cloud infrastructure in AWS\n* Support development and deployment of non\\-cloud (Edge) infrastructure of on\\-premise and portable equipment\n* Automate deployment processes and ensure reliability and scalability of services\n* Manage and maintain Kubernetes containers and cloud infrastructure on AWS\n* Collaborate with development teams to integrate their applications into the infrastructure\n* Monitor and troubleshoot production systems and resolve issues as necessary\n* Continuously improve processes and tools to ensure high availability and performance\n* Stay current with new technologies and industry trends, continuously exploring new ways to improve our infrastructure\n* Other duties as assigned\n\n\n**Minimum Qualifications**\n* Security Clearance \\- Current TS/SCI level U.S. Government security clearance is required; U.S. Citizenship required.\n* 9\\+ years of experience in DevOps Engineering or Software Development and Bachelors in related field; or 7 years relevant experience with Masters in related field; or High School Diploma or equivalent and 13 years relevant experience.\n* Strong knowledge of Linux, including system administration and troubleshooting\n* Proficient in configuration management tools such as Terraform, Ansible or Puppet\n* Knowledge of AWS services (EC2, EBS, S3, Lambda) and their application to deployment and management of infrastructure\n* Experience with application and OS deployment, scaling, and management\n* Ability to develop in multiple programming languages such as Python, Bash, or Go\n* Familiarity with Git and other development tools.\n* Excellent problem\\-solving skills and the ability to identify and troubleshoot complex issues\n* Excellent oral and written communication skills\n* Understanding of AGILE software development methodologies and use of standard software development tool suites\n* Must have a DoD 8140 / 8570 compliance certifications (i.e. Security\\+) and computing environment cert (i.e. BDP System Admin cert)\n* Must be willing to travel OCONUS and CONUS 10% of the time\n* Must be able to work on customer site in Augusta, GA 5 days a week. Flexibility is essential to adapt to schedule changes as needed\n\n\n**Preferred Requirements**\n* Experience with big data technologies like: Hadoop, Spark, PostgreSQL, ElasticSearch, Hive, Drill, Impala, Trino, Presto, etc.\n* Experience with containers EKS, Diode, CI/CD, and Terraform are a plus\n\n\n We have many more additional great benefits/perks that you can find on our website at www.eitccorp.com \\[eitccorp.com].",
+    "technical_skills": [
+      "Linux",
+      "Terraform",
+      "Ansible",
+      "Puppet",
+      "EC2",
+      "EBS",
+      "S3",
+      "Lambda",
+      "Kubernetes",
+      "EKS",
+      "Docker",
+      "Diode",
+      "CI/CD",
+      "Python",
+      "Bash",
+      "Go",
+      "Git",
+      "Hadoop",
+      "Spark",
+      "PostgreSQL",
+      "Elasticsearch",
+      "Hive",
+      "Drill",
+      "Impala",
+      "Trino",
+      "Presto"
+    ],
+    "evaluation_criteria": [
+      {
+        "label": "Linux",
+        "instructions": "Assess depth of Linux system administration and troubleshooting for cloud, on-prem, and edge systems, not just user-level command familiarity.",
+        "strong": "9+ years administering production Linux servers, diagnosing kernel/network/storage issues, hardening hosts, and automating operations.",
+        "partial": "Comfortable on the Linux CLI and can troubleshoot common issues, but has limited ownership of production hosts or edge systems.",
+        "none": "No evidence of Linux administration beyond incidental use in coursework or application development."
+      },
+      {
+        "label": "Terraform",
+        "instructions": "Look for Terraform used as infrastructure-as-code for AWS and/or edge infrastructure, including modules, state, and multi-environment workflows.",
+        "strong": "Authored reusable Terraform modules and managed remote state for production AWS infrastructure across environments.",
+        "partial": "Used Terraform for small stacks or edited existing modules; limited ownership of state, modules, or production environments.",
+        "none": "No Terraform evidence, or only conceptual infrastructure-as-code mentions without tool specifics."
+      },
+      {
+        "label": "Ansible",
+        "instructions": "Determine whether Ansible was used for configuration management and deployment automation across Linux hosts and edge devices.",
+        "strong": "Built Ansible playbooks and roles to configure, deploy, and patch Linux or edge systems at fleet scale.",
+        "partial": "Ran or edited existing Ansible playbooks; limited role design, inventory management, or fleet-wide ownership.",
+        "none": "No Ansible experience shown; other configuration-management tools do not satisfy this specific entry."
+      },
+      {
+        "label": "Puppet",
+        "instructions": "Check for Puppet use in fleet configuration, compliance enforcement, and Linux system lifecycle management.",
+        "strong": "Managed Puppet manifests/modules and enforced configuration across production Linux infrastructure.",
+        "partial": "Exposed to Puppet in an existing estate or made small manifest changes; no major module or compliance ownership.",
+        "none": "No Puppet evidence; Ansible or Terraform experience alone does not count as Puppet."
+      },
+      {
+        "label": "EC2",
+        "instructions": "Focus on launching, scaling, patching, securing, and troubleshooting EC2-based AWS workloads.",
+        "strong": "Designed and operated production EC2 fleets with AMIs, autoscaling, IAM, patching, and monitoring.",
+        "partial": "Launched or supported EC2 instances but had limited architecture, automation, or on-call responsibility.",
+        "none": "No EC2-specific experience; generic AWS familiarity without compute ownership is insufficient."
+      },
+      {
+        "label": "EBS",
+        "instructions": "Look for EBS volume management, snapshots, encryption, performance tuning, and lifecycle handling for EC2 workloads.",
+        "strong": "Managed production EBS volumes including snapshots, encryption, performance tuning, and backup/restore procedures.",
+        "partial": "Basic EBS usage attached to instances; little evidence of snapshot, encryption, or performance ownership.",
+        "none": "No EBS-specific evidence; S3 or local disk experience is not equivalent."
+      },
+      {
+        "label": "S3",
+        "instructions": "Assess S3 bucket administration, policies, lifecycle rules, encryption, and use for deployment artifacts or data storage.",
+        "strong": "Implemented S3 bucket policies, lifecycle rules, encryption, and cross-account access for production artifacts or data.",
+        "partial": "Uploaded or read S3 objects through applications; limited policy, lifecycle, or security administration.",
+        "none": "No S3 evidence; general file-storage experience does not substitute."
+      },
+      {
+        "label": "Lambda",
+        "instructions": "Check for serverless automation or event-driven workloads on AWS Lambda, including deployment and observability.",
+        "strong": "Built and deployed production Lambda functions with IAM, triggers, logging, error handling, and cost controls.",
+        "partial": "Modified or tested Lambda functions; limited design, deployment, or production ownership.",
+        "none": "No Lambda experience; cron jobs on EC2 or local scripts are not Lambda evidence."
+      },
+      {
+        "label": "Kubernetes",
+        "instructions": "Judge production container orchestration experience, including deployments, scaling, upgrades, manifests, and incident troubleshooting.",
+        "strong": "Operated production Kubernetes workloads or clusters, handled scaling/upgrades, and troubleshot live incidents.",
+        "partial": "Deployed applications to Kubernetes or used manifests, but did not own cluster operations or on-call support.",
+        "none": "No Kubernetes evidence; Docker experience alone does not satisfy orchestration."
+      },
+      {
+        "label": "EKS",
+        "instructions": "Specifically look for AWS-managed Kubernetes experience with IAM integration, node groups or Fargate, autoscaling, and observability.",
+        "strong": "Managed EKS clusters with IAM roles, node groups/Fargate, autoscaling, logging, and production troubleshooting.",
+        "partial": "Used EKS as an application developer or supported limited cluster changes; not EKS administration.",
+        "none": "No EKS evidence; Kubernetes on other platforms may be adjacent but not direct EKS experience."
+      },
+      {
+        "label": "Docker",
+        "instructions": "Assess container image build, registry use, runtime troubleshooting, and integration with deployment pipelines.",
+        "strong": "Built optimized Docker images and ran/debugged containers in production deployment workflows.",
+        "partial": "Used Docker locally or consumed existing images; limited image hardening, registry, or runtime ownership.",
+        "none": "No Docker or container-image evidence; Kubernetes mentions without container fundamentals are weak."
+      },
+      {
+        "label": "Diode",
+        "instructions": "Niche preferred tool; verify direct Diode use in container, security, or cloud workflows rather than a resume name-drop.",
+        "strong": "Hands-on Diode experience integrated into container deployment, security scanning, or CI workflows.",
+        "partial": "Awareness or limited trial of Diode; adjacent container tooling exists but no production Diode use.",
+        "none": "No Diode evidence; treat this as an optional gap rather than a core rejection."
+      },
+      {
+        "label": "CI/CD",
+        "instructions": "Look for pipeline design and automation across build, test, and deploy, not just consumption of an existing pipeline.",
+        "strong": "Designed and maintained CI/CD pipelines that automated build, test, and deployment for cloud or edge services.",
+        "partial": "Used existing CI/CD pipelines or contributed steps; limited pipeline architecture or ownership.",
+        "none": "No CI/CD evidence; manual deployment experience only."
+      },
+      {
+        "label": "Python",
+        "instructions": "Assess Python for infrastructure automation, tooling, AWS integration, and operational scripting.",
+        "strong": "Wrote production Python automation or tooling for infrastructure, deployments, or data-platform operations.",
+        "partial": "Can write scripts or has coursework-level Python; limited production automation or tooling ownership.",
+        "none": "No Python evidence; Bash-only scripting does not satisfy this language entry."
+      },
+      {
+        "label": "Bash",
+        "instructions": "Focus on robust shell scripting for Linux automation, deployment, patching, and operational recovery.",
+        "strong": "Authored maintainable Bash scripts for provisioning, deployment, or recovery on production Linux systems.",
+        "partial": "Uses Bash interactively or writes small scripts; limited error handling, automation depth, or production use.",
+        "none": "No Bash scripting evidence; GUI-only Linux use is insufficient."
+      },
+      {
+        "label": "Go",
+        "instructions": "Check for Go used in services, Kubernetes operators, or infrastructure tooling relevant to cloud operations.",
+        "strong": "Built production Go services, operators, or infrastructure tooling relevant to cloud or container platforms.",
+        "partial": "Some Go code or coursework exists; not used for production infrastructure or operational tooling.",
+        "none": "No Go evidence; Python or Bash strength may cover the language requirement."
+      },
+      {
+        "label": "Git",
+        "instructions": "Assess collaborative version-control workflow, including branching, pull requests, conflict resolution, and release tagging.",
+        "strong": "Daily Git use with branching, pull requests, code review, conflict resolution, and release tagging in team workflows.",
+        "partial": "Basic commits or solo repository use; limited collaborative branching and review experience.",
+        "none": "No Git evidence; other version-control systems alone may not satisfy this requirement."
+      },
+      {
+        "label": "Hadoop",
+        "instructions": "Preferred big-data platform; look for cluster operations, HDFS usage, or data processing at scale.",
+        "strong": "Operated or developed against production Hadoop/HDFS clusters, including scaling and troubleshooting.",
+        "partial": "Used Hadoop in labs or through downstream tooling; limited cluster administration or production depth.",
+        "none": "No Hadoop evidence; this is a preferred gap, not a core disqualifier."
+      },
+      {
+        "label": "Spark",
+        "instructions": "Assess Spark job development, tuning, deployment, and diagnosis of distributed execution issues and failures.",
+        "strong": "Built and tuned production Spark jobs and diagnosed executor, shuffle, memory, or skew problems.",
+        "partial": "Ran or modified Spark jobs; limited performance tuning or production ownership.",
+        "none": "No Spark evidence; this is a preferred gap only."
+      },
+      {
+        "label": "PostgreSQL",
+        "instructions": "Look for schema design, query tuning, backups, replication, and production database operations.",
+        "strong": "Administered or tuned production PostgreSQL, including backups, replication, indexing, and performance analysis.",
+        "partial": "Used PostgreSQL through an ORM or queries; limited DBA, tuning, or operational responsibility.",
+        "none": "No PostgreSQL evidence; other SQL databases may be adjacent but not direct."
+      },
+      {
+        "label": "Elasticsearch",
+        "instructions": "Assess indexing, querying, cluster health, shard sizing, and scaling for search or log analytics.",
+        "strong": "Operated Elasticsearch clusters with index design, shard sizing, monitoring, and production troubleshooting.",
+        "partial": "Queried or integrated Elasticsearch into applications; limited cluster administration or tuning.",
+        "none": "No Elasticsearch evidence; this is a preferred gap."
+      },
+      {
+        "label": "Hive",
+        "instructions": "Look for Hive SQL and data-warehouse work over Hadoop, including partitioning and query tuning.",
+        "strong": "Developed and tuned production Hive queries/partitions over large datasets.",
+        "partial": "Used Hive occasionally or queried existing tables; limited optimization or ownership.",
+        "none": "No Hive evidence; this is an optional preferred gap."
+      },
+      {
+        "label": "Drill",
+        "instructions": "Check Apache Drill experience for ad-hoc querying across heterogeneous data sources and storage plugins.",
+        "strong": "Used Drill in production or large-scale ad-hoc querying with storage plugins and performance tuning.",
+        "partial": "Awareness or limited Drill queries exist; no operational ownership or tuning.",
+        "none": "No Drill evidence; optional preferred gap only."
+      },
+      {
+        "label": "Impala",
+        "instructions": "Assess Impala SQL querying, performance tuning, and resource usage in Hadoop-style environments.",
+        "strong": "Built and tuned production Impala queries and managed performance or resource usage.",
+        "partial": "Ran Impala queries or used it through BI tools; limited tuning or operational ownership.",
+        "none": "No Impala evidence; optional preferred gap only."
+      },
+      {
+        "label": "Trino",
+        "instructions": "Look for Trino federated query experience, cluster operation, and cross-source performance tuning.",
+        "strong": "Operated or optimized Trino clusters, or ran production federated queries across multiple data sources.",
+        "partial": "Queried Trino or supported limited usage; no cluster-level tuning or production ownership.",
+        "none": "No Trino evidence; optional preferred gap only."
+      },
+      {
+        "label": "Presto",
+        "instructions": "Distinguish Presto from Trino where possible; assess production query use, cluster operation, and tuning.",
+        "strong": "Deployed or tuned Presto for large-scale SQL analytics and production troubleshooting.",
+        "partial": "Used Presto queries or had legacy exposure; limited administration or performance ownership.",
+        "none": "No Presto evidence; optional preferred gap only."
+      }
+    ]
+  }
+}

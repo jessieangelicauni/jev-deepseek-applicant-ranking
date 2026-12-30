@@ -1,0 +1,1106 @@
+{
+  "seed": 20261217,
+  "roles": 10,
+  "rate_card": {
+    "verified_on": "2026-12-17",
+    "currency": "USD",
+    "tokens_per_unit": 1000000,
+    "jev": {
+      "input": 0.042,
+      "output": 0.0,
+      "source": "https://docs.typesafe.ai/models"
+    },
+    "deepseek": {
+      "off_peak": {
+        "cache_hit": 0.003,
+        "cache_miss": 0.15,
+        "output": 0.6
+      },
+      "peak": {
+        "cache_hit": 0.006,
+        "cache_miss": 0.3,
+        "output": 1.2
+      },
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/"
+    }
+  },
+  "providers": {
+    "jev": {
+      "n": 30,
+      "returned_models": [
+        "jev-1.14.0"
+      ],
+      "p50_ms": 252.62345001101494,
+      "p90_ms": 298.6294199479744,
+      "total_attempts": 30,
+      "failed_attempts_without_usage": 0,
+      "tokens": {
+        "output": 28566,
+        "input": 101857
+      },
+      "sample_cost_usd": {
+        "standard": 0.004277994
+      },
+      "cost_usd_per_1000": {
+        "standard": 0.14259980000000003
+      }
+    },
+    "deepseek": {
+      "n": 30,
+      "returned_models": [
+        "deepseek-flash"
+      ],
+      "p50_ms": 665.9393499139696,
+      "p90_ms": 1111.6161700338128,
+      "total_attempts": 30,
+      "failed_attempts_without_usage": 0,
+      "tokens": {
+        "cache_hit": 76922,
+        "output": 2646,
+        "cache_miss": 5696,
+        "input": 82618
+      },
+      "sample_cost_usd": {
+        "off_peak": 0.002672766,
+        "peak": 0.005345532
+      },
+      "cost_usd_per_1000": {
+        "off_peak": 0.08909220000000001,
+        "peak": 0.17818440000000002
+      },
+      "input_cache_hit_fraction": 0.931056186303227,
+      "no_cache_cost_usd_per_1000": {
+        "off_peak": 0.46601,
+        "peak": 0.93202
+      }
+    }
+  },
+  "median_paired_speedup_ms": 417.42285003419966,
+  "paired_speedup_ci95_ms": [
+    352.5780001655221,
+    578.1691998708993
+  ],
+  "p50_ratio_deepseek_over_jev": 2.6360947484682566,
+  "observations": [
+    {
+      "role": "data-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-17",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:14.745718+00:00",
+          "elapsed_ms": 248.5728000756353,
+          "tokens": {
+            "input": 3554,
+            "output": 1049
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:15.025519+00:00",
+          "elapsed_ms": 596.6521000955254,
+          "tokens": {
+            "input": 2840,
+            "cache_hit": 2688,
+            "cache_miss": 152,
+            "output": 97
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-21",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:15.652020+00:00",
+          "elapsed_ms": 514.4941001199186,
+          "tokens": {
+            "input": 2492,
+            "cache_hit": 2304,
+            "cache_miss": 188,
+            "output": 69
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:16.199101+00:00",
+          "elapsed_ms": 240.85740000009537,
+          "tokens": {
+            "input": 3070,
+            "output": 741
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-03",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:16.475365+00:00",
+          "elapsed_ms": 239.62559993378818,
+          "tokens": {
+            "input": 2818,
+            "output": 697
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:16.745943+00:00",
+          "elapsed_ms": 537.4097998719662,
+          "tokens": {
+            "input": 2308,
+            "cache_hit": 2174,
+            "cache_miss": 134,
+            "output": 65
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-14",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:17.315087+00:00",
+          "elapsed_ms": 1031.997699989006,
+          "tokens": {
+            "input": 2850,
+            "cache_hit": 2688,
+            "cache_miss": 162,
+            "output": 97
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:18.380320+00:00",
+          "elapsed_ms": 254.6590999700129,
+          "tokens": {
+            "input": 3544,
+            "output": 1049
+          }
+        }
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-16",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:18.667195+00:00",
+          "elapsed_ms": 236.50420014746487,
+          "tokens": {
+            "input": 3958,
+            "output": 1225
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:18.934034+00:00",
+          "elapsed_ms": 924.286600202322,
+          "tokens": {
+            "input": 3174,
+            "cache_hit": 2944,
+            "cache_miss": 230,
+            "output": 113
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-04",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:19.882876+00:00",
+          "elapsed_ms": 661.2473998684436,
+          "tokens": {
+            "input": 2264,
+            "cache_hit": 2048,
+            "cache_miss": 216,
+            "output": 65
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:20.575773+00:00",
+          "elapsed_ms": 244.44559984840453,
+          "tokens": {
+            "input": 2775,
+            "output": 697
+          }
+        }
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-02",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:20.847835+00:00",
+          "elapsed_ms": 266.7234998662025,
+          "tokens": {
+            "input": 4060,
+            "output": 1181
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:21.146072+00:00",
+          "elapsed_ms": 1096.4605000335723,
+          "tokens": {
+            "input": 3289,
+            "cache_hit": 3072,
+            "cache_miss": 217,
+            "output": 109
+          }
+        }
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-05",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:22.277508+00:00",
+          "elapsed_ms": 754.8110999632627,
+          "tokens": {
+            "input": 3374,
+            "cache_hit": 3200,
+            "cache_miss": 174,
+            "output": 109
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:23.062643+00:00",
+          "elapsed_ms": 267.5600000657141,
+          "tokens": {
+            "input": 4161,
+            "output": 1181
+          }
+        }
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-01",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:23.361438+00:00",
+          "elapsed_ms": 308.1533999647945,
+          "tokens": {
+            "input": 2980,
+            "output": 829
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:23.700201+00:00",
+          "elapsed_ms": 701.8637000583112,
+          "tokens": {
+            "input": 2431,
+            "cache_hit": 2176,
+            "cache_miss": 255,
+            "output": 77
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-20",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:24.428896+00:00",
+          "elapsed_ms": 1002.2869000677019,
+          "tokens": {
+            "input": 2434,
+            "cache_hit": 2300,
+            "cache_miss": 134,
+            "output": 69
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:25.463475+00:00",
+          "elapsed_ms": 353.5043001174927,
+          "tokens": {
+            "input": 2998,
+            "output": 741
+          }
+        }
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-18",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:25.844531+00:00",
+          "elapsed_ms": 264.75180010311306,
+          "tokens": {
+            "input": 3768,
+            "output": 1225
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:26.138641+00:00",
+          "elapsed_ms": 1248.0172000359744,
+          "tokens": {
+            "input": 3012,
+            "cache_hit": 2816,
+            "cache_miss": 196,
+            "output": 113
+          }
+        }
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-13",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:27.414218+00:00",
+          "elapsed_ms": 630.5181998759508,
+          "tokens": {
+            "input": 3411,
+            "cache_hit": 3200,
+            "cache_miss": 211,
+            "output": 105
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:28.074142+00:00",
+          "elapsed_ms": 255.57060004211962,
+          "tokens": {
+            "input": 4136,
+            "output": 1137
+          }
+        }
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-04",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:28.358765+00:00",
+          "elapsed_ms": 244.55479998141527,
+          "tokens": {
+            "input": 3099,
+            "output": 873
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:28.632946+00:00",
+          "elapsed_ms": 619.4399998057634,
+          "tokens": {
+            "input": 2506,
+            "cache_hit": 2304,
+            "cache_miss": 202,
+            "output": 81
+          }
+        }
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-19",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:29.285285+00:00",
+          "elapsed_ms": 621.3491999078542,
+          "tokens": {
+            "input": 2569,
+            "cache_hit": 2432,
+            "cache_miss": 137,
+            "output": 77
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:29.936997+00:00",
+          "elapsed_ms": 454.4895999133587,
+          "tokens": {
+            "input": 3163,
+            "output": 829
+          }
+        }
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-08",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:30.423757+00:00",
+          "elapsed_ms": 251.0531002189964,
+          "tokens": {
+            "input": 3179,
+            "output": 961
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:30.705764+00:00",
+          "elapsed_ms": 1812.7447001170367,
+          "tokens": {
+            "input": 2524,
+            "cache_hit": 2304,
+            "cache_miss": 220,
+            "output": 89
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-analyst",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-22",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:32.548959+00:00",
+          "elapsed_ms": 500.51130005158484,
+          "tokens": {
+            "input": 2383,
+            "cache_hit": 2176,
+            "cache_miss": 207,
+            "output": 65
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:33.077093+00:00",
+          "elapsed_ms": 297.5711999461055,
+          "tokens": {
+            "input": 2897,
+            "output": 697
+          }
+        }
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-18",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:33.401724+00:00",
+          "elapsed_ms": 245.09970005601645,
+          "tokens": {
+            "input": 2993,
+            "output": 873
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:33.677685+00:00",
+          "elapsed_ms": 1360.9112000558525,
+          "tokens": {
+            "input": 2414,
+            "cache_hit": 2176,
+            "cache_miss": 238,
+            "output": 81
+          }
+        }
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-24",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:35.071265+00:00",
+          "elapsed_ms": 552.2060000803322,
+          "tokens": {
+            "input": 2469,
+            "cache_hit": 2304,
+            "cache_miss": 165,
+            "output": 89
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:35.655678+00:00",
+          "elapsed_ms": 252.3413000162691,
+          "tokens": {
+            "input": 3085,
+            "output": 961
+          }
+        }
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-12",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:35.941998+00:00",
+          "elapsed_ms": 249.31999994441867,
+          "tokens": {
+            "input": 3081,
+            "output": 829
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:36.226080+00:00",
+          "elapsed_ms": 455.07719996385276,
+          "tokens": {
+            "input": 2520,
+            "cache_hit": 2304,
+            "cache_miss": 216,
+            "output": 77
+          }
+        }
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-02",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:36.715790+00:00",
+          "elapsed_ms": 582.5549999717623,
+          "tokens": {
+            "input": 2447,
+            "cache_hit": 2304,
+            "cache_miss": 143,
+            "output": 77
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:37.329291+00:00",
+          "elapsed_ms": 234.03349984437227,
+          "tokens": {
+            "input": 3009,
+            "output": 829
+          }
+        }
+      ]
+    },
+    {
+      "role": "systems-infrastructure-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-10",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:37.595048+00:00",
+          "elapsed_ms": 248.85200010612607,
+          "tokens": {
+            "input": 3221,
+            "output": 961
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:37.878634+00:00",
+          "elapsed_ms": 744.0484000835568,
+          "tokens": {
+            "input": 2572,
+            "cache_hit": 2432,
+            "cache_miss": 140,
+            "output": 89
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-15",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:38.659152+00:00",
+          "elapsed_ms": 670.6312999594957,
+          "tokens": {
+            "input": 2849,
+            "cache_hit": 2688,
+            "cache_miss": 161,
+            "output": 97
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:39.359641+00:00",
+          "elapsed_ms": 246.45960005000234,
+          "tokens": {
+            "input": 3541,
+            "output": 1049
+          }
+        }
+      ]
+    },
+    {
+      "role": "ml-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-11",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:39.635603+00:00",
+          "elapsed_ms": 236.37619987130165,
+          "tokens": {
+            "input": 2981,
+            "output": 829
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:39.901597+00:00",
+          "elapsed_ms": 692.7543000783771,
+          "tokens": {
+            "input": 2417,
+            "cache_hit": 2176,
+            "cache_miss": 241,
+            "output": 77
+          }
+        }
+      ]
+    },
+    {
+      "role": "ai-automation-specialist",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-25",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:40.622960+00:00",
+          "elapsed_ms": 646.2141999509186,
+          "tokens": {
+            "input": 2635,
+            "cache_hit": 2432,
+            "cache_miss": 203,
+            "output": 81
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:41.302005+00:00",
+          "elapsed_ms": 257.7372998930514,
+          "tokens": {
+            "input": 3257,
+            "output": 873
+          }
+        }
+      ]
+    },
+    {
+      "role": "cloud-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-07",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:41.592966+00:00",
+          "elapsed_ms": 258.79870005883276,
+          "tokens": {
+            "input": 3184,
+            "output": 829
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:41.881540+00:00",
+          "elapsed_ms": 541.898800060153,
+          "tokens": {
+            "input": 2600,
+            "cache_hit": 2432,
+            "cache_miss": 168,
+            "output": 77
+          }
+        }
+      ]
+    },
+    {
+      "role": "data-scientist",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-09",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:42.455939+00:00",
+          "elapsed_ms": 659.8030000459403,
+          "tokens": {
+            "input": 2390,
+            "cache_hit": 2176,
+            "cache_miss": 214,
+            "output": 69
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:43.150365+00:00",
+          "elapsed_ms": 241.75909999758005,
+          "tokens": {
+            "input": 2933,
+            "output": 741
+          }
+        }
+      ]
+    },
+    {
+      "role": "analytics-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-06",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:43.426815+00:00",
+          "elapsed_ms": 264.36150004155934,
+          "tokens": {
+            "input": 3970,
+            "output": 1181
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:43.723392+00:00",
+          "elapsed_ms": 1035.3347999043763,
+          "tokens": {
+            "input": 3209,
+            "cache_hit": 3072,
+            "cache_miss": 137,
+            "output": 109
+          }
+        }
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-08",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:44.792748+00:00",
+          "elapsed_ms": 1075.8003999944776,
+          "tokens": {
+            "input": 3291,
+            "cache_hit": 3072,
+            "cache_miss": 219,
+            "output": 105
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:45.902773+00:00",
+          "elapsed_ms": 271.9084999989718,
+          "tokens": {
+            "input": 4027,
+            "output": 1137
+          }
+        }
+      ]
+    },
+    {
+      "role": "full-stack-ai-engineer",
+      "order": [
+        "jev",
+        "deepseek"
+      ],
+      "cv_key": "cv-26",
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:46.207149+00:00",
+          "elapsed_ms": 252.9056000057608,
+          "tokens": {
+            "input": 4565,
+            "output": 1225
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:46.493945+00:00",
+          "elapsed_ms": 831.0747998766601,
+          "tokens": {
+            "input": 3800,
+            "cache_hit": 3584,
+            "cache_miss": 216,
+            "output": 113
+          }
+        }
+      ]
+    },
+    {
+      "role": "devops-engineer",
+      "order": [
+        "deepseek",
+        "jev"
+      ],
+      "cv_key": "cv-23",
+      "deepseek": [
+        {
+          "status": "ok",
+          "returned_model": "deepseek-flash",
+          "utc": "2026-12-17T09:21:47.354914+00:00",
+          "elapsed_ms": 606.4462000504136,
+          "tokens": {
+            "input": 3144,
+            "cache_hit": 2944,
+            "cache_miss": 200,
+            "output": 105
+          }
+        }
+      ],
+      "jev": [
+        {
+          "status": "ok",
+          "returned_model": "jev-1.14.0",
+          "utc": "2026-12-17T09:21:47.994793+00:00",
+          "elapsed_ms": 253.8681998848915,
+          "tokens": {
+            "input": 3850,
+            "output": 1137
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+type: software
+title: "How Consistent Are Jev and DeepSeek? A Rubric-Based Evaluation of Applicant Assessment and Ranking"
+authors:
+  - given-names: Jessie
+    family-names: Angelica
+    affiliation: "President University, Indonesia"
+  - given-names: Hasanul Fahmi
+    family-names: Zuhri
+    affiliation: "President University, Indonesia; UNITAR International University, Malaysia"
+  - given-names: Rusdianto
+    family-names: Roestam
+    affiliation: "President University, Indonesia"
+  - given-names: Muhammad
+    family-names: Arief
+    affiliation: "The National Research and Innovation Agency of The Republic of Indonesia"
+repository-code: "https://github.com/jessieangelicauni/jev-deepseek-applicant-ranking"
+license: MIT

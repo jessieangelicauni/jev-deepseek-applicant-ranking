@@ -1,0 +1,235 @@
+{
+  "input_hash": "b9c7c3e3a13b0957",
+  "value": {
+    "id": "full-stack-ai-engineer",
+    "raw_text": "Entry Level Full Stack AI Engineer\n\n**Role Overview**\n=================\n\n\n\nWe are hiring for an entry\\-level full stack software engineer with an AI focus. This is an ideal role for a recent graduate or early\\-career professional with a Bachelor's or Master's degree in Computer Science with an AI/ML focus. You'll join a team of experienced software engineers building AI\\-powered features, contributing your understanding of core AI/ML concepts while learning about the practical challenges of integrating new technology into existing code bases.\n\n\n\nYou won't be training foundation models from scratch—but you *will* help us evaluate, integrate, fine\\-tune, and apply them effectively. You'll help us think critically and creatively about how to use AI as a lever—not just a trend. And you'll collaborate with us in surfacing this technology as a platform \\& toolset for other engineers to understand and leverage. We are moving towards a future where every software engineer sees AI \\& LLM capabilities as part of their core toolset.\n\n\n**What You'll Do**\n==================\n\n\n* Collaborate with senior engineers and product teams to design, build, and refine AI\\-powered features using LLMs and related technologies.\n* Apply your academic understanding of ML concepts (transformers, embeddings, RAG, fine\\-tuning, etc.) to help guide architecture and feature decisions.\n* Run experiments and evaluations on LLM prompts, model configurations, and data quality.\n* Stay on top of the latest developments in applied AI/ML, and help translate research into actionable ideas.\n* Prototype and test new AI features using tools like OpenAI, Hugging Face, LangChain, etc.\n* Bring a thoughtful, ethical perspective to AI use—highlighting limitations, risks, and opportunities.\n* Partner closely with product managers and design leads to identify high\\-impact AI opportunities in the compliance space.\n* Design and code engaging user experiences using TypeScript, Node.js, React, and Redux\n* Design and code backend architecture components including REST APIs, queueing, storage systems, RBAC, encryption, and security\n* Create technical standards, documentation, and developer upskill \\& enablement materials to support AI adoption across teams.\n* Write automated tests and build monitoring and system health metrics\n\n**What We're Looking For**\n==========================\n\n\n* Bachelor's or Master's degree in Computer Science, AI/ML, Data Science, or related field.\n* Strong academic foundation in machine learning, natural language processing, or applied AI.\n* Hands\\-on experience (internships, personal projects, or research labs) applying ML/AI tools to real\\-world data or problems.\n* Familiarity with modern AI toolkits and platforms, vector databases, prompt engineering, fine\\-tuning pre\\-trained models, etc.\n* Strong communication skills and intellectual curiosity—you enjoy learning and explaining what you've learned.\n* Strong collaboration skills \\- you're a great team member, working constructively with others\n* Self\\-starter attitude—you're comfortable working independently and jumping into ambiguous problems.\n\n**Candidate Experience**\n========================\n\n\n* 30\\-minute initial chat with our Talent Aquisition Specialist\n* Four 60\\-minute 1:1 interviews with our engineering team members\n* Opportunity to ask questions and ensure the role is the right fit\n\n**WHERE YOU'LL GO**\n\n\n* Hyperproof also loves to see an internal transfer. If a linear career path is not what you're looking for, you can work with your manager and our people team to explore lateral moves to other parts of the organization as you continue to grow with us.\n\n\n**WHAT WE OFFER TO OUR EMPLOYEES**\n\n\n**Please note: Benefits listed below are for employees in the United States; contractor roles or international positions may differ**\n\n\n* Annual compensation reviews \\+ equity\n* Unlimited PTO: strongly encouraged to unplug and recharge\n* Health: coverage for medical, dental, and vision \\- employee and dependents\n* 401K, which vests immediately, complete with a 4% company match\n* 12 weeks of Parental leave and 1 year free diapers and wipes with Honest\n* Annual company in\\-person events and quarterly in\\-person connects\n* $500 home office stipend \\- at the time of hire. Any additional home office needs are requested as needed.\n* $100 quarterly paid wellness stipend\n* Pet insurance discount\n* Slack channel notifications turn off after 5 pm based on your time zone\n* Two Hypercharge weeks of rest where we close company\\-wide (July \\& Dec)\n\n\nIt's an exciting time to be at Hyperproof — we recently raised $40 million in our Series B financing, further cementing Hyperproof as the emerging leader in the risk and compliance management space.\n\n\n\nAt Hyperproof's core are our passionate team members who focus on user experience, beautiful design, and evangelize a positive social impact of our cloud based platform. We help organizations streamline their risk and compliance workflows so our customers can spend more time strategically managing programs and less time wrangling spreadsheets.\n\n\n\nWe are disrupting the governance, risk, and compliance software space with our innovative platform by helping traditionally unsung heroes (compliance professionals) **do the right things so the wrong things don't happen.**\n\n\n\nLearn more about the @hyperproof culture and how it all started.\n\n\n**EQUAL OPPORTUNITY EMPLOYER**\n\n\n\nHyperproof is committed to a diverse and inclusive workplace — it's one of our core values! Hyperproof is an equal opportunity employer and does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status.\n\n\n\nOur company is dedicated to building a diverse, inclusive, and authentic workplace. If you're excited about this role, but your experience doesn't perfectly fit every qualification, we encourage you to apply anyway. You may be just the right person for this role or others.",
+    "technical_skills": [
+      "Machine learning",
+      "Natural language processing",
+      "Applied AI",
+      "LLMs",
+      "Transformers",
+      "Embeddings",
+      "RAG",
+      "Fine-tuning",
+      "Prompt engineering",
+      "Vector databases",
+      "Model evaluation",
+      "Data quality",
+      "OpenAI API",
+      "Hugging Face",
+      "LangChain",
+      "TypeScript",
+      "Node.js",
+      "React",
+      "Redux",
+      "REST APIs",
+      "Message queues",
+      "Storage systems",
+      "RBAC",
+      "Encryption",
+      "Application security",
+      "Automated testing",
+      "Monitoring",
+      "Technical documentation"
+    ],
+    "evaluation_criteria": [
+      {
+        "label": "Machine learning",
+        "instructions": "Assess whether the CV shows formal ML coursework plus applied use on real or project data; this role needs conceptual fluency, not research-level model development.",
+        "strong": "Has ML coursework and at least one internship/project applying supervised or unsupervised methods or evaluating model behavior.",
+        "partial": "ML coursework or self-study only, with limited evidence of applying concepts beyond tutorials.",
+        "none": "No ML coursework, projects, or practical exposure mentioned."
+      },
+      {
+        "label": "Natural language processing",
+        "instructions": "Look for NLP coursework or projects involving text processing, tokenization, classification, or language-model evaluation.",
+        "strong": "Completed NLP coursework and applied it to a text-based project, showing understanding of tokenization and evaluation.",
+        "partial": "Some NLP exposure in classes or a small tutorial project, but little applied depth.",
+        "none": "No NLP coursework, projects, or text-processing evidence."
+      },
+      {
+        "label": "Applied AI",
+        "instructions": "Judge evidence of integrating AI into working software or evaluations, not just theoretical ML study.",
+        "strong": "Has used AI/ML components in an internship or personal app and can describe integration choices and limitations.",
+        "partial": "Has experimented with AI APIs or models in isolated scripts, but not in a coherent application.",
+        "none": "Only general interest or coursework theory; no applied AI artifact."
+      },
+      {
+        "label": "LLMs",
+        "instructions": "Seek hands-on use of large language models for prompting, evaluation, or feature prototypes, recognizing this is entry-level.",
+        "strong": "Built or evaluated an LLM-powered feature or prototype and can discuss model behavior, prompts, and constraints.",
+        "partial": "Has used LLM APIs in tutorials or demos without deeper evaluation or integration.",
+        "none": "No evidence of working with LLMs beyond mentioning them."
+      },
+      {
+        "label": "Transformers",
+        "instructions": "Check for academic or project understanding of transformer architecture and attention, since the role applies rather than trains foundation models.",
+        "strong": "Can explain transformer components and attention and has used or fine-tuned a transformer model in coursework or a project.",
+        "partial": "Knows transformer concepts from classes but has little practical model usage.",
+        "none": "No transformer coursework, explanation, or project evidence."
+      },
+      {
+        "label": "Embeddings",
+        "instructions": "Look for experience creating, storing, or comparing embeddings for search, retrieval, or clustering.",
+        "strong": "Has generated and used embeddings in a project, including similarity search or retrieval evaluation.",
+        "partial": "Understands embedding concepts but has only toy examples or no downstream use.",
+        "none": "No embedding-related coursework or project evidence."
+      },
+      {
+        "label": "RAG",
+        "instructions": "Assess whether the CV shows retrieval-augmented generation as an applied pattern, including retrieval and grounding of LLM answers.",
+        "strong": "Implemented or prototyped a RAG pipeline with document retrieval, prompting, and evaluation.",
+        "partial": "Understands RAG conceptually or completed a tutorial, but lacks an end-to-end implementation.",
+        "none": "No RAG project, coursework, or practical mention."
+      },
+      {
+        "label": "Fine-tuning",
+        "instructions": "Seek evidence of adapting pre-trained models, including dataset preparation and evaluation; foundation-model training is not expected.",
+        "strong": "Has fine-tuned a pre-trained model on a task and evaluated results, even in a project or research lab.",
+        "partial": "Has read about or followed a fine-tuning tutorial but not applied it to real data.",
+        "none": "No fine-tuning experience or relevant model-adaptation work."
+      },
+      {
+        "label": "Prompt engineering",
+        "instructions": "Judge whether prompts were iterated and evaluated systematically, not just written once.",
+        "strong": "Shows prompt iteration, comparison, and evaluation for an LLM task with documented reasoning.",
+        "partial": "Has written prompts for demos but limited evidence of systematic testing.",
+        "none": "No prompt design, evaluation, or LLM interaction evidence."
+      },
+      {
+        "label": "Vector databases",
+        "instructions": "Look for practical use of vector stores for similarity search, indexing, or retrieval in AI features.",
+        "strong": "Used a vector database or vector index in a project for embedding storage and similarity retrieval.",
+        "partial": "Familiar with vector database concepts or completed a tutorial, but no substantive implementation.",
+        "none": "No vector database or vector index experience."
+      },
+      {
+        "label": "Model evaluation",
+        "instructions": "Assess ability to design experiments, compare model outputs, and measure quality for LLM or ML features.",
+        "strong": "Has evaluated models or prompts using metrics, test sets, or structured comparisons in a project or internship.",
+        "partial": "Has basic evaluation exposure, such as accuracy checks in coursework, but not for applied AI features.",
+        "none": "No evidence of measuring model performance or running evaluations."
+      },
+      {
+        "label": "Data quality",
+        "instructions": "Check for work preparing, cleaning, or auditing datasets for AI or ML experiments.",
+        "strong": "Has cleaned or audited data for an ML/NLP project and can explain its impact on results.",
+        "partial": "Has basic data-cleaning experience in coursework but limited AI-specific quality work.",
+        "none": "No data preparation or quality-assessment evidence."
+      },
+      {
+        "label": "OpenAI API",
+        "instructions": "Look for integration of OpenAI models into code, including API usage and handling outputs.",
+        "strong": "Built a feature or prototype calling OpenAI APIs and handled prompts, responses, and errors.",
+        "partial": "Has used OpenAI API in a tutorial or simple script only.",
+        "none": "No OpenAI API or similar model-provider usage."
+      },
+      {
+        "label": "Hugging Face",
+        "instructions": "Seek use of Hugging Face models, datasets, or libraries for NLP or ML tasks.",
+        "strong": "Used Hugging Face transformers, datasets, or models in a project and can discuss model selection.",
+        "partial": "Has browsed or run Hugging Face examples but not integrated them into a project.",
+        "none": "No Hugging Face or comparable model-hub experience."
+      },
+      {
+        "label": "LangChain",
+        "instructions": "Assess practical use of LangChain for LLM workflows, chains, or retrieval, if mentioned.",
+        "strong": "Built an LLM workflow with LangChain and can explain the components used.",
+        "partial": "Completed a LangChain tutorial or small demo without production-like structure.",
+        "none": "No LangChain or comparable orchestration-framework experience."
+      },
+      {
+        "label": "TypeScript",
+        "instructions": "Check for typed frontend or backend code in projects or internships; entry-level fluency is enough.",
+        "strong": "Has written TypeScript in a substantive project and understands types and interfaces in application code.",
+        "partial": "Has coursework or small scripts in TypeScript with limited application scale.",
+        "none": "No TypeScript experience; JavaScript only or no typed-language evidence."
+      },
+      {
+        "label": "Node.js",
+        "instructions": "Look for backend JavaScript or TypeScript work using Node.js, including APIs or services.",
+        "strong": "Built a Node.js backend or service in a project or internship and can discuss routing and async behavior.",
+        "partial": "Has Node.js tutorial or class project with limited backend depth.",
+        "none": "No Node.js backend experience."
+      },
+      {
+        "label": "React",
+        "instructions": "Assess component-based UI work, state, and interaction with APIs.",
+        "strong": "Built React interfaces in a project or internship with components and API integration.",
+        "partial": "Has React coursework or simple components but little application complexity.",
+        "none": "No React or comparable frontend framework evidence."
+      },
+      {
+        "label": "Redux",
+        "instructions": "Check for state-management use in React applications.",
+        "strong": "Used Redux to manage shared state in a React project and can explain actions, reducers, and the store.",
+        "partial": "Knows Redux concepts from tutorials but limited practical use.",
+        "none": "No Redux or comparable state-management experience."
+      },
+      {
+        "label": "REST APIs",
+        "instructions": "Look for designing or consuming REST endpoints in full-stack work.",
+        "strong": "Designed and implemented REST endpoints or integrated them across frontend and backend in a project.",
+        "partial": "Has consumed APIs or built simple endpoints in coursework.",
+        "none": "No REST API design or integration evidence."
+      },
+      {
+        "label": "Message queues",
+        "instructions": "Seek awareness of asynchronous processing or queueing for backend workflows, even at entry level.",
+        "strong": "Used a queue or message broker in a project or can explain async job processing with one.",
+        "partial": "Understands queueing concepts from coursework but has no implementation.",
+        "none": "No queueing, messaging, or async-job evidence."
+      },
+      {
+        "label": "Storage systems",
+        "instructions": "Assess familiarity with storing and retrieving application data; specific database technology can vary.",
+        "strong": "Has designed a schema or used persistent storage in a project and can discuss data access.",
+        "partial": "Has used basic storage, files, or databases in coursework with limited design exposure.",
+        "none": "No evidence of working with persistent storage or data access."
+      },
+      {
+        "label": "RBAC",
+        "instructions": "Look for role-based access control concepts or implementation in applications.",
+        "strong": "Implemented or modeled RBAC in a project, including roles and permissions.",
+        "partial": "Understands RBAC concepts from coursework but has no implementation.",
+        "none": "No access-control or permissions evidence."
+      },
+      {
+        "label": "Encryption",
+        "instructions": "Check for applied encryption or secure data handling in projects or coursework.",
+        "strong": "Has used encryption or hashing appropriately in an application or can explain secure storage choices.",
+        "partial": "Knows encryption basics from classes but has limited application.",
+        "none": "No encryption or secure-data-handling evidence."
+      },
+      {
+        "label": "Application security",
+        "instructions": "Assess general security awareness in full-stack code, such as input handling, auth, and secrets.",
+        "strong": "Shows security-conscious coding in projects, such as auth, validation, and secret handling.",
+        "partial": "Has some security coursework or awareness but little applied evidence.",
+        "none": "No application-security exposure mentioned."
+      },
+      {
+        "label": "Automated testing",
+        "instructions": "Look for writing and running automated tests for code, especially backend or AI feature validation.",
+        "strong": "Has written automated tests in a project or internship and can discuss coverage or test design.",
+        "partial": "Has classroom testing exposure or minimal test scripts.",
+        "none": "No automated testing evidence."
+      },
+      {
+        "label": "Monitoring",
+        "instructions": "Seek familiarity with monitoring logs, metrics, or health checks for running systems.",
+        "strong": "Has added logging, monitoring, or health checks to a project and can explain their purpose.",
+        "partial": "Understands monitoring concepts but has not implemented them.",
+        "none": "No monitoring, logging, or observability evidence."
+      },
+      {
+        "label": "Technical documentation",
+        "instructions": "Assess ability to document technical decisions and enable other engineers, as the role includes standards and upskilling.",
+        "strong": "Has written technical documentation or developer guides for a project or team.",
+        "partial": "Has produced basic READMEs or class reports but limited developer-facing docs.",
+        "none": "No technical writing or documentation evidence."
+      }
+    ]
+  }
+}

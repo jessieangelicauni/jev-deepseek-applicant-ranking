@@ -1,0 +1,11 @@
+job,n_repeats,repeat_consistency,mean_kendall_tau
+ai-automation-specialist,3,0.8667,0.9810
+analytics-engineer,3,0.9286,1.0000
+cloud-engineer,3,0.9231,1.0000
+data-analyst,3,0.8750,0.9407
+data-engineer,3,0.8753,0.9922
+data-scientist,3,0.8904,0.9924
+devops-engineer,3,0.8810,0.9769
+full-stack-ai-engineer,3,0.8642,0.9877
+ml-engineer,3,0.8784,0.9859
+systems-infrastructure-engineer,3,0.8194,1.0000

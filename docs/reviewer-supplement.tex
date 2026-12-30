@@ -1,0 +1,774 @@
+\documentclass[journal]{IEEEtran}
+
+\usepackage[OT1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{graphicx}
+\providecommand{\ManuscriptRoot}{}
+\graphicspath{{\ManuscriptRoot figures/}}
+\usepackage{cite}
+\usepackage{url}
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+\renewcommand{\arraystretch}{0.85}
+\def\IEEEkeywordsname{Keywords}
+\renewcommand{\figurename}{Figure}
+\begin{document}
+
+\title{Supplementary Material: How Consistent Are Jev and DeepSeek? A Rubric-Based Evaluation of Applicant Assessment and Ranking}
+
+% Define \DoubleBlindReview before inputting this file to build the review PDF.
+\ifdefined\DoubleBlindReview
+\author{}
+\else
+\author{%
+\begin{tabular}{@{}c@{}}
+Jessie Angelica\textsuperscript{1}, Hasanul Fahmi Zuhri\textsuperscript{1,2*},
+Rusdianto Roestam\textsuperscript{1}, Muhammad Arief\textsuperscript{3}\\[0.4em]
+{\normalsize\textsuperscript{1}Faculty of Artificial Intelligence and Smart Manufacturing, President University, Bekasi, Indonesia}\\
+{\normalsize\textsuperscript{2}Faculty of Artificial Intelligence \& Frontier Technologies, UNITAR International University, Petaling Jaya, Selangor, Malaysia}\\
+{\normalsize\textsuperscript{3}The National Research and Innovation Agency of The Republic of Indonesia, Jakarta, Indonesia}\\
+{\small\textsuperscript{*}Corresponding author}
+\end{tabular}}
+\fi
+
+\maketitle
+\raggedbottom
+
+This supplement documents the full experimental protocol, role-level results, response audits, and secondary analyses for the accompanying paper. Here, archived responses are the saved outputs from the initial assessment run described in the main paper. The repository provides replay files for independent verification.
+
+\section{Literature Review}
+
+Table~\ref{tab_gap} summarizes prior applicant assessment systems. Yuksel et al.\ \cite{ref1} use an active-learning loop to select small applicant subsets, ask a large language model (LLM) to rank each subset, and fit a Plackett--Luce model to the resulting listwise permutations. Their 87\% within-one-band result concerns per-dimension agreement with expert rubric ratings. In a separate 30-iteration experiment on a fixed pool with iterative rubric refinement, they compare rankings with a human reference using normalized discounted cumulative gain (nDCG), with peak values of 0.5134, 0.5455, 0.5655, and 0.5703 at the 10\%, 15\%, 20\%, and 25\% cutoffs. Lo et al.\ \cite{ref3} use four agents for extracting curricula vitae (CVs), retrieval-augmented evaluation, summarization, and score formatting and compare the resulting scores with human resources ratings.
+
+Other systems use specialized models to map applicant attributes to scores or decisions. Frazzetto et al.\ \cite{ref14} extract candidate and job attributes with an LLM, construct bipartite graphs, and evaluate graph neural networks on binary and ordinal classification tasks. Chowdhury et al.\ \cite{ref15} combine scores from fine-tuned models for education, experience, and skills. Hoque et al.\ \cite{ref16} use DistilRoBERTa labels for four applicant attributes and apply Fuzzy-TOPSIS to expert-weighted fuzzy ratings. These studies use different datasets, endpoints, and reference judgments.
+
+\begin{table*}[!t]
+\caption{Selected studies on applicant assessment and ranking. Each result uses the source study's own data and evaluation protocol.}
+\label{tab_gap}
+\centering
+\small
+\renewcommand{\arraystretch}{1.10}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.05in}>{\raggedright\arraybackslash}p{2.30in}>{\raggedright\arraybackslash}p{3.15in}}
+\hline
+Study & Method & Evaluation and reported result\\
+\hline
+Yuksel et al.\ \cite{ref1} & Active listwise tournament with Plackett--Luce & 87\% of dimension ratings within one expert band. Peak human-referenced nDCG at the 25\% cutoff was 0.5703.\\
+Lo et al.\ \cite{ref3} & Multi-agent LLM with retrieval & Pearson $r=0.84$ for DeepSeek-V3 with retrieval, evaluated on the top and bottom deciles of human ratings.\\
+Frazzetto et al.\ \cite{ref14} & Bipartite graph neural network & 65.4\% balanced accuracy for the graph convolutional network on binary candidate--job classification.\\
+Chowdhury et al.\ \cite{ref15} & Multi-agent fine-tuned scorer & $R^2=0.766$ for applicant score prediction.\\
+Hoque et al.\ \cite{ref16} & DistilRoBERTa with Fuzzy-TOPSIS & Up to 91\% accuracy for the experience and overall attribute labels.\\
+This paper & Jev rubric labels and probability-weighted scores & Mean $\rho=0.80$ for probability weighting against the initial DeepSeek ranking across ten roles.\\
+\hline
+\end{tabular}
+\end{table*}
+
+These results provide historical context. The experiment below compares scoring rules under the same rubric and applicant pools. Other work covers embedding-based matching \cite{ref17,ref18} and ranking systems trained using historical data \cite{ref21,ref22}.
+
+\subsection{Jev Interface and Published Decision-Model Architectures}
+
+TypeSafe documents a shared input state and separate questions that Jev evaluates in parallel \cite{ref4,refModels}. Wolfe describes shared-prefix computation as an implementation pattern for this interface \cite{refWolfe}. The public materials describe the interface and the goal of Reinforcement Learning for Calibrated Decisions (RLCD). They leave Jev's exact layer layout, attention mask, option-scoring head, reward function, and training targets undisclosed \cite{ref4,ref23,refWolfe}. Figure~\ref{fig_jev} depicts the hosted Jev API interface and the published Kev architecture for the same class of tasks.
+
+\begin{figure}[!htb]
+\centering
+\small
+\setlength{\fboxsep}{5pt}
+\fbox{\parbox{0.88\columnwidth}{\centering
+\textbf{(a) Hosted Jev assessment interface}\\[2pt]
+One CV as state + rubric Choice questions\\
+$\downarrow$\\
+TypeSafe Jev evaluates questions in parallel\\
+$\downarrow$\\
+Selected label and probabilities per question}}
+\par\smallskip
+\fbox{\parbox{0.88\columnwidth}{\centering
+\textbf{(b) Published Kev Choice architecture}\\[2pt]
+Cached document state + per-question suffix\\
+$\downarrow$\\
+Backbone states at decision and option markers\\
+$\downarrow$\\
+Pointer head $\rightarrow$ option logits $\rightarrow$ softmax}}
+\caption{Jev's documented assessment interface and Kev's published architecture for direct option scoring \cite{refModels,refChoice,refKev}.}
+\label{fig_jev}
+\end{figure}
+
+Kev reuses cached document representations across question suffixes. Its pointer head projects the decision marker into a query and each option's closing marker into a key. A scaled dot product yields one logit per option, and softmax normalizes those logits over the allowed set \cite{refWolfe,refKev}. Mammoth-1 and Elephant-1 instead reuse their backbones' vocabulary heads, normalize over single-token option codes, and use a decision-specific attention mask \cite{refMammoth}. Nimble also normalizes vocabulary logits over option codes, retains causal attention, and documents post-hoc temperature scaling in Nimble-v2 \cite{refNimble}. These implementations illustrate distinct ways to produce typed probabilities without generating answer text.
+
+TypeSafe's model catalog lists Jev 1.13, 1.14, and 1.16. This paper uses \texttt{jev-1.14.0} \cite{refModels}. AutoTrust separately publishes open-weight models originally called JEV-9B and JEV-27B, described as students trained on Jev 1.13 output distributions \cite{refAutoMini,refAutoPro,refHavinga}. Chinese-Jev is an independent encoder-based model with a shared decision scorer and separate adaptations for medical, legal, and financial tasks \cite{refChinese}. The experiment evaluates one hosted Jev release. The open models provide architectural context.
+
+\subsection{Choice Confidence and Calibration}
+
+For a Choice question with $K\geq2$ options, TypeSafe's reported confidence is $(Kp_{\max}-1)/(K-1)$, where $p_{\max}$ is the largest option probability \cite{refConfidence,refWolfe}. For a binary Choice this is $2p_{\max}-1$. An option probability of 0.75 therefore corresponds to a confidence of 0.50. Calibration compares predicted probabilities with observed correctness rates against a reference \cite{refCalibration}. This paper measures pairwise reference agreement using the selected-option probability. The reference relies on a model's rubric scores, so this diagnostic measures alignment with that reference.
+
+
+\section{Methodology}
+
+\subsection{Pipeline Overview}
+
+Figure~\ref{fig_pipeline} shows the pipeline. The frozen inputs comprise ten technical postings from a 2025 LinkedIn dataset \cite{ref25} and 100 synthetic CVs drawn from the EraMatch CV Parsing Benchmark v3.0 \cite{ref26}. The repository preserves the selected input files. The sampling frame and selection rules for the original corpora were not recorded in the run artifacts, and the evaluation is retrospective. An extraction step turns each posting into a rubric. The local skill gate creates a pool, Jev scores each surviving CV in one assessment request, and the optional pairwise procedure compares applicants within close-score groups.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.72\columnwidth]{pipeline_architecture.png}
+\caption{Pipeline and evaluation. The default tournament uses one response per pair. The retrospective experiment compares each of the three single runs with the pooled version.}
+\label{fig_pipeline}
+\end{figure}
+
+\subsection{Local Rubric Extraction}
+
+The extraction prompt requests one criterion per concrete technical skill, tool, language, or framework. It asks for role-specific instructions and definitions of \emph{strong}, \emph{partial}, and \emph{none}, with JSON output at temperature zero. The replay uses the saved rubrics.
+
+For each job, the pipeline keeps the raw posting text and a list of evaluation criteria; each criterion specifies a skill (e.g., ``Python''), an assessment instruction, and rubric descriptions for \emph{strong}, \emph{partial}, and \emph{none}. For each applicant, it keeps the raw CV text; no separate skill inventory is extracted.
+
+\subsection{Applicant Pool}
+
+For each role, Jev assesses applicants whose CVs match at least five skills in the rubric. A skill counts as matched if it appears directly in the CV text or if a phrase in the CV has cosine similarity to the skill name at or above the threshold under \texttt{nomic-embed-text-v1.5}. Phrase extraction retains individual words and complete segments of up to four words, and adds two- and three-word windows for longer segments. The primary ranking comparison uses the saved 0.67 pools. The gate sensitivity analysis reruns screening at thresholds 0.64, 0.67, and 0.70 for every combination of the ten roles and 100 CVs. The sweep fixes the archived rubrics and uses the recorded Nomic encoder revision in \texttt{gate\_sweep.json}.
+
+\subsection{Structured Assessment via Jev}
+
+For each role--applicant pair in the pool, the pipeline makes one Jev assessment call to the hosted \texttt{jev-1.14.0} API. Jev uses the applicant's full raw CV text as the shared state. Each Choice question includes its own assessment instruction and label descriptions \cite{refModels,refChoice}. The application retains the top label and the three option probabilities. If the probability field is absent or empty, the scoring implementation uses the top label's weight. An absent question key is skipped by the assessment builder, and a request or response parse error propagates without an application-level retry. The input audit matched all 231 successful assessment responses, and all 5,157 expected criterion decisions have complete probability vectors. No criterion used the missing-vector fallback or was excluded.
+
+For a non-\emph{none} decision, the application retrieves a CV segment that explicitly mentions the skill, preferring explanatory segments of at least five words and using embedding similarity when several remain. The field is empty if no segment contains a literal mention. The retrieved segment is an inspection aid. A mention may be negated, incidental, or too weak for the assigned proficiency, and this procedure can miss paraphrases. The evaluation reports excerpt coverage and leaves evidentiary support to an independent audit.
+
+\subsection{Probability-Weighted Criterion Score}
+
+For criterion $j$, let $p_{j,s}$, $p_{j,p}$, and $p_{j,n}$ denote the probabilities of \emph{strong}, \emph{partial}, and \emph{none}. Assign these labels weights $1$, $0.5$, and $0$, respectively. The criterion's expected strength is $\mu_j=p_{j,s}+0.5p_{j,p}$. For an applicant evaluated on $m$ criteria, the base score is $m^{-1}\sum_{j=1}^{m}\mu_j$. The numeric spacing between labels and equal criterion weights are choices of the applicant ranking pipeline.
+
+To quantify the spread of a single decision under these weights, define $X_j$ as the numeric strength implied by a draw from Jev's three-label distribution. Its variance is
+\begin{equation}
+  \operatorname{Var}(X_j)=p_{j,s}+0.25p_{j,p}-\mu_j^2.
+  \label{eq_criterion_variance}
+\end{equation}
+This paper averages the criterion variances across decisions. Each criterion variance measures the dispersion of weighted labels within one prediction. An applicant-level score variance would also require the covariances between criteria, which the returned marginal probabilities do not identify.
+
+\begin{table}[!htb]
+\caption{Illustrative criterion distributions and expected-strength scores.}
+\label{tab_score_example}
+\centering
+\scriptsize
+\begin{tabular}{p{0.65in}p{0.4in}p{0.45in}p{0.4in}p{0.6in}}
+\hline
+Skill & P(str.) & P(par.) & P(none) & Score\\
+\hline
+\multicolumn{5}{l}{\textit{Applicant A, Criterion score: 0.91}}\\
+Python & 0.95 & 0.04 & 0.01 & 0.97\\
+Django & 0.90 & 0.08 & 0.02 & 0.94\\
+PostgreSQL & 0.84 & 0.08 & 0.08 & 0.88\\
+Docker & 0.80 & 0.10 & 0.10 & 0.85\\
+\hline
+\multicolumn{5}{l}{\textit{Applicant B, Criterion score: 0.55}}\\
+Python & 0.60 & 0.30 & 0.10 & 0.75\\
+Django & 0.45 & 0.30 & 0.25 & 0.60\\
+PostgreSQL & 0.30 & 0.40 & 0.30 & 0.50\\
+Docker & 0.15 & 0.40 & 0.45 & 0.35\\
+\hline
+\end{tabular}
+\end{table}
+
+Table~\ref{tab_score_example} shows two applicants both labeled ``strong'' on Python. Applicant A scores 0.97 on Python ($P(\mathrm{strong})=0.95$); Applicant B scores 0.75 ($P(\mathrm{strong})=0.60$). A top-label-only system calls them equal; the probability-weighted score separates them without another model call. The \texttt{jev\_hard} variant in Section~\ref{sec_results} removes exactly this probability information.
+
+\subsection{Tie-Cluster Formation}
+
+Applicants are sorted by criterion score. A fixed tie gap of 0.05 identifies applicants too close to separate by score alone. Clusters form around the top scorer: a new applicant joins the current cluster only if its score is within the gap of the cluster's top score, not of the previous applicant, so no cluster is wider than the gap end to end. Applicants alone in their cluster are ranked directly by criterion score. The tournament can reorder applicants inside a cluster but never moves anyone into a different cluster.
+
+\subsection{Tier-Gated Pairwise Tournament}
+
+Inside a cluster, every possible pair of applicants is compared in a round robin. Jev reads the job description and both applicants' full CV text and answers one ``stronger fit'' question per pair. In each repeat, the selected applicant receives the selected-option probability $p\geq0.5$ and the other receives $1-p$. If the selected-option probability is absent, the implementation recovers it as $(1+c)/2$ from binary Choice confidence $c$. The archived pairwise responses did not require this fallback. The sum over opponents gives a tournament total for each applicant.
+
+Empirical studies report sensitivity to presentation and context in decision models \cite{refWolfe,ref24}. The application assigns the two applicants to A/B positions using a deterministic hash of the pair, role, and repeat index. The prompt asks Jev to judge each applicant's evidence regardless of their position. Changing the repeat index can change who appears first, so the resulting variability can reflect both presentation and repeated inference.
+
+\begin{table*}[!t]
+\caption{Illustrative three-applicant round robin and its score adjustment.}
+\label{tab_roundrobin}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{minipage}[t]{0.34\textwidth}
+\centering
+\begin{tabular}{lrr}
+\hline
+Pair & Selected & Selected probability\\
+\hline
+B vs.\ C & B & 0.91\\
+B vs.\ D & D & 0.89\\
+C vs.\ D & C & 0.82\\
+\hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.61\textwidth}
+\centering
+\begin{tabular}{lrrrrr}
+\hline
+CV & Base & Total & Adjustment & Final & Rank\\
+\hline
+B & 0.800 & 1.02 & $+0.00469$ & 0.80469 & 1\\
+D & 0.785 & 1.07 & $+0.01250$ & 0.79750 & 2\\
+C & 0.790 & 0.91 & $-0.01250$ & 0.77750 & 3\\
+\hline
+\end{tabular}
+\end{minipage}
+\end{table*}
+
+With multiple repeats, the implementation sums the probability credit across repeats and opponents before scaling. Let $t_i$ be this total for applicant $i$, $t_{\min}$ and $t_{\max}$ the extrema within the cluster, and $s_i$ the base score. For positive spread, the adjusted score is
+\begin{equation}
+u_i=s_i+0.025\left(\frac{t_i-t_{\min}}{t_{\max}-t_{\min}}-\tfrac12\right).
+\end{equation}
+Exactly equal totals give zero adjustment. The implementation uses no positive tolerance for near-equal totals, so any representable positive spread can yield the full adjustment range of $[-0.0125,0.0125]$. One-repeat scores use the same rule on that repeat's totals.
+
+Let $[L,H]$ be the observed range of $u_i$ in a cluster and $[b,a]$ its base-score range. If the cluster has a lower neighbor, set $L'=\max(L,b-g_-/3)$, where $g_-$ is the original gap from $b$ to that neighbor's largest base score. If it has an upper neighbor, set $H'=\min(H,a+g_+/3)$, where $g_+$ is the original gap from $a$ to that neighbor's smallest base score. At an outside boundary, the corresponding endpoint stays $L$ or $H$. For $H>L$, map $u_i$ to $L'+(u_i-L)(H'-L')/(H-L)$. If $H=L$, the implementation skips this mapping. Identical scores retain input order in the saved pipeline lists, while the evaluated shortlists use applicant ID for ties. Table~\ref{tab_roundrobin} assumes no neighboring compression. D has the highest tournament total, but B's base-score advantage keeps B first.
+
+\subsection{Experimental Setup}
+
+Jev and the \texttt{deepseek-flash} baseline assess the same frozen pools using the same CV text, criterion instructions, and label definitions. The pools contain 231 role--CV observations from 81 distinct CVs, with 10--56 applicants and 16--28 criteria per role, yielding 5,157 matched criterion decisions. DeepSeek returns one JSON label per criterion at temperature zero. The parser normalizes letter case and removes an echoed list-number prefix when needed. It rejects missing, duplicate, or unknown criteria and invalid labels. Up to three format attempts are allowed, with no label imputation. The cache recovered 229 valid first attempts and two malformed first attempts resolved on the second attempt, for 233 archived baseline completions and no final exclusions. Transport retries are not recorded in the cache.
+
+DeepSeek supplies the reference labels and rankings. DeepSeek and \texttt{jev\_hard} average top-label weights. The \texttt{jev\_prob} variant uses the full label distributions. The three single-run variants use the same base scores and adjust them using only the responses from one of the recorded repeats. Run~1 uses the presentation rule of the default one-call pipeline. The pooled variant \texttt{jev\_final} uses all three repeats. A lexical comparator scores the number of distinct rubric skill labels explicitly mentioned in the full CV using the same boundary-aware matcher as the pool gate. It makes no model calls per CV after the rubric is available.
+
+The default pipeline makes one call per within-cluster pair. The experiment makes three calls per pair with fixed criterion scores and cluster boundaries. Repeatability is measured across the three runs, and \texttt{jev\_final} pools their pairwise decisions before adjusting the scores. The repeat-variability analysis aligns each pair's probabilities to the same applicant ID in all three runs. Let $q_r$ be that applicant's option probability in repeat $r$, obtained as the selected probability when the applicant wins and its complement otherwise. With $\bar q=(q_1+q_2+q_3)/3$, the empirical variance is $v=\frac{1}{3}\sum_{r=1}^{3}(q_r-\bar q)^2$. This paper averages $v$ across all within-role pairs compared by the tie-breaker, including pairs tied by DeepSeek. The analysis reports separate means for pairs with and without a change in selection.
+
+Criterion agreement is the fraction of decisions on which Jev matches the DeepSeek label. Rank agreement uses Spearman's $\rho$ with average ranks for ties and Kendall's $\tau_b$ with tie correction. The original 95\% paired percentile intervals use 1,000 within-role resamples of the applicant-score records, with the same draw for all variants. Identical repeated records retain the resample order for top-five ties, and undefined role metrics are omitted from a draw's mean. The original resampling treats each role separately even when it reuses a CV. The sensitivity analysis for the Spearman difference between probability and hard-label scores resamples CV IDs globally and applies each CV's multiplicity to every role in which it occurs. Both analyses condition on the observed postings, criterion scores, and pairwise decisions.
+
+For nDCG@5, the relevance gain at rank $i$ is the applicant's untransformed DeepSeek rubric score and the discount is $1/\log_2(i+1)$. The ideal sum ranks the reference scores in descending order. With a zero ideal sum, nDCG is undefined. Precision@5 is the overlap of the predicted and reference top-five sets divided by five. For point estimates, both rankings break score ties using ascending applicant ID. In bootstrap draws, stable sorting breaks ties using draw order. The expected random nDCG equals the role's mean reference gain times the sum of the discounts divided by the ideal sum. Random Precision@5 is $5/n$ for a role with $n$ candidates. The chance correction computes $(M-M_{\mathrm{random}})/(1-M_{\mathrm{random}})$ within each role. The aggregate gives equal weight to the corrected score of each role. A chance expectation of one makes the correction undefined. Negative corrected scores are retained.
+
+The pairwise probability diagnostic bins the selected-option probability and takes the applicant with the higher DeepSeek rubric score as the reference choice. DeepSeek ties are excluded. Reference-based expected calibration error (ECE) is the count-weighted mean absolute gap between mean probability and observed agreement over the bins \cite{refCalibration}. Binwise 95\% intervals use 4,000 global applicant-ID bootstrap draws. All observations for a pair receive the product of the two applicants' multiplicities in a draw, preserving shared applicants across roles and assigning the same weight to all repeats of each pair. Intervals are descriptive and conditional on the observed roles, gate, and reference.
+
+The repository replay uses all 100 PDFs in \path{cv/}, the ten text postings in \path{job-profile/}, the rubric snapshots in \path{rubrics/}, and the frozen pool IDs and labels in \path{runs/run-t067-r3} and \path{results/llm_baseline_t067}. Prompt construction is preserved in \path{src/extraction.py}, \path{src/assessment.py}, \path{src/llm_baseline.py}, and \path{src/ranking.py}. Run \path{scripts/compare_llm_baseline.py} with the frozen inputs, 1,000 draws, and seed 0 to reproduce the original comparisons. Run \path{scripts/analyze_review.py} to regenerate the supplementary role metrics, pair presentation orders and eligibility, and baseline response status. These replay outputs use repository CV IDs and omit CV text. The baseline metadata was updated on November 24, 2026 (UTC). Archived request keys verify the submitted model identifiers, \texttt{jev-1.14.0} and \texttt{deepseek-flash}, and match the latter for all ten extraction prompts. The cache does not establish dates of individual calls, the resolved DeepSeek checkpoint, or an exhaustive service attempt log.
+
+The balanced follow-up pilot uses four archived within-cluster pairs per role. With seed 2026, sampling targets two pairs straddling the archived top-five boundary and two other pairs where available. Each of the 40 pairs receives two fresh requests in each presentation order for each prompt, with order and repeat interleaved by a deterministic shuffle. The first prompt preserves the original forced-choice overall-fit question. The second supplies the archived technical rubric and allows an explicit tie. Winners are aligned to candidate IDs before comparing responses. Confidence intervals resample CV IDs globally, retaining dependencies across pairs and roles. The pilot uses the same pinned Jev release in both arms and records the returned model ID and outcome of every attempt.
+
+A separate follow-up requests two fresh criterion assessments for each of the 231 role--CV observations. The assessment prompt, scoring rule, rubric, and pool are fixed to the original configuration. The repeatability analysis measures criterion-label agreement, Kendall's $\tau_b$ between the probability-only rankings, and top-five overlap before any tournament adjustment.
+
+The full-scale comparison adds two DeepSeek probability assessments for each of the same 231 observations and reuses the two live Jev assessments. Each DeepSeek call returns one triple in probability increments of 0.25 per criterion with temperature zero and thinking mode disabled. The two providers use the same CV text and rubric definitions through their respective response interfaces. Both use the same numeric label weights. For DeepSeek top-label ties, the lowest-strength maximizing label is selected. A sensitivity analysis credits any maximizing option and separately quantizes Jev's probabilities to quarters by distributing leftover units to the largest fractional remainders in label order. The empirical repeat variance of expected criterion strength is one quarter of the squared difference between the two repeat scores, averaged over criteria. A paired bootstrap with 4,000 draws resamples CV IDs globally and retains both runs and all roles that reuse an ID.
+
+For the all-role listwise comparator, DeepSeek ranks overlapping batches of at most six CVs in two independently seeded orders per role. A regularized Plackett--Luce fit aggregates the partial orders \cite{ref1}. For the gate sensitivity analysis, both models assess the 225 additional role--CV observations admitted at 0.64. The analysis reuses the first live assessments for the pool at 0.67 and the same scores for the nested subset at 0.70. This paper reports pooled criterion agreement and equal-role mean rank agreement at each threshold. Request journals record UTC timestamps, model IDs, usage and response status. A pseudonymized replay exports the matched vectors, archived label targets, pool membership and listwise results with no CV text.
+
+The autoregressive pilot uses the official DeepSeek Chat Completions API with the returned model identifier \texttt{deepseek-flash}, JSON output, and thinking mode disabled \cite{refDeepSeekAPI}. Cloud Engineer and Data Analyst are the two archived roles with the smallest pools (ten CVs each). The criterion prompt elicits a probability triple in increments of 0.25 for each rubric item. The same expected-strength rule converts those generated triples into applicant scores. One listwise prompt returns a relative score for each CV in the pool, and a second directly returns a complete permutation. The listwise analysis averages scores across the original and reversed input lists for the score-based method and averages ordinal ranks for the permutation-based method. All methods use the same archived technical rubric, pool, and archived DeepSeek ordering. Rank metrics use the same ID tie-break at the shortlist cutoff, and Spearman's $\rho$ is undefined for constant scores.
+
+For direct model agreement under a common rubric, DeepSeek sees both orders for all 40 pairs in the balanced pilot and chooses left, right, or tie. Both Jev repeats are compared with the DeepSeek choice in the corresponding order. The workflow perturbation compares fixed rubrics with two regenerated-rubric conditions. Each condition runs twice per role. The fixed condition uses the reproduced gate and the two live Jev criterion runs, then reruns the tournament. The first regenerated condition replays the original extraction prompt on the same posting. The second asks DeepSeek to select six distinct technical phrases by ID and constructs standardized strength definitions. Both regenerated conditions recompute the Nomic gate over all 100 CVs at 0.67 with five required skill matches and send the survivors to Jev for assessment and any resulting tournament.
+
+The held-out gate diagnostic uses the 19 CVs that never entered any archived assessment pool and two unused postings from the same source collection. The posting selection rule takes the first qualifying posting by ID in each of two title families, network engineer and analytics engineer. A posting must contain at least 1,000 characters and share fewer than 80\% of the smaller text's unique word trigrams with every archived posting. DeepSeek selects six phrases by ID after stripping recruitment-policy and benefits text. The gate diagnostic tests thresholds of 0.64, 0.67, and 0.70. A separate Jev assessment scores the same CVs without applying the gate.
+
+\section{Results and Discussion}
+\label{sec_results}
+
+\subsection{Criterion-Level Agreement with DeepSeek}
+
+\begin{table}[!htb]
+\caption{Criterion confusion matrix. Rows are DeepSeek labels and columns are Jev labels. The last column gives row-wise agreement.}
+\label{tab_criterion_accuracy}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\hline
+DeepSeek & None & Partial & Strong & Total & Agree\\
+\hline
+\emph{none} & 3292 & 101 & 15 & 3408 & 96.60\%\\
+\emph{partial} & 372 & 797 & 125 & 1294 & 61.59\%\\
+\emph{strong} & 18 & 58 & 379 & 455 & 83.30\%\\
+\hline
+\textbf{Overall} & 3682 & 956 & 519 & 5157 & \textbf{86.64\%}\\
+\hline
+\end{tabular}
+\end{table}
+
+Jev agrees with DeepSeek on 86.64\% of criterion decisions, matching 4,468 of 5,157 criterion decisions (Table~\ref{tab_criterion_accuracy}). A majority-label rule that always returns \emph{none} agrees with 3,408 of 5,157 reference labels (66.1\%). Jev assigns \emph{none} to 372 of the 1,294 reference \emph{partial} cases (28.7\%). The mean variance of numeric strength under the returned label distributions is 0.02784 (Eq.~\ref{eq_criterion_variance}). Using DeepSeek's labels as targets, the mean selected-label probability is 0.880, top-label ECE across ten equal-width bins is 0.018, and the multiclass Brier score, defined as the sum of squared errors across the three labels averaged over decisions, is 0.186. These are pooled reference diagnostics. The excerpt finder supplies a segment for 602 of 1,475 Jev \emph{strong} or \emph{partial} decisions (40.8\%). Excerpt support for the assigned label was not rated.
+
+\subsection{Ranking Agreement}
+\label{sec_ranking_agreement}
+
+\begin{table}[!htb]
+\caption{Spearman ranking agreement with DeepSeek by role.}
+\label{tab_role_agreement}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Role & Top label & Probability & Pairwise\\
+\hline
+AI Automation Specialist & 0.84 & 0.89 & 0.89\\
+Analytics Engineer & 0.82 & 0.85 & 0.83\\
+Cloud Engineer & 0.58 & 0.70 & 0.67\\
+Data Analyst & 0.85 & 0.94 & 0.90\\
+Data Engineer & 0.69 & 0.70 & 0.71\\
+Data Scientist & 0.95 & 0.95 & 0.94\\
+DevOps Engineer & 0.77 & 0.84 & 0.81\\
+Full Stack AI Engineer & 0.46 & 0.52 & 0.59\\
+ML Engineer & 0.87 & 0.88 & 0.87\\
+Systems/Infrastructure Engineer & 0.69 & 0.74 & 0.56\\
+\hline
+\end{tabular}
+\end{table}
+
+The mean Spearman agreement increases from 0.75 to 0.80, a difference of 0.050 (95\% CI $[-0.013,\,0.116]$). This difference is descriptive. The CV-level resampling sensitivity interval is $[-0.023,\,0.125]$. The within-role differences in Table~\ref{tab_cluster_review} were calculated before rounding. In Data Scientist, $\rho$ increases from 0.9528 to 0.9530, so both values display as 0.95 in Table~\ref{tab_role_agreement}. Mean Kendall's $\tau_b$ is 0.64 for top-label scoring and 0.67 for probability weighting. The probability-only score leads the pooled pairwise-adjusted score by 0.025 (95\% CI $[-0.004,\,0.069]$). The Systems/Infrastructure Engineer result drops from 0.74 with probability weighting to 0.56 in every single run and the pool.
+
+Both scoring variants use the same Jev assessments. The difference therefore concerns the scoring rule. A lexical skill-mention count on the same pools gives a mean Spearman agreement of 0.498. The DeepSeek scorer and listwise comparisons in Sec.~\ref{sec_api_baselines} benchmark complete scoring workflows. Differences between Jev and DeepSeek can reflect both the response interface and model training.
+
+\begin{table*}[!t]
+\caption{Within-role Spearman gains before display rounding, cluster sizes in descending base-score order, and shortlist changes. The last column gives the number of applicants entering the top five relative to probability-only scoring for runs 1--3 and the pooled version, respectively.}
+\label{tab_cluster_review}
+\centering
+\small
+\begin{tabular}{lrlrr}
+\hline
+Role & $\Delta\rho$ & Cluster sizes & Pairs/run & Top-five entries\\
+\hline
+AI Automation Specialist & 0.048801381 & 1, 2, 5, 5, 4, 3, 1 & 30 & 2, 2, 1, 2\\
+Analytics Engineer & 0.037392647 & 7, 2, 4, 1 & 28 & 1, 1, 1, 1\\
+Cloud Engineer & 0.119005128 & 1, 3, 5, 1 & 13 & 0, 0, 0, 0\\
+Data Analyst & 0.089320228 & 2, 6, 1, 1 & 16 & 0, 0, 0, 0\\
+Data Engineer & 0.008937620 & 2, 4, 18, 17, 15 & 401 & 0, 0, 0, 0\\
+Data Scientist & 0.000258104 & 1, 1, 6, 1, 2, 9, 7 & 73 & 0, 0, 0, 0\\
+DevOps Engineer & 0.067304734 & 10, 9, 3 & 84 & 1, 1, 1, 1\\
+Full Stack AI Engineer & 0.068193848 & 3, 11, 7, 2, 2, 1 & 81 & 1, 1, 1, 1\\
+ML Engineer & 0.015695313 & 2, 3, 3, 2, 10, 7, 1 & 74 & 0, 0, 0, 0\\
+Systems/Infrastructure Engineer & 0.049373952 & 12, 4, 1 & 72 & 1, 1, 1, 1\\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Full-Scale Live Jev--DeepSeek Comparison}
+\label{sec_full_model_comparison}
+
+Across two matched repeats on the ten original pools, Jev and DeepSeek agree on 8,307 of 10,314 criterion labels (80.54\%, CV-bootstrap 95\% interval [79.52\%, 81.56\%]). DeepSeek returns multiple maximizing labels for 81 criterion observations. Crediting any maximizer yields 80.78\% agreement. Jev returns \emph{none} for 1,240 of the 3,318 decisions that the fresh DeepSeek scorer labels \emph{partial}. The full three-by-three table is released with the aggregate results. Agreement with the archived hard-label baseline and agreement with the fresh probability scorer concern different reference prompts.
+
+\begin{table}[!htb]
+\caption{Full-ranking agreement by live run. Each cell gives equal-role mean Spearman $\rho$ and Kendall $\tau_b$. The archived reference uses hard DeepSeek labels.}
+\label{tab_full_model_ranks}
+\centering
+\scriptsize
+\begin{tabular}{lrrrr}
+\hline
+Comparison & $\rho_1$ & $\tau_{b,1}$ & $\rho_2$ & $\tau_{b,2}$\\
+\hline
+Jev vs. DeepSeek & 0.769 & 0.620 & 0.772 & 0.627\\
+Jev vs. archived reference & 0.781 & 0.652 & 0.784 & 0.656\\
+DeepSeek vs. archived reference & 0.767 & 0.655 & 0.779 & 0.665\\
+\hline
+\end{tabular}
+\end{table}
+
+Jev retains 5,104 of 5,157 labels across repeats (98.97\%) and DeepSeek retains 5,029 (97.52\%). The Jev-minus-DeepSeek difference is 1.45 percentage points (paired CV-bootstrap 95\% interval [0.78, 2.13]). Mean full-ranking Kendall's $\tau_b$ between repeats is 0.976 for Jev and 0.902 for DeepSeek. After rounding Jev probabilities to quarters, Jev retains 98.84\% of criterion decisions under the shared tie rule and its mean $\tau_b$ is 0.962. The mean empirical repeat variance of expected criterion strength is 0.0000334 for Jev and 0.001609 for DeepSeek. Against the same archived hard labels, the Brier scores are 0.186 for Jev and 0.287 for DeepSeek. These comparisons reflect the two tested model and response configurations.
+
+The all-role listwise comparator completes 96 requests and yields mean Spearman 0.658 against the archived reference. The DeepSeek criterion scorer completes 462 requests (231 per repeat), and the corresponding Jev criterion data come from 462 previously recorded assessment requests. All 558 DeepSeek requests in the full-scale comparison succeed on December 17, 2026 (UTC). Table~\ref{tab_full_model_ranks} presents the corresponding full-ranking results before any tournament adjustment.
+
+\subsection{Matched Assessment Latency and Cost}
+
+The benchmark evaluated 30 role--CV observations covering 26 distinct CVs. It ran on December 17, 2026,
+at approximately 09:21 UTC, during DeepSeek peak hours. Each provider returned 30 valid responses in 30
+measured requests after one excluded warm-up request per provider. The calls used \texttt{jev-1.14.0} and
+\texttt{deepseek-flash}, which DeepSeek identifies as V4.1-Flash-1214 on that date. DeepSeek ran in
+non-thinking mode and returned compact three-digit probability codes. The 95\% percentile interval for
+the median paired latency difference uses 4,000 bootstrap draws of CV IDs and retains all sampled roles
+for each drawn CV. This single-client benchmark measures sequential request latency, which includes
+network and validation time. Provider load, client location, and request concurrency can affect latency.
+
+Jev reports 101,857 input tokens and 28,566 output tokens. Its list price is USD~0.042 per million
+input tokens with free output. DeepSeek reports 76,922 cache-hit input tokens, 5,696 cache-miss input
+tokens, and 2,646 output tokens. Its peak rates per million tokens are USD~0.006, USD~0.30, and
+USD~1.20 for those categories, respectively. The off-peak rates are half the peak rates
+\cite{refJevPricing,refDeepSeekPricing}. Applying those rates to the observed usage gives estimated sample
+charges of USD~0.00428 for Jev and USD~0.00535 for DeepSeek at peak. Using the same cache hit rate,
+DeepSeek's off-peak estimate is USD~0.00267. In a separate pricing scenario that charges all observed
+DeepSeek input tokens at its cache-miss rate, its estimated cost per 1,000 assessments rises to
+USD~0.9320 at peak and USD~0.4660 off-peak. The off-peak and cache-miss scenarios reprice the observed
+usage. The reported DeepSeek latency comes from the peak-hour run with observed caching.
+
+\subsection{Detailed Live-Run Statistics}
+
+This subsection gives the unrounded values behind the main paper. Across the two live runs, Jev and DeepSeek give the same label for 6,085 of 6,282 decisions that DeepSeek labels \emph{none}, 1,642 of 3,318 labeled \emph{partial}, and 580 of 714 labeled \emph{strong}. The pair with DeepSeek \emph{partial} and Jev \emph{none} accounts for 1,240 of 2,007 disagreements in the live runs and 372 of 689 in the initial run. The linearly weighted kappa in the live runs is 0.672.
+
+Jev repeats 98.97\% of its labels and DeepSeek 97.52\%, a difference of 1.45 percentage points (95\% interval [0.78, 2.13]). The mean repeat variance of expected strength is $3.34\times10^{-5}$ for Jev and $1.61\times10^{-3}$ for DeepSeek, where the variance for each criterion is one quarter of the squared difference between the two calls. The mean Spearman $\rho$ and Kendall $\tau_b$ between a model's two rankings are 0.996 and 0.976 for Jev, and 0.955 and 0.902 for DeepSeek. After Jev's probabilities are rounded to steps of 0.25, its repeat Spearman $\rho$ is 0.989.
+
+In the latency benchmark, median latency is 253~ms for Jev and 666~ms for DeepSeek, and 90th-percentile latency is 299~ms and 1,112~ms. The median paired reduction is 417~ms (95\% CV-cluster interval [353, 578]~ms). Estimated cost per 1,000 assessments is USD~0.1426 for Jev and USD~0.1782 for DeepSeek at peak rates, USD~0.0891 at off-peak rates, and USD~0.9320 at peak rates without caching. DeepSeek's cache hit rate is 93.1\%.
+
+\subsection{Repeatability of Fresh Criterion Assessments}
+
+All 462 fresh assessment requests succeeded on December 17, 2026 (UTC), and the service returned \texttt{jev-1.14.0} for each. The two new runs agree on 5,104 of 5,157 criterion labels (98.97\%). The mean Kendall's $\tau_b$ between their probability-only rankings is 0.975 across roles. The top-five membership changes in two of ten roles. One applicant enters the top five in Full Stack AI Engineer, and two enter in Systems/Infrastructure Engineer. The other eight roles retain all five members. The full role-level results are saved in \texttt{fresh\_assessment\_summary.json}.
+
+\subsection{Applicant Pool Sensitivity}
+
+\begin{table}[!htb]
+\caption{Number of CVs admitted per role at each cosine-similarity threshold. The gate requires five rubric skill matches at all thresholds.}
+\label{tab_gate_sweep}
+\centering
+\scriptsize
+\begin{tabular}{lrrr}
+\hline
+Role & 0.64 & 0.67 & 0.70\\
+\hline
+AI Automation Specialist & 65 & 21 & 9\\
+Analytics Engineer & 54 & 14 & 8\\
+Cloud Engineer & 18 & 10 & 5\\
+Data Analyst & 31 & 10 & 5\\
+Data Engineer & 63 & 56 & 36\\
+Data Scientist & 50 & 27 & 6\\
+DevOps Engineer & 24 & 22 & 18\\
+Full Stack AI Engineer & 45 & 26 & 19\\
+ML Engineer & 59 & 28 & 9\\
+Systems/Infrastructure Engineer & 47 & 17 & 10\\
+\hline
+\textbf{Total} & \textbf{456} & \textbf{231} & \textbf{125}\\
+\hline
+\end{tabular}
+\end{table}
+
+At 0.67, the reproduced pool IDs exactly match the archived pool IDs in all ten roles. Compared with 0.67, lowering the threshold to 0.64 admits 225 additional role--CV combinations. Raising it to 0.70 excludes 106 of the original 231 combinations. Changes vary across roles. Lowering the threshold adds 44 CVs for AI Automation Specialist and two for DevOps Engineer. The replay preserves all pool IDs for comparison with independent shortlist ratings.
+
+\begin{table}[!htb]
+\caption{Direct Jev--DeepSeek agreement across the nested screening pools. Label agreement pools criteria, and Spearman and Kendall average across roles.}
+\label{tab_gate_model_agreement}
+\centering
+\scriptsize
+\begin{tabular}{lrrrr}
+\hline
+Threshold & Role--CV observations & Label agreement & $\rho$ & $\tau_b$\\
+\hline
+0.64 & 456 & 82.35\% & 0.795 & 0.644\\
+0.67 & 231 & 80.49\% & 0.769 & 0.620\\
+0.70 & 125 & 80.16\% & 0.632 & 0.510\\
+\hline
+\end{tabular}
+\end{table}
+
+Both APIs returned usable responses for all 225 additional observations. DeepSeek returned one malformed output that was resolved on retry. Restricting the pool from 0.64 to 0.70 keeps the underlying rubrics and retained CV scores fixed while reducing mean cross-model Spearman agreement from 0.795 to 0.632. Table~\ref{tab_gate_model_agreement} quantifies how agreement depends on which applicants enter the pool.
+
+\subsection{Shortlist Agreement}
+
+\begin{table}[!htb]
+\caption{Chance-corrected shortlist agreement.}
+\label{tab_shortlist}
+\centering
+\scriptsize
+\begin{tabular}{lrrr}
+\hline
+Metric & Top label & Probability & Pairwise\\
+\hline
+nDCG@5 & 0.807 & \textbf{0.846} & 0.816\\
+Precision@5 & 0.531 & \textbf{0.560} & 0.525\\
+\hline
+\end{tabular}
+\end{table}
+
+Probability weighting has the highest observed agreement on both chance-corrected metrics (Table~\ref{tab_shortlist}). In paired comparisons, its gain over hard labels is 0.038 for nDCG@5 (95\% CI $[-0.017,\,0.140]$) and 0.029 for Precision@5 (95\% CI $[-0.053,\,0.221]$). Its gain over pooled pairwise adjustment is 0.029 for nDCG@5 (95\% CI $[-0.015,\,0.091]$) and 0.035 for Precision@5 (95\% CI $[-0.052,\,0.150]$). The per-role uncorrected values, random expectations, and corrected values for every variant are provided in \texttt{review\_shortlists.csv}. All observed role-level corrected point estimates were nonnegative.
+
+\begin{table*}[!t]
+\caption{Mean ranking agreement with DeepSeek and inference requests per scoring variant. The budget excludes the shared 10 rubric requests and the reference's 233 archived completions. A single run uses one within-cluster request per pair.}
+\label{tab_review_budget}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrr}
+\hline
+Variant & $\rho$ & nDCG@5 & Precision@5 & Corrected nDCG@5 & Corrected Precision@5 & Jev requests\\
+\hline
+Lexical count & 0.498 & 0.863 & 0.600 & 0.587 & 0.441 & 0\\
+Top label & 0.750 & 0.951 & 0.660 & 0.807 & 0.531 & $231+0$\\
+Probability & 0.801 & 0.964 & 0.680 & 0.846 & 0.560 & $231+0$\\
+Single run 1 (default) & 0.775 & 0.958 & 0.660 & 0.813 & 0.525 & $231+872$\\
+Single run 2 & 0.776 & 0.959 & 0.660 & 0.817 & 0.525 & $231+872$\\
+Single run 3 & 0.776 & 0.958 & 0.680 & 0.816 & 0.551 & $231+872$\\
+Pooled runs 1--3 & 0.776 & 0.958 & 0.660 & 0.816 & 0.525 & $231+2{,}616$\\
+\hline
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab_review_budget} charges 231 assessment requests to each Jev variant for standalone evaluation. The experiment shares those assessments across variants, and the single-run rows reuse the three sets of observations used in the pooled row. Given the additional requests and the observed shortlist results, the tournament is evaluated as an optional procedure. Its added value for shortlist quality remains unestablished under the available reference.
+
+\subsection{Pairwise Probability and Reference Agreement}
+
+Across 2,202 repeat decisions for 734 pairs with a non-tied DeepSeek reference, Jev's mean selected-option probability is 75.1\% and its selection agrees with DeepSeek in 57.40\% of decisions. The pairwise experiment has 872 comparisons in each of three repeats, yielding 2,616 usable archived responses with complete binary probability vectors. The 414 exclusions are the three calls for each of 138 DeepSeek-tied pairs. No planned comparison is missing or excluded for an invalid response in the saved replay. Mean probability exceeds agreement in all five bins (Table~\ref{tab_probability_bins}). The reference-based expected calibration error of 0.177 summarizes these bin gaps.
+
+\begin{table*}[!t]
+\caption{Observed pairwise probability and DeepSeek agreement by bin, with applicant-resampled 95\% intervals. The right endpoint is excluded except in the last bin.}
+\label{tab_probability_bins}
+\centering
+\small
+\begin{tabular}{lrrr}
+\hline
+Probability bin & Decisions & Mean predicted probability, \% [95\% CI] & Observed agreement, \% [95\% CI]\\
+\hline
+$[0.50,0.60)$ & 395 & 54.70 [54.14, 55.28] & 49.37 [38.68, 59.77]\\
+$[0.60,0.70)$ & 420 & 64.56 [64.05, 65.09] & 52.38 [40.85, 63.57]\\
+$[0.70,0.80)$ & 440 & 74.51 [73.99, 75.04] & 57.73 [45.48, 69.70]\\
+$[0.80,0.90)$ & 521 & 84.23 [83.73, 84.79] & 56.43 [44.10, 68.62]\\
+$[0.90,1.00]$ & 426 & 94.06 [93.26, 94.77] & 70.66 [53.87, 84.16]\\
+\hline
+\end{tabular}
+\end{table*}
+
+The pairwise prompt considers experience relevance, education, seniority, and recency, whereas the reference ordering uses technical rubric scores. On the same 734 pairs, the ordering induced by Jev's probability-weighted criterion scores agrees with DeepSeek on 482 pairs, disagrees on 250, and ties on two (65.85\% agreement across the 732 pairs both scores distinguish).
+
+On the balanced pilot's 35 non-tied reference pairs, four responses per pair give 140 observations per prompt. Overall-fit Choices agree with the archived DeepSeek ordering in 43.57\% of cases, and technical-rubric Choices agree in 50.00\%. Their mean selected-option probabilities are 73.71\% and 63.80\%, respectively. The agreement difference is 6.43 percentage points (CV-bootstrap 95\% interval $[-12.50,\,29.31]$). The technical prompt changes both the fit definition and the set of allowed responses, so this difference describes the joint change. Eleven technical responses selected a tie among the 140 comparisons with a strict DeepSeek ordering. The reference remains an ordering derived from archived criterion scores.
+
+\subsection{Repeatability of Pairwise Tie-Breaking}
+
+\begin{table}[!htb]
+\caption{Pairwise tie-breaker repeatability by role.}
+\label{tab_reliability}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\hline
+Role & Kendall's $\tau$ & Selection agreement\\
+\hline
+AI Automation Specialist & 0.98 & 86.67\%\\
+Analytics Engineer & 1.00 & 92.86\%\\
+Cloud Engineer & 1.00 & 92.31\%\\
+Data Analyst & 0.94 & 87.50\%\\
+Data Engineer & 0.99 & 87.53\%\\
+Data Scientist & 0.99 & 89.04\%\\
+DevOps Engineer & 0.98 & 88.10\%\\
+Full Stack AI Engineer & 0.99 & 86.42\%\\
+ML Engineer & 0.99 & 87.84\%\\
+Systems/Infrastructure Engineer & 1.00 & 81.94\%\\
+\hline
+\textbf{Mean} & \textbf{0.99} & \textbf{88.02\%}\\
+\hline
+\end{tabular}
+\end{table}
+
+With criterion scores and cluster boundaries fixed, the three pairwise repeats yield a mean Kendall's $\tau$ of 0.99 between rankings and mean selection agreement of 88.02\% (Table~\ref{tab_reliability}). Both measures give equal weight to each role. Selection agreement is the percentage of compared applicant pairs for which Jev makes the same choice in all three repeats. Nine roles retain the same set of five applicants across all three runs. In AI Automation Specialist, runs 1 and 2 have identical top-five membership and run 3 replaces one member relative to either.
+
+Across the 872 within-role applicant pairs, the mean within-pair probability variance across three repeats is 0.00327. The mean is 0.00194 for the 762 pairs with the same selection in all three repeats and 0.01249 for the 110 pairs whose selection changes. In the archived design, Jev changes its selection in 29 of 1,294 comparisons with the same order (2.24\%) and 191 of 1,322 comparisons with swapped order (14.45\%). The archived comparison counts are unbalanced.
+
+\begin{table*}[!t]
+\caption{Balanced presentation-order pilot on 40 applicant pairs. Rates and CV-bootstrap 95\% intervals are in percent. The difference is same-order minus swapped-order agreement in percentage points.}
+\label{tab_controlled_pair}
+\centering
+\small
+\begin{tabular}{lrrr}
+\hline
+Prompt & Same order ($n=80$) & Swapped order ($n=160$) & Difference\\
+\hline
+Overall fit & 93.75 [82.61, 100.00] & 86.25 [70.00, 100.00] & 7.50 [0.00, 24.60]\\
+Technical rubric & 96.25 [86.57, 100.00] & 83.75 [65.00, 100.00] & 12.50 [0.00, 30.77]\\
+\hline
+\end{tabular}
+\end{table*}
+
+All 320 planned pilot calls succeeded on December 17, 2026 (UTC). The API returned \texttt{jev-1.14.0} for all calls. Table~\ref{tab_controlled_pair} reports same-order agreement and cross-order agreement separately. With two calls per order, each pair contributes two same-order and four cross-order comparisons per prompt. Same-order agreement is higher in both arms. The intervals for both differences include zero, and the pilot is restricted to the sampled close-score pairs.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.83\textwidth]{repeatability_metrics.png}
+\caption{Agreement of the three separately adjusted rankings for each role. The run 1 marker averages Kendall's $\tau$ for comparisons 1--2 and 1--3. Run 2 averages 1--2 and 2--3. Run 3 averages 1--3 and 2--3. The mean of the three markers equals the mean of the three comparisons reported for each role in Table~\ref{tab_reliability}.}
+\label{fig_repeatability}
+\end{figure*}
+
+Figure~\ref{fig_repeatability} shows that Systems/Infrastructure Engineer has identical final rankings across the three repeats even though some individual choices change. The criterion scores stay fixed and pairwise adjustments are bounded within each cluster, so changes in selection can leave final ranks intact. The following experiment repeats the criterion assessments separately.
+
+The tie gate reduces the number of pairwise requests per repeat from 3,352 for full round-robin comparison to 872, a reduction of 74.0\%. This measures the reduction in API requests. Execution time and cost require direct measurement.
+
+\subsection{DeepSeek Autoregressive and Listwise Pilot}
+\label{sec_api_baselines}
+
+\begin{table}[!htb]
+\caption{Pilot shortlist agreement against the archived DeepSeek reference on two ten-CV pools. Values are raw nDCG@5 and Precision@5.}
+\label{tab_api_baseline}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+ & \multicolumn{2}{c}{Cloud Engineer} & \multicolumn{2}{c}{Data Analyst}\\
+Method & nDCG & P@5 & nDCG & P@5\\
+\hline
+Jev probability & 0.971 & 0.800 & 0.982 & 0.800\\
+DeepSeek criterion & 0.983 & 1.000 & 0.907 & 0.800\\
+DeepSeek joint scores & 0.908 & 0.800 & 0.943 & 0.600\\
+DeepSeek permutation & 0.937 & 0.800 & 0.960 & 0.800\\
+Lexical & 0.977 & 0.800 & 0.886 & 0.600\\
+\hline
+\end{tabular}
+\end{table}
+
+The DeepSeek probability scorer yields 20 valid criterion responses, and each listwise formulation yields four valid responses. The joint score phase also records three outputs rejected by the parser before the successful format revision. Jev's probability scores use 20 archived assessment responses for these pools, and lexical counts require no model requests. Table~\ref{tab_api_baseline} shows the role-level results. DeepSeek criterion scoring gives the highest observed nDCG@5 on Cloud Engineer (0.983), while Jev probability weighting gives the highest on Data Analyst (0.982). The direct DeepSeek permutation retains five shortlist members on Cloud Engineer and two on Data Analyst when the input order is reversed. Its Spearman correlations are 0.595 and 0.801, respectively. DeepSeek criterion scoring yields 0.938 and 0.827, and Jev probability weighting yields 0.698 and 0.936. Against archived DeepSeek criterion labels, the Brier scores for Jev and the new DeepSeek scorer are 0.197 and 0.295 on Cloud Engineer (190 decisions) and 0.276 and 0.350 on Data Analyst (160 decisions). The new DeepSeek methods and the archived reference share a model family.
+
+On 40 pairs with the same rubric and three possible outcomes, Jev agrees with direct DeepSeek judgments on 103 of 160 repeat decisions (64.38\%, CV-bootstrap 95\% interval [46.62\%, 80.88\%]). Jev's mean selected probability is 0.651 and the three-class Brier score against DeepSeek's decisions is 0.542. DeepSeek returns a tie in 20 of its 80 requests and changes its oriented decision across A/B orders for 21 of 40 pairs. The judgment from the matching presentation order is the reference for each repeat.
+
+\subsection{Workflow Repetition with Regenerated Rubrics}
+
+Both fixed workflows admit ten CVs per role and retain their five shortlisted applicants across repeats. With the original extraction prompt, the regenerated Cloud Engineer rubrics contain 19 and 20 criteria. Both runs admit the same eight CVs and retain the same five shortlisted applicants as the fixed runs. The regenerated Data Analyst rubrics contain 14 criteria each and admit the same 15 CVs. The two regenerated shortlists share four applicants and overlap the corresponding fixed shortlists by five and four, respectively. The original-prompt experiment completes four DeepSeek rubric requests and 154 fresh Jev requests, excluding the 40 fixed criterion assessments reused from the fixed-input experiment.
+
+With the six-phrase rubrics regenerated by DeepSeek, all four runs produce empty pools at the fixed five-match gate and therefore produce no shortlist. This condition completes four DeepSeek rubric requests and 58 fresh Jev pairwise requests for the fixed comparator, excluding the same 40 fixed criterion assessments.
+
+\subsection{Gate Audit on Unused Postings and CVs}
+
+The selected postings have IDs 2511 (Lead Network Engineer) and 586 (Analytics Engineer, Acquisition). Neither DeepSeek-generated rubric admits any of the 19 CVs at any tested cosine threshold under the five-skill rule. The ungated diagnostic completes all 38 Jev assessments. Mean expected-strength scores are 0.040 for Lead Network Engineer and 0.064 for Analytics Engineer, with maxima of 0.174 and 0.111, respectively. These measurements describe gate behavior and model scores on a deliberately selected previously excluded cohort.
+
+\subsection{Pairwise Comparisons Near the Top-Five Cutoff}
+
+The capped pairwise experiment tests whether fewer comparisons can retain shortlist agreement with the DeepSeek reference. Pairs span ranks 3--5 and 6--8 in the probability-weighted ranking, with ties broken by applicant ID. Both candidates must belong to the same original score cluster. Three selectors prioritize the smallest score gap, the smallest variance-scaled gap, or a deterministic random order. The variance-scaled gap divides the absolute score gap by $\max(0.01,\sqrt{v_i+v_j})$, where $v_i$ is the mean per-criterion categorical strength variance from Eq.~\ref{eq_criterion_variance}. This is a selection feature derived from a single assessment. Each selector can use up to one or three comparisons per role and run. Each queried applicant receives the mean of $p-0.5$ over its queried opponents, scaled by $0.05/2$ and added to its base score. The original cluster bounds apply. All selectors use the same adjustment and share a single Jev response when they select the same pair. They use the original overall-fit prompt and are evaluated against technical rubric scores.
+
+\begin{table}[!htb]
+\caption{Retrospective shortlist agreement across ten roles. The request count covers only pairwise calls. Raw metrics average the ten roles equally.}
+\label{tab_boundary_replay}
+\centering
+\scriptsize
+\begin{tabular}{lrrr}
+\hline
+Method & nDCG@5 & Precision@5 & Calls\\
+\hline
+Probability only & 0.964 & 0.680 & 0\\
+Margin or variance, cap 1 & 0.965 & 0.740 & 9\\
+Margin or variance, cap 3 & 0.961 & 0.700 & 27\\
+Random, cap 3 & 0.960 & 0.660 & 27\\
+Tournament, one run & 0.958 & 0.660 & 872\\
+Tournament, pooled & 0.958 & 0.660 & 2616\\
+\hline
+\end{tabular}
+\end{table}
+
+The three-call cap uses 27 of the 872 pairwise responses in the one-run archive, a 96.9\% reduction in pair requests relative to that comparator. Including the 231 assessment requests in each variant gives 258 versus 1,103 Jev requests (76.6\% fewer). Its nDCG@5 difference against the one-run comparator is 0.004 (95\% conditional CV-bootstrap interval $[-0.005,\,0.018]$). Against probability-only scoring the difference is $-0.002$ (95\% interval $[-0.009,\,0.005]$). These 2,000 draws resample CV IDs globally, reuse the same multiplicities across roles and methods, and hold scores and pair selection fixed. Roles with fewer than five sampled records or undefined nDCG are omitted from that draw. Both margin selectors choose the same pairs in the archived replay.
+
+With the two fresh criterion assessments of the fixed pools, the experiment sends 78 successful Jev pair requests across all selectors and both repeats. The median recorded request time is 242 ms. The 217,158 reported input tokens imply a total pairwise API charge of USD~0.00912 at the Jev list price. The three-call margin and variance selectors use the same pair sets in 19 of 20 role--repeat combinations and yield identical metrics. Relative to probability-only nDCG@5 of 0.962 and 0.960, these selectors achieve 0.959 and 0.964 in the two repeats. Shortlist membership differs between repeats in two of ten roles both with and without the selected comparisons. The observed changes are mixed across repeats.
+
+The ungated experiment evaluates the same 19 withheld CVs for each of the two previously unused postings. A separate hard-label DeepSeek pass supplies reference gains. DeepSeek also provides criterion probabilities and listwise rankings, with a Plackett--Luce fit over overlapping candidate lists \cite{ref1}. The run records 92 successful DeepSeek requests (38 hard-label, 38 probability, and 16 listwise), one failed attempt resolved on retry, and 97 successful Jev requests (76 criterion and 21 pairwise). The Lead Network Engineer reference assigns positive score to one CV. Jev ranks it first in both repeats with or without selected comparisons, producing nDCG@5 of 1.000. The Analytics Engineer reference assigns positive scores to five CVs. The capped variance selector gives nDCG@5 of 0.345 and 0.491 versus 0.345 and 0.360 for probability-only Jev. The raw margin selector produces the same metrics in both repeats. DeepSeek probability and listwise scoring give 0.699 and 0.553 for this posting. The mean three-label Brier scores over the two Jev repeats are 0.096 and 0.078 for the two postings, compared with 0.012 and 0.064 for DeepSeek probability scoring against its separate hard-label pass. All values describe model agreement on the ungated cohort. Run \texttt{scripts/evaluate\_shortlist\_boundary.py} to regenerate the replay and live summaries.
+
+\subsection{Excerpt Negation Probes}
+
+An automated audit applies an explicit-denial rule to the 602 archived excerpts attached to positive labels. It flags zero excerpts in that corpus. In eight controlled probes, the revised extractor suppresses all three explicit denials of the target skill, retains the positive mentions, and leaves the unnamed paraphrase without an excerpt. A bare skill listing still qualifies for retrieval, which tests coverage of literal mentions. These probes verify the extraction rule independently of model judgments.
+
+Both models also answer 18 controlled synthetic cases across Python, SQL, and Kubernetes. The scenarios cover concrete use, paraphrase, a bare listing, explicit denial, unrelated experience, and a positive claim alongside a denial. Each model matches all 18 labels specified in the construction of the cases. The excerpt rule behaves as expected on all 18 cases. It retrieves positive verbatim evidence and bare listings, omits denials, and produces no literal excerpt for the three paraphrases even though both models assign them \emph{strong}. This experiment measures specified behavior on controlled inputs.
+
+\section{Additional Checks}
+
+\subsection{Fit Definition and Pairwise Difficulty}
+
+A follow-up uses the same 40 archived pairs and presents each pair in both orders. Both arms provide the posting, the technical rubric and the same two CVs, with left, right and tie as the allowed outcomes. The technical arm asks for fit under the rubric. The overall arm explicitly asks for experience, scope, seniority, recency and technical coverage. Jev answers each order twice per arm. DeepSeek returns an elicited three-option probability vector in quarter increments once per order and arm. Its top option, with ties resolved in the order tie, left, right, is the comparison label. A CV-endpoint bootstrap keeps orders and repeats of each pair together.
+
+Jev agrees with DeepSeek on 80 of 160 overall-fit decisions and 64 of 160 technical-fit decisions. The technical-minus-overall difference is $-10.0$ percentage points (paired 95\% interval $[-27.9,\,10.5]$). The corresponding mean selected probabilities are 0.677 and 0.650. The three-option Brier scores against the DeepSeek labels are 0.692 and 0.761. Against non-tied archived criterion rankings, the corresponding agreement rates are 52.9\% and 50.7\% across 140 decisions per arm. The elicited-probability DeepSeek prompt differs from the hard-label prompt used in the previous pilot. The two results reflect their respective response conditions.
+
+\begin{table}[!t]
+\caption{Agreement counts by archived score gap and fit definition. Each pair contributes four Jev responses per arm.}
+\label{tab_fit_difficulty}
+\centering
+\small
+\begin{tabular}{lrrr}
+\hline
+Archived gap & Decisions & Overall & Technical\\
+\hline
+Tied & 20 & 12 & 12\\
+Positive, at most 0.05 & 76 & 36 & 28\\
+Above 0.05 & 64 & 32 & 24\\
+\hline
+\end{tabular}
+\end{table}
+
+Table~\ref{tab_fit_difficulty} uses the absolute difference between archived DeepSeek criterion scores as a descriptive difficulty proxy. The public file \path{matched_fit_comparison.json} records each presentation order, repeat, model response and gap, together with the provider request audit. The pilot measures cross-model agreement, with recruitment validity reserved for human assessment.
+
+\subsection{Workflow Repetition Across Ten Roles}
+
+The fixed-rubric condition reproduces the original 0.67 pools with the recorded Nomic revision and reuses two live Jev assessments of those pools. The refreshed condition independently requests the original DeepSeek extraction prompt twice for each posting, applies the same gate to all 100 CVs, and requests fresh Jev criterion decisions for every admitted CV. Both conditions measure the probability-only ranking and the same optional three-call shortlist adjustment. A within-cluster comparison includes a pair if it belongs to the same cluster in both repeats of that condition. The comparison counts reversals in final order and measures shortlist turnover after reranking.
+
+The fixed condition retains the same pools and changes top-five membership in 2 of 10 roles. The refreshed condition has a mean between-repeat pool Jaccard similarity of 0.826 and changes top-five membership in 6 of 10 roles. Final order reverses for 51 of 842 shared within-cluster pairs with fixed rubrics and for 120 of 295 with refreshed rubrics. The two conditions yield different sets of shared pairs, so these counts describe the respective workflows. The refreshed condition requires 20 DeepSeek extraction requests and 400 Jev criterion assessments. The capped adjustment requires 54 Jev pair requests for the fixed condition and 37 for the refreshed condition. \path{full_workflow_repeats.json} exposes the per-role results and pseudonymized scores used to compute these summaries.
+
+\subsection{Gate Retention and Blinded Excerpt Audit}
+
+The gate audit uses the DeepSeek probability ranking from the broadest evaluated pool as a model reference in each role. Each candidate tied at rank five receives fractional credit so that the total reference weight is five. At thresholds 0.67 and 0.70, the mean fraction of this top-five reference weight retained is 96.0\% and 84.9\%, respectively. The upper and lower CV text-length thirds also differ in admission at 0.67: 92 of 340 long-CV role observations enter the pool, compared with 60 of 330 short-CV observations. The cohorts are defined by extracted word counts and provide a descriptive test of gate behavior. These results concern model-based retention and text length.
+
+An additional blinded model audit samples up to three archived records in each role, positive-label and excerpt-presence stratum. DeepSeek receives the rubric criterion and excerpt, with the assigned Jev label omitted. DeepSeek reports the highest strength supported by the excerpt alone. Of 117 sampled records, 59 contain an excerpt. DeepSeek rates 28 of 59 excerpts as supporting at least the assigned strength. The matched strength is lower for many strong labels, which motivates keeping excerpt coverage separate from evidential support. The stratified sample summarizes its selected cases and complements the controlled synthetic probes. \path{reviewer_coverage_audit.json} provides the audit outcomes, gate counts and a SHA-256 manifest of the frozen CV, posting and rubric files.
+
+\subsection{Literal Gate Ablation and Shortlist Review Replay}
+
+Run \path{scripts/audit_reviewer_coverage.py} with \texttt{--literal-gate-only} to reproduce the five-skill gate without Nomic embeddings. It yields 51 literal admissions out of 1,000 role--CV observations. All 51 are among the 231 hybrid admissions. The per-role counts are in \path{literal_gate_ablation.json}.
+
+\path{scripts/evaluate_shortlist_review.py} reconstructs the shortlist and both deterministic review queues from first-run Jev vectors on the frozen 0.67 pool. It records the pseudonymous CV ID and one-based criterion indices where leave-one-criterion-out perturbations change top-five membership. The second-run DeepSeek and Jev top fives provide two separate comparison targets. IDs break tied scores after rounding the summed scores to 12 decimals. The resulting Jev replay has four membership changes, counting two entrances and two exits. The earlier workflow diagnostic uses the original applicant IDs and saved scores, which gives three entrances across the same two roles. The optional \texttt{--output} argument saves the candidate-level reasons, review order, discrepancy IDs, and aggregate counts in \path{shortlist_review_replay.json}. The queue detects disagreements under a fixed review budget. It has no labels for applicant suitability or completed corrective actions.
+
+\subsection{Protocol for Independent Validation}
+
+The repository provides a rubric template and annotation packet generator in \path{scripts/review_protocol.py}. Independent subject-matter reviewers author or approve each role rubric before model scoring. Three qualified assessors receive independently shuffled packets without model judgments or gate status and return ordinal labels, shortlist decisions, and pairwise choices with ties. Store individual votes and separately document adjudicator decisions for unresolved shortlists. For real CVs, document the sampling frame, verified job evidence, de-identification and access controls under institutional approval. Include screened-out CVs and enroll sufficient cases from each prespecified subgroup. Report human--human agreement, model--human agreement, false-exclusion rates, and uncertainty accounting for shared CVs. Reliability diagrams and probability scores require human references for the same graded endpoint, while criterion-related predictive validity requires separately observed job-relevant outcomes. Repeat the review queue and simpler ranking baselines on identical pools and evaluate review yield, correction accuracy, and response to contested evidence. This protocol describes prospective work.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+K.~A. Yuksel, A.~B. Anees, A.~Elneima, S.~Hewavitharana, M.~Al-Badrashiny, and H.~Sawaf, ``Agentic AI for human resources: LLM-driven candidate assessment,'' in \emph{Proc.\ 19th Conf.\ Eur.\ Chapter Assoc.\ Comput.\ Linguistics (EACL), Syst.\ Demonstrations}, Rabat, Morocco, Mar.~2026, pp.~341--348, doi: 10.18653/v1/2026.eacl-demo.24.
+
+\bibitem{ref3}
+F.~P.-W. Lo \emph{et al.}, ``AI hiring with LLMs: A context-aware and explainable multi-agent framework for resume screening,'' in \emph{Proc.\ IEEE/CVF CVPR Workshops}, 2025, pp.~4184--4193, doi: 10.1109/CVPRW67362.2025.00402. Open author copy: \url{https://arxiv.org/abs/2504.02870}.
+
+\bibitem{ref14}
+P.~Frazzetto, M.~U. Ul~Haq, F.~Fabris, and A.~Sperduti, ``Graph neural networks for candidate-job matching: An inductive learning approach,'' \emph{Data Sci.\ Eng.}, vol.~11, pp.~360--377, 2026, doi: 10.1007/s41019-025-00293-y.
+
+\bibitem{ref15}
+M.~S. Chowdhury, A.~F. Chowdhury, A.~Banu, R.~Hossain, and M.~Chowdhury, ``Automated resume evaluation using large language models: A multi-agent framework with fine-tuning and prompt engineering,'' \emph{IEEE Access}, vol.~14, pp.~84085--84102, 2026, doi: 10.1109/ACCESS.2026.3696456.
+
+\bibitem{ref16}
+S.~Hoque, A.~A.~J. Karim, M.~G.~R. Alam, and N.~Gope, ``When LLM meets fuzzy-TOPSIS for personnel selection through automated profile analysis,'' \emph{IEEE Access}, vol.~14, pp.~15778--15794, 2026, doi: 10.1109/ACCESS.2026.3658575.
+
+\bibitem{ref17}
+R.~Alonso, D.~Dess\'i, A.~Meloni, and D.~Reforgiato~Recupero, ``A novel approach for job matching and skill recommendation using transformers and the O*NET database,'' \emph{Big Data Res.}, vol.~39, Art.\ no.~100509, 2025, doi: 10.1016/j.bdr.2025.100509.
+
+\bibitem{ref18}
+J.~Rosenberger, L.~Wolfrum, S.~Weinzierl, M.~Kraus, and P.~Zschech, ``CareerBERT: Matching resumes to ESCO jobs in a shared embedding space for generic job recommendations,'' \emph{Expert Syst.\ Appl.}, vol.~275, Art.\ no.~127043, 2025, doi: 10.1016/j.eswa.2025.127043.
+
+\bibitem{ref21}
+X.~Xue \emph{et al.}, ``Graph-based adaptive feature fusion neural network model for person-job fit,'' \emph{Complex Intell.\ Syst.}, vol.~11, Art.\ no.~234, 2025, doi: 10.1007/s40747-025-01834-8.
+
+\bibitem{ref22}
+J.~Li \emph{et al.}, ``Enhancing talent search ranking with role-aware expert mixtures and LLM-based fine-grained job descriptions,'' in \emph{Proc.\ Conf.\ Empirical Methods Natural Lang.\ Process.\ (EMNLP), Ind.\ Track}, 2025, pp.~185--194, doi: 10.18653/v1/2025.emnlp-industry.13.
+
+\bibitem{ref4}
+D.~Almeida, ``Introducing System One Models \& Jev,'' TypeSafe AI, Sep.~15, 2026. [Online]. Available: \url{https://typesafe.ai/blog/introducing-system-one-models-and-jev}
+
+\bibitem{refModels}
+TypeSafe AI, ``Models.'' [Online]. Available: \url{https://docs.typesafe.ai/models}
+
+\bibitem{refWolfe}
+C.~R. Wolfe, ``Decision models: Jev, Kev, Mammoth, Nimble, and more,'' \emph{Deep (Learning) Focus}, Dec.~14, 2026. [Online]. Available: \url{https://cameronrwolfe.substack.com/p/decision-models}
+
+\bibitem{ref23}
+TypeSafe AI, ``AI primer.'' [Online]. Available: \url{https://docs.typesafe.ai/introduction/machine-learning-primer}
+
+\bibitem{refChoice}
+TypeSafe AI, ``Choice.'' [Online]. Available: \url{https://docs.typesafe.ai/primitives/choice}
+
+\bibitem{refKev}
+J.~Palmer, ``Introducing Kev,'' Oct.~1, 2026. [Online]. Available: \url{https://jaredpalmer.com/blog/introducing-kev}
+
+\bibitem{refMammoth}
+M.~Kirkby, M.~Psenka, T.~Villeneuve, A.~Sharma, and C.~O'Neill, ``Mammoth-1 and Elephant-1: Frontier decision models,'' Base Labs, 2026. [Online]. Available: \url{https://labs.baseten.co/articles/mammoth-1-and-elephant-1-frontier-decision-models}
+
+\bibitem{refNimble}
+Bespoke Labs, S.~Pimpalgaonkar, A.~Ramesh, P.~Dalal, and M.~Sathiamoorthy, ``Nimble,'' 2026. [Online]. Available: \url{https://github.com/bespokelabsai/nimble}
+
+\bibitem{refAutoMini}
+AutoTrust AI Lab, ``AutoTrust-Decider-Mini-9B,'' model card. [Online]. Available: \url{https://huggingface.co/autotrust/AutoTrust-Decider-Mini-9B}
+
+\bibitem{refAutoPro}
+AutoTrust AI Lab, ``AutoTrust-Decider-Pro-27B,'' model card. [Online]. Available: \url{https://huggingface.co/autotrust/AutoTrust-Decider-Pro-27B}
+
+\bibitem{refHavinga}
+Y.~Havinga, ``When the top answer decides: Gender bias in decision models,'' 2026, \emph{arXiv:2610.39747}.
+
+\bibitem{refChinese}
+Z.~Wang \emph{et al.}, ``Chinese-Jev: Bringing System One model to Chinese-language tasks,'' 2026, \emph{arXiv:2609.36965}.
+
+\bibitem{refConfidence}
+TypeSafe AI, ``Confidence.'' [Online]. Available: \url{https://docs.typesafe.ai/confidence}
+
+\bibitem{refCalibration}
+T.~Silva Filho \emph{et al.}, ``Classifier calibration: A survey on how to assess and improve predicted class probabilities,'' \emph{Mach. Learn.}, vol.~112, pp.~3211--3260, 2023, doi: 10.1007/s10994-023-06336-7.
+
+\bibitem{ref25}
+J.~Kimaiyo, ``LinkedIn data jobs dataset,'' Kaggle, 2025. [Online]. Available: \url{https://www.kaggle.com/datasets/joykimaiyo18/linkedin-data-jobs-dataset}
+
+\bibitem{ref26}
+A.~Ahmad, ``EraMatch CV parsing benchmark v3.0,'' Kaggle, 2026. [Online]. Available: \url{https://www.kaggle.com/datasets/anasahmad25/cv-parsing-eramatch}
+
+\bibitem{ref24}
+Z.~Xu \emph{et al.}, ``JevOut: Natural context can flip decision models,'' 2026, \emph{arXiv:2609.30243}.
+
+\bibitem{refDeepSeekAPI}
+DeepSeek, ``Chat Completions API,'' 2026. [Online]. Available: \url{https://api-docs.deepseek.com/api/create-chat-completion/}
+
+\bibitem{refJevPricing}
+TypeSafe AI, ``Models and API prices.'' [Online]. Available: \url{https://docs.typesafe.ai/models}. Accessed: Dec.~17, 2026.
+
+\bibitem{refDeepSeekPricing}
+DeepSeek, ``Models and pricing.'' [Online]. Available: \url{https://api-docs.deepseek.com/quick_start/pricing/}. Accessed: Dec.~17, 2026.
+\end{thebibliography}
+
+\end{document}

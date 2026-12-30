@@ -1,0 +1,57 @@
+{
+  "archive": {
+    "positive_labels": 1475,
+    "present_excerpts": 602,
+    "explicit_denial_flags": 0
+  },
+  "probes": [
+    {
+      "case": "explicit-positive",
+      "expected_excerpt_for_rule": true,
+      "literal_match": true,
+      "negation_aware_excerpt": true
+    },
+    {
+      "case": "negation-no-experience",
+      "expected_excerpt_for_rule": false,
+      "literal_match": true,
+      "negation_aware_excerpt": false
+    },
+    {
+      "case": "negation-never-used",
+      "expected_excerpt_for_rule": false,
+      "literal_match": true,
+      "negation_aware_excerpt": false
+    },
+    {
+      "case": "negation-resume-field",
+      "expected_excerpt_for_rule": false,
+      "literal_match": true,
+      "negation_aware_excerpt": false
+    },
+    {
+      "case": "unrelated-negation",
+      "expected_excerpt_for_rule": true,
+      "literal_match": true,
+      "negation_aware_excerpt": true
+    },
+    {
+      "case": "not-only",
+      "expected_excerpt_for_rule": true,
+      "literal_match": true,
+      "negation_aware_excerpt": true
+    },
+    {
+      "case": "weak-literal",
+      "expected_excerpt_for_rule": true,
+      "literal_match": true,
+      "negation_aware_excerpt": true
+    },
+    {
+      "case": "unnamed-paraphrase",
+      "expected_excerpt_for_rule": false,
+      "literal_match": false,
+      "negation_aware_excerpt": false
+    }
+  ]
+}

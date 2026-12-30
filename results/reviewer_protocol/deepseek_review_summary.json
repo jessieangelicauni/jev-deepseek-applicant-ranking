@@ -1,0 +1,844 @@
+{
+  "comparators": {
+    "plan": {
+      "mode": "compare",
+      "roles": [
+        "cloud-engineer",
+        "data-analyst"
+      ],
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "dataset_digest": "47dfc56e469393e2319cdcde"
+    },
+    "output": {
+      "cloud-engineer": {
+        "pool": 10,
+        "metrics": {
+          "jev_probability": {
+            "spearman": 0.6982288385420548,
+            "ndcg@5": 0.9708430198441694,
+            "p@5": 0.8
+          },
+          "deepseek_criterion": {
+            "spearman": 0.9384957301574406,
+            "ndcg@5": 0.9829449080875042,
+            "p@5": 1.0
+          },
+          "deepseek_listwise": {
+            "spearman": 0.51871858026992,
+            "ndcg@5": 0.9075763157067939,
+            "p@5": 0.8
+          },
+          "lexical": {
+            "spearman": 0.7763827116458278,
+            "ndcg@5": 0.9768936399093688,
+            "p@5": 0.8
+          }
+        },
+        "criterion_reference": {
+          "jev": {
+            "decisions": 190,
+            "agreement": 0.8631578947368421,
+            "brier": 0.19733052631578948
+          },
+          "deepseek": {
+            "decisions": 190,
+            "agreement": 0.8526315789473684,
+            "brier": 0.29473684210526313
+          }
+        },
+        "listwise_changed_top_five": 1
+      },
+      "data-analyst": {
+        "pool": 10,
+        "metrics": {
+          "jev_probability": {
+            "spearman": 0.9358192003574065,
+            "ndcg@5": 0.9819235534837341,
+            "p@5": 0.8
+          },
+          "deepseek_criterion": {
+            "spearman": 0.82662934865344,
+            "ndcg@5": 0.906529415545372,
+            "p@5": 0.8
+          },
+          "deepseek_listwise": {
+            "spearman": 0.8167174646274052,
+            "ndcg@5": 0.9429100550912305,
+            "p@5": 0.6
+          },
+          "lexical": {
+            "spearman": 0.5919618832764526,
+            "ndcg@5": 0.8856911002169202,
+            "p@5": 0.6
+          }
+        },
+        "criterion_reference": {
+          "jev": {
+            "decisions": 160,
+            "agreement": 0.8,
+            "brier": 0.27558375
+          },
+          "deepseek": {
+            "decisions": 160,
+            "agreement": 0.825,
+            "brier": 0.35
+          }
+        },
+        "listwise_changed_top_five": 0
+      }
+    },
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "failed",
+          "count": 3
+        },
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 24
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:37:09.348424+00:00",
+        "2026-12-17T07:38:45.879698+00:00"
+      ],
+      "reported_input_tokens": 81731,
+      "reported_output_tokens": 1624
+    }
+  },
+  "direct_listwise": {
+    "plan": {
+      "mode": "listwise",
+      "roles": [
+        "cloud-engineer",
+        "data-analyst"
+      ],
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "dataset_digest": "47dfc56e469393e2319cdcde"
+    },
+    "output": {
+      "cloud-engineer": {
+        "pool": 10,
+        "metrics": {
+          "spearman": 0.5951730952653118,
+          "ndcg@5": 0.9367321879062419,
+          "p@5": 0.8
+        },
+        "top_five_overlap": 5
+      },
+      "data-analyst": {
+        "pool": 10,
+        "metrics": {
+          "spearman": 0.8006285640426375,
+          "ndcg@5": 0.9602779889721907,
+          "p@5": 0.8
+        },
+        "top_five_overlap": 2
+      }
+    },
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 4
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:37:09.607507+00:00",
+        "2026-12-17T07:37:12.083765+00:00"
+      ],
+      "reported_input_tokens": 27992,
+      "reported_output_tokens": 100
+    }
+  },
+  "workflow": {
+    "plan": {
+      "mode": "refresh",
+      "roles": [
+        "cloud-engineer",
+        "data-analyst"
+      ],
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "dataset_digest": "47dfc56e469393e2319cdcde"
+    },
+    "output": {
+      "cloud-engineer": {
+        "fixed": {
+          "pool_sizes": [
+            10,
+            10
+          ],
+          "shortlist_sizes": [
+            5,
+            5
+          ],
+          "pool_overlap": 10,
+          "shortlist_overlap": 5,
+          "rubric_labels": [
+            [
+              "AWS",
+              "VPC Design",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "C++",
+              "Go",
+              "Python",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Network Automation",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ],
+            [
+              "AWS",
+              "VPC Design",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "C++",
+              "Go",
+              "Python",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Network Automation",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ]
+          ]
+        },
+        "refreshed": {
+          "pool_sizes": [
+            0,
+            0
+          ],
+          "shortlist_sizes": [
+            0,
+            0
+          ],
+          "pool_overlap": 0,
+          "shortlist_overlap": 0,
+          "rubric_labels": [
+            [
+              "AWS",
+              "C++",
+              "Docker",
+              "Expertise in cloud networking",
+              "L2 to L7",
+              "Python"
+            ],
+            [
+              "AWS",
+              "C++",
+              "Docker",
+              "Expertise in cloud networking",
+              "Python",
+              "VPC"
+            ]
+          ]
+        },
+        "fixed_vs_refreshed_top_five_overlap": [
+          0,
+          0
+        ]
+      },
+      "data-analyst": {
+        "fixed": {
+          "pool_sizes": [
+            10,
+            10
+          ],
+          "shortlist_sizes": [
+            5,
+            5
+          ],
+          "pool_overlap": 10,
+          "shortlist_overlap": 5,
+          "rubric_labels": [
+            [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Topic tagging",
+              "Data pipelines",
+              "Statistical analysis",
+              "Data visualization",
+              "Tableau",
+              "Dashboard development",
+              "Relational databases",
+              "Data storytelling",
+              "Marketing analytics",
+              "Social media measurement",
+              "Data mining"
+            ],
+            [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Topic tagging",
+              "Data pipelines",
+              "Statistical analysis",
+              "Data visualization",
+              "Tableau",
+              "Dashboard development",
+              "Relational databases",
+              "Data storytelling",
+              "Marketing analytics",
+              "Social media measurement",
+              "Data mining"
+            ]
+          ]
+        },
+        "refreshed": {
+          "pool_sizes": [
+            0,
+            0
+          ],
+          "shortlist_sizes": [
+            0,
+            0
+          ],
+          "pool_overlap": 0,
+          "shortlist_overlap": 0,
+          "rubric_labels": [
+            [
+              "SQL",
+              "Python",
+              "NLP",
+              "Tableau",
+              "dashboards",
+              "Create data pipelines"
+            ],
+            [
+              "SQL",
+              "Python",
+              "NLP",
+              "Tableau",
+              "Create data",
+              "Conduct statistical analyses"
+            ]
+          ]
+        },
+        "fixed_vs_refreshed_top_five_overlap": [
+          0,
+          0
+        ]
+      }
+    },
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 58
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:39:07.371983+00:00",
+        "2026-12-17T07:40:00.272497+00:00"
+      ],
+      "reported_input_tokens": 195810,
+      "reported_output_tokens": 1974
+    }
+  },
+  "workflow_original": {
+    "plan": {
+      "mode": "refresh-original",
+      "roles": [
+        "cloud-engineer",
+        "data-analyst"
+      ],
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "dataset_digest": "47dfc56e469393e2319cdcde"
+    },
+    "output": {
+      "cloud-engineer": {
+        "fixed": {
+          "pool_sizes": [
+            10,
+            10
+          ],
+          "shortlist_sizes": [
+            5,
+            5
+          ],
+          "pool_overlap": 10,
+          "shortlist_overlap": 5,
+          "rubric_labels": [
+            [
+              "AWS",
+              "VPC Design",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "C++",
+              "Go",
+              "Python",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Network Automation",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ],
+            [
+              "AWS",
+              "VPC Design",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "C++",
+              "Go",
+              "Python",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Network Automation",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ]
+          ]
+        },
+        "refreshed": {
+          "pool_sizes": [
+            8,
+            8
+          ],
+          "shortlist_sizes": [
+            5,
+            5
+          ],
+          "pool_overlap": 8,
+          "shortlist_overlap": 5,
+          "rubric_labels": [
+            [
+              "AWS",
+              "VPC",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "C++",
+              "Go",
+              "Python",
+              "Networking Fundamentals",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "IPv6",
+              "Load Balancers",
+              "Network Gateways",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ],
+            [
+              "AWS",
+              "VPC design",
+              "Subnetting",
+              "Security groups",
+              "Routing",
+              "IPv6",
+              "Load balancers",
+              "Network gateways",
+              "C++",
+              "Go",
+              "Python",
+              "Networking fundamentals",
+              "Network protocols",
+              "Production troubleshooting",
+              "Cloud-native technologies",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed systems",
+              "Temporal"
+            ]
+          ]
+        },
+        "fixed_vs_refreshed_top_five_overlap": [
+          5,
+          5
+        ]
+      },
+      "data-analyst": {
+        "fixed": {
+          "pool_sizes": [
+            10,
+            10
+          ],
+          "shortlist_sizes": [
+            5,
+            5
+          ],
+          "pool_overlap": 10,
+          "shortlist_overlap": 5,
+          "rubric_labels": [
+            [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Topic tagging",
+              "Data pipelines",
+              "Statistical analysis",
+              "Data visualization",
+              "Tableau",
+              "Dashboard development",
+              "Relational databases",
+              "Data storytelling",
+              "Marketing analytics",
+              "Social media measurement",
+              "Data mining"
+            ],
+            [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Topic tagging",
+              "Data pipelines",
+              "Statistical analysis",
+              "Data visualization",
+              "Tableau",
+              "Dashboard development",
+              "Relational databases",
+              "Data storytelling",
+              "Marketing analytics",
+              "Social media measurement",
+              "Data mining"
+            ]
+          ]
+        },
+        "refreshed": {
+          "pool_sizes": [
+            15,
+            15
+          ],
+          "shortlist_sizes": [
+            5,
+            5
+          ],
+          "pool_overlap": 15,
+          "shortlist_overlap": 4,
+          "rubric_labels": [
+            [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social Listening",
+              "Statistical Analysis",
+              "Data Pipelines",
+              "Tableau",
+              "Data Visualization",
+              "Data Storytelling",
+              "Relational Databases",
+              "Marketing Analytics",
+              "Social Media Measurement",
+              "Project Management"
+            ],
+            [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Statistical analysis",
+              "Data pipelines",
+              "Tableau",
+              "Data visualization",
+              "Data storytelling",
+              "Relational databases",
+              "Marketing analytics",
+              "Social media measurement",
+              "Project management"
+            ]
+          ]
+        },
+        "fixed_vs_refreshed_top_five_overlap": [
+          5,
+          4
+        ]
+      }
+    },
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 154
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:41:44.035141+00:00",
+        "2026-12-17T07:43:26.355771+00:00"
+      ],
+      "reported_input_tokens": 395576,
+      "reported_output_tokens": 42667
+    }
+  },
+  "heldout_gate": {
+    "plan": {
+      "mode": "heldout",
+      "roles": [
+        "ai-automation-specialist",
+        "analytics-engineer",
+        "cloud-engineer",
+        "data-analyst",
+        "data-engineer",
+        "data-scientist",
+        "devops-engineer",
+        "full-stack-ai-engineer",
+        "ml-engineer",
+        "systems-infrastructure-engineer"
+      ],
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "dataset_digest": "00bcc74db2c09458090fe7aa"
+    },
+    "output": {
+      "2511": {
+        "title": "Lead Network Engineer",
+        "evaluated_cvs": 19,
+        "rubric_labels": [
+          "AWS via Direct",
+          "Ansible",
+          "BGP",
+          "IPv6",
+          "Terraform",
+          "Terraform and GitOps"
+        ],
+        "max_archived_posting_overlap": 0.027184466019417475,
+        "admitted": {
+          "0.64": 0,
+          "0.67": 0,
+          "0.7": 0
+        },
+        "scored": 0
+      },
+      "586": {
+        "title": "Analytics Engineer (L4) - Acquisition",
+        "evaluated_cvs": 19,
+        "rubric_labels": [
+          "SQL",
+          "BI tools",
+          "A/B testing",
+          "data pipelines",
+          "Airflow",
+          "Tableau"
+        ],
+        "max_archived_posting_overlap": 0.41633199464524767,
+        "admitted": {
+          "0.64": 0,
+          "0.67": 0,
+          "0.7": 0
+        },
+        "scored": 0
+      }
+    },
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "failed",
+          "count": 3
+        },
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 2
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:37:10.025583+00:00",
+        "2026-12-17T07:39:06.899957+00:00"
+      ],
+      "reported_input_tokens": 5749,
+      "reported_output_tokens": 30
+    }
+  },
+  "heldout_ungated": {
+    "plan": {
+      "mode": "heldout-probe",
+      "roles": [
+        "ai-automation-specialist",
+        "analytics-engineer",
+        "cloud-engineer",
+        "data-analyst",
+        "data-engineer",
+        "data-scientist",
+        "devops-engineer",
+        "full-stack-ai-engineer",
+        "ml-engineer",
+        "systems-infrastructure-engineer"
+      ],
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "dataset_digest": "00bcc74db2c09458090fe7aa",
+      "gate_run_digest": "6ad38339853d73353a90a514"
+    },
+    "output": {
+      "2511": {
+        "scored_without_gate": 19,
+        "minimum": 0.0,
+        "maximum": 0.17416666666666666,
+        "mean": 0.04043859649122807,
+        "at_least_half": 0
+      },
+      "586": {
+        "scored_without_gate": 19,
+        "minimum": 0.0008333333333333334,
+        "maximum": 0.11083333333333334,
+        "mean": 0.06425438596491229,
+        "at_least_half": 0
+      }
+    },
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 38
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:40:32.887864+00:00",
+        "2026-12-17T07:40:43.679726+00:00"
+      ],
+      "reported_input_tokens": 47556,
+      "reported_output_tokens": 9918
+    }
+  },
+  "matched_reference": {
+    "reference_requests": 80,
+    "jev_responses": 160,
+    "agreement_count": 103,
+    "agreement": 0.64375,
+    "agreement_cv_bootstrap_ci95": [
+      0.46621621621621623,
+      0.808841036414566
+    ],
+    "mean_selected_probability": 0.650875,
+    "brier": 0.54225125,
+    "deepseek_tie_responses": 20,
+    "pairs_with_reference_order_disagreement": 21,
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 80
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:35:59.203143+00:00",
+        "2026-12-17T07:37:16.819573+00:00"
+      ],
+      "reported_input_tokens": 356209,
+      "reported_output_tokens": 420
+    }
+  },
+  "excerpt_audit": {
+    "archive": {
+      "positive_labels": 1475,
+      "present_excerpts": 602,
+      "explicit_denial_flags": 0
+    },
+    "probes": [
+      {
+        "case": "explicit-positive",
+        "expected_excerpt_for_rule": true,
+        "literal_match": true,
+        "negation_aware_excerpt": true
+      },
+      {
+        "case": "negation-no-experience",
+        "expected_excerpt_for_rule": false,
+        "literal_match": true,
+        "negation_aware_excerpt": false
+      },
+      {
+        "case": "negation-never-used",
+        "expected_excerpt_for_rule": false,
+        "literal_match": true,
+        "negation_aware_excerpt": false
+      },
+      {
+        "case": "negation-resume-field",
+        "expected_excerpt_for_rule": false,
+        "literal_match": true,
+        "negation_aware_excerpt": false
+      },
+      {
+        "case": "unrelated-negation",
+        "expected_excerpt_for_rule": true,
+        "literal_match": true,
+        "negation_aware_excerpt": true
+      },
+      {
+        "case": "not-only",
+        "expected_excerpt_for_rule": true,
+        "literal_match": true,
+        "negation_aware_excerpt": true
+      },
+      {
+        "case": "weak-literal",
+        "expected_excerpt_for_rule": true,
+        "literal_match": true,
+        "negation_aware_excerpt": true
+      },
+      {
+        "case": "unnamed-paraphrase",
+        "expected_excerpt_for_rule": false,
+        "literal_match": false,
+        "negation_aware_excerpt": false
+      }
+    ]
+  }
+}

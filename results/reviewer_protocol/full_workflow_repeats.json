@@ -1,0 +1,5005 @@
+{
+  "threshold": 0.67,
+  "pair_cap": 3,
+  "roles": {
+    "ai-automation-specialist": {
+      "fixed": {
+        "pool_overlap": 21,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 26,
+        "shared_within_cluster_order_reversals": 3,
+        "common_pool_kendall_tau_b": 0.9714285714285715,
+        "pool_sizes": [
+          21,
+          21
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 22,
+        "pool_jaccard": 0.5,
+        "top_five_overlap_base": 4,
+        "top_five_overlap_final": 4,
+        "shared_within_cluster_pairs": 10,
+        "shared_within_cluster_order_reversals": 2,
+        "common_pool_kendall_tau_b": 0.8441558441558441,
+        "pool_sizes": [
+          44,
+          22
+        ],
+        "pair_calls": 3
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 21,
+          "pool_jaccard": 0.4772727272727273,
+          "top_five_overlap_base": 3,
+          "top_five_overlap_final": 3,
+          "shared_within_cluster_pairs": 16,
+          "shared_within_cluster_order_reversals": 7,
+          "common_pool_kendall_tau_b": 0.8476190476190477
+        },
+        {
+          "pool_overlap": 21,
+          "pool_jaccard": 0.9545454545454546,
+          "top_five_overlap_base": 3,
+          "top_five_overlap_final": 3,
+          "shared_within_cluster_pairs": 14,
+          "shared_within_cluster_order_reversals": 5,
+          "common_pool_kendall_tau_b": 0.8
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 75
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:05.336460+00:00",
+          "2026-12-17T08:53:41.955335+00:00"
+        ],
+        "reported_input_tokens": 195836,
+        "reported_output_tokens": 47409
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-002": 0.48150000000000004,
+              "study-003": 0.26175000000000004,
+              "study-004": 0.46799999999999997,
+              "study-005": 0.56475,
+              "study-008": 0.31,
+              "study-011": 0.47000000000000003,
+              "study-012": 0.46775,
+              "study-017": 0.24775,
+              "study-021": 0.24899999999999997,
+              "study-023": 0.2835,
+              "study-024": 0.296,
+              "study-026": 0.17225,
+              "study-027": 0.174,
+              "study-029": 0.25975000000000004,
+              "study-032": 0.56525,
+              "study-035": 0.12375,
+              "study-036": 0.47375,
+              "study-037": 0.29700000000000004,
+              "study-038": 0.156,
+              "study-042": 0.25375000000000003,
+              "study-044": 0.7095
+            },
+            "adjusted": {
+              "study-002": 0.48150000000000004,
+              "study-003": 0.26175000000000004,
+              "study-004": 0.45999999999999996,
+              "study-005": 0.56475,
+              "study-008": 0.31,
+              "study-011": 0.46725000000000005,
+              "study-012": 0.4655,
+              "study-017": 0.24775,
+              "study-021": 0.24899999999999997,
+              "study-023": 0.2835,
+              "study-024": 0.296,
+              "study-026": 0.17225,
+              "study-027": 0.174,
+              "study-029": 0.25975000000000004,
+              "study-032": 0.56525,
+              "study-035": 0.12375,
+              "study-036": 0.47808333333333336,
+              "study-037": 0.29700000000000004,
+              "study-038": 0.156,
+              "study-042": 0.25375000000000003,
+              "study-044": 0.7095
+            },
+            "clusters": [
+              [
+                "study-044"
+              ],
+              [
+                "study-032",
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-036",
+                "study-011",
+                "study-004",
+                "study-012"
+              ],
+              [
+                "study-008",
+                "study-037",
+                "study-024",
+                "study-023",
+                "study-003"
+              ],
+              [
+                "study-029",
+                "study-042",
+                "study-021",
+                "study-017"
+              ],
+              [
+                "study-027",
+                "study-026",
+                "study-038"
+              ],
+              [
+                "study-035"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Java",
+              "Large Language Models",
+              "OpenAI API",
+              "GPT",
+              "Natural Language Processing",
+              "Conversational AI",
+              "Workflow Automation",
+              "Chatbot Development",
+              "Virtual Assistants",
+              "API Integration",
+              "Telephony Integration",
+              "AWS",
+              "Google Cloud",
+              "Azure",
+              "Data Analysis",
+              "Data Visualization",
+              "Machine Learning",
+              "Predictive Analytics",
+              "Prompt Engineering"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-002": 0.48274999999999996,
+              "study-003": 0.26425,
+              "study-004": 0.46749999999999997,
+              "study-005": 0.564,
+              "study-008": 0.3195,
+              "study-011": 0.46725000000000005,
+              "study-012": 0.465,
+              "study-017": 0.24674999999999997,
+              "study-021": 0.24575,
+              "study-023": 0.28375,
+              "study-024": 0.29475,
+              "study-026": 0.17375000000000002,
+              "study-027": 0.184,
+              "study-029": 0.259,
+              "study-032": 0.56175,
+              "study-035": 0.12275,
+              "study-036": 0.47375,
+              "study-037": 0.29425,
+              "study-038": 0.1555,
+              "study-042": 0.25075,
+              "study-044": 0.709
+            },
+            "adjusted": {
+              "study-002": 0.48274999999999996,
+              "study-003": 0.26425,
+              "study-004": 0.45899999999999996,
+              "study-005": 0.564,
+              "study-008": 0.3195,
+              "study-011": 0.46625000000000005,
+              "study-012": 0.45975000000000005,
+              "study-017": 0.24674999999999997,
+              "study-021": 0.24575,
+              "study-023": 0.28375,
+              "study-024": 0.29475,
+              "study-026": 0.17375000000000002,
+              "study-027": 0.184,
+              "study-029": 0.259,
+              "study-032": 0.56175,
+              "study-035": 0.12275,
+              "study-036": 0.4786666666666667,
+              "study-037": 0.29425,
+              "study-038": 0.1555,
+              "study-042": 0.25075,
+              "study-044": 0.709
+            },
+            "clusters": [
+              [
+                "study-044"
+              ],
+              [
+                "study-005",
+                "study-032"
+              ],
+              [
+                "study-002",
+                "study-036",
+                "study-004",
+                "study-011",
+                "study-012"
+              ],
+              [
+                "study-008",
+                "study-024",
+                "study-037",
+                "study-023"
+              ],
+              [
+                "study-003",
+                "study-029",
+                "study-042",
+                "study-017",
+                "study-021"
+              ],
+              [
+                "study-027",
+                "study-026",
+                "study-038"
+              ],
+              [
+                "study-035"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Java",
+              "Large Language Models",
+              "OpenAI API",
+              "GPT",
+              "Natural Language Processing",
+              "Conversational AI",
+              "Workflow Automation",
+              "Chatbot Development",
+              "Virtual Assistants",
+              "API Integration",
+              "Telephony Integration",
+              "AWS",
+              "Google Cloud",
+              "Azure",
+              "Data Analysis",
+              "Data Visualization",
+              "Machine Learning",
+              "Predictive Analytics",
+              "Prompt Engineering"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.1690625,
+              "study-002": 0.545625,
+              "study-003": 0.31625,
+              "study-004": 0.50875,
+              "study-005": 0.656875,
+              "study-006": 0.321875,
+              "study-007": 0.170625,
+              "study-008": 0.3628125,
+              "study-009": 0.199375,
+              "study-010": 0.4921875,
+              "study-011": 0.5603125,
+              "study-012": 0.5371875,
+              "study-013": 0.3121875,
+              "study-014": 0.3278125,
+              "study-015": 0.38125000000000003,
+              "study-016": 0.2096875,
+              "study-017": 0.316875,
+              "study-018": 0.16625,
+              "study-019": 0.57,
+              "study-020": 0.225,
+              "study-021": 0.300625,
+              "study-022": 0.4340625,
+              "study-023": 0.375625,
+              "study-024": 0.3825,
+              "study-025": 0.1715625,
+              "study-026": 0.24156249999999999,
+              "study-027": 0.278125,
+              "study-028": 0.17875,
+              "study-029": 0.3959375,
+              "study-030": 0.4215625,
+              "study-031": 0.236875,
+              "study-032": 0.6071875,
+              "study-033": 0.23500000000000001,
+              "study-034": 0.1915625,
+              "study-035": 0.1834375,
+              "study-036": 0.5203125,
+              "study-037": 0.3765625,
+              "study-038": 0.226875,
+              "study-039": 0.170625,
+              "study-040": 0.24375,
+              "study-041": 0.2059375,
+              "study-042": 0.3015625,
+              "study-043": 0.1796875,
+              "study-044": 0.6875
+            },
+            "adjusted": {
+              "study-001": 0.1690625,
+              "study-002": 0.545625,
+              "study-003": 0.31625,
+              "study-004": 0.50875,
+              "study-005": 0.656875,
+              "study-006": 0.321875,
+              "study-007": 0.170625,
+              "study-008": 0.3628125,
+              "study-009": 0.199375,
+              "study-010": 0.4921875,
+              "study-011": 0.5603125,
+              "study-012": 0.5371875,
+              "study-013": 0.3121875,
+              "study-014": 0.3278125,
+              "study-015": 0.38125000000000003,
+              "study-016": 0.2096875,
+              "study-017": 0.316875,
+              "study-018": 0.16625,
+              "study-019": 0.57,
+              "study-020": 0.225,
+              "study-021": 0.300625,
+              "study-022": 0.4340625,
+              "study-023": 0.375625,
+              "study-024": 0.3825,
+              "study-025": 0.1715625,
+              "study-026": 0.24156249999999999,
+              "study-027": 0.278125,
+              "study-028": 0.17875,
+              "study-029": 0.3959375,
+              "study-030": 0.4215625,
+              "study-031": 0.236875,
+              "study-032": 0.6071875,
+              "study-033": 0.23500000000000001,
+              "study-034": 0.1915625,
+              "study-035": 0.1834375,
+              "study-036": 0.5203125,
+              "study-037": 0.3765625,
+              "study-038": 0.226875,
+              "study-039": 0.170625,
+              "study-040": 0.24375,
+              "study-041": 0.2059375,
+              "study-042": 0.3015625,
+              "study-043": 0.1796875,
+              "study-044": 0.6875
+            },
+            "clusters": [
+              [
+                "study-044",
+                "study-005"
+              ],
+              [
+                "study-032",
+                "study-019",
+                "study-011"
+              ],
+              [
+                "study-002",
+                "study-012",
+                "study-036",
+                "study-004"
+              ],
+              [
+                "study-010"
+              ],
+              [
+                "study-022",
+                "study-030",
+                "study-029"
+              ],
+              [
+                "study-024",
+                "study-015",
+                "study-037",
+                "study-023",
+                "study-008"
+              ],
+              [
+                "study-014",
+                "study-006",
+                "study-017",
+                "study-003",
+                "study-013",
+                "study-042",
+                "study-021",
+                "study-027"
+              ],
+              [
+                "study-040",
+                "study-026",
+                "study-031",
+                "study-033",
+                "study-038",
+                "study-020",
+                "study-016",
+                "study-041",
+                "study-009"
+              ],
+              [
+                "study-034",
+                "study-035",
+                "study-043",
+                "study-028",
+                "study-025",
+                "study-007",
+                "study-039",
+                "study-001",
+                "study-018"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Java",
+              "Large Language Models",
+              "OpenAI API",
+              "NLP",
+              "Conversational AI",
+              "Workflow Automation",
+              "API Integration",
+              "AWS",
+              "Google Cloud",
+              "Azure",
+              "Data Analysis",
+              "Data Visualization",
+              "Chatbot Development",
+              "AI Model Evaluation",
+              "Technical Documentation"
+            ],
+            "pair_calls": 0
+          },
+          {
+            "base": {
+              "study-002": 0.5585714285714286,
+              "study-003": 0.2282142857142857,
+              "study-004": 0.5428571428571428,
+              "study-005": 0.6639285714285714,
+              "study-008": 0.42857142857142855,
+              "study-011": 0.5725,
+              "study-012": 0.5703571428571429,
+              "study-013": 0.29321428571428576,
+              "study-017": 0.3846428571428571,
+              "study-021": 0.34535714285714286,
+              "study-023": 0.3378571428571429,
+              "study-024": 0.44571428571428573,
+              "study-026": 0.2525,
+              "study-027": 0.2871428571428572,
+              "study-029": 0.36892857142857144,
+              "study-032": 0.6517857142857143,
+              "study-035": 0.22,
+              "study-036": 0.4975,
+              "study-037": 0.44357142857142856,
+              "study-038": 0.23750000000000002,
+              "study-042": 0.2810714285714286,
+              "study-044": 0.7271428571428571
+            },
+            "adjusted": {
+              "study-002": 0.5540714285714287,
+              "study-003": 0.2282142857142857,
+              "study-004": 0.5376071428571428,
+              "study-005": 0.6639285714285714,
+              "study-008": 0.42857142857142855,
+              "study-011": 0.578,
+              "study-012": 0.5747321428571429,
+              "study-013": 0.29321428571428576,
+              "study-017": 0.3846428571428571,
+              "study-021": 0.34535714285714286,
+              "study-023": 0.3378571428571429,
+              "study-024": 0.44571428571428573,
+              "study-026": 0.2525,
+              "study-027": 0.2871428571428572,
+              "study-029": 0.36892857142857144,
+              "study-032": 0.6517857142857143,
+              "study-035": 0.22,
+              "study-036": 0.4975,
+              "study-037": 0.44357142857142856,
+              "study-038": 0.23750000000000002,
+              "study-042": 0.2810714285714286,
+              "study-044": 0.7271428571428571
+            },
+            "clusters": [
+              [
+                "study-044"
+              ],
+              [
+                "study-005",
+                "study-032"
+              ],
+              [
+                "study-011",
+                "study-012",
+                "study-002",
+                "study-004"
+              ],
+              [
+                "study-036"
+              ],
+              [
+                "study-024",
+                "study-037",
+                "study-008"
+              ],
+              [
+                "study-017",
+                "study-029",
+                "study-021",
+                "study-023"
+              ],
+              [
+                "study-013",
+                "study-027",
+                "study-042",
+                "study-026"
+              ],
+              [
+                "study-038",
+                "study-003",
+                "study-035"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Java",
+              "Large Language Models",
+              "OpenAI API",
+              "NLP",
+              "Chatbots",
+              "Workflow Automation",
+              "API Integration",
+              "AWS",
+              "Google Cloud",
+              "Azure",
+              "Data Analysis",
+              "Data Visualization",
+              "Model Evaluation"
+            ],
+            "pair_calls": 3
+          }
+        ]
+      }
+    },
+    "analytics-engineer": {
+      "fixed": {
+        "pool_overlap": 14,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 22,
+        "shared_within_cluster_order_reversals": 1,
+        "common_pool_kendall_tau_b": 0.9780219780219781,
+        "pool_sizes": [
+          14,
+          14
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 11,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 4,
+        "top_five_overlap_final": 4,
+        "shared_within_cluster_pairs": 13,
+        "shared_within_cluster_order_reversals": 0,
+        "common_pool_kendall_tau_b": 0.8909090909090909,
+        "pool_sizes": [
+          11,
+          11
+        ],
+        "pair_calls": 3
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 10,
+          "pool_jaccard": 0.6666666666666666,
+          "top_five_overlap_base": 4,
+          "top_five_overlap_final": 4,
+          "shared_within_cluster_pairs": 13,
+          "shared_within_cluster_order_reversals": 5,
+          "common_pool_kendall_tau_b": 0.7333333333333333
+        },
+        {
+          "pool_overlap": 10,
+          "pool_jaccard": 0.6666666666666666,
+          "top_five_overlap_base": 4,
+          "top_five_overlap_final": 4,
+          "shared_within_cluster_pairs": 16,
+          "shared_within_cluster_order_reversals": 5,
+          "common_pool_kendall_tau_b": 0.7333333333333333
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 31
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:04.878886+00:00",
+          "2026-12-17T08:53:37.939049+00:00"
+        ],
+        "reported_input_tokens": 105614,
+        "reported_output_tokens": 25343
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.03092592592592593,
+              "study-002": 0.2048148148148148,
+              "study-003": 0.08499999999999999,
+              "study-004": 0.2683333333333333,
+              "study-005": 0.2975925925925926,
+              "study-006": 0.06981481481481482,
+              "study-007": 0.2664814814814815,
+              "study-008": 0.24814814814814815,
+              "study-009": 0.0812962962962963,
+              "study-010": 0.29555555555555557,
+              "study-011": 0.25537037037037036,
+              "study-012": 0.22648148148148148,
+              "study-013": 0.09129629629629629,
+              "study-015": 0.30111111111111116
+            },
+            "adjusted": {
+              "study-001": 0.03092592592592593,
+              "study-002": 0.2048148148148148,
+              "study-003": 0.08499999999999999,
+              "study-004": 0.26508333333333334,
+              "study-005": 0.2975925925925926,
+              "study-006": 0.06981481481481482,
+              "study-007": 0.2619814814814815,
+              "study-008": 0.24814814814814815,
+              "study-009": 0.0812962962962963,
+              "study-010": 0.2873055555555556,
+              "study-011": 0.2607037037037037,
+              "study-012": 0.22648148148148148,
+              "study-013": 0.09129629629629629,
+              "study-015": 0.30111111111111116
+            },
+            "clusters": [
+              [
+                "study-015",
+                "study-005",
+                "study-010",
+                "study-004",
+                "study-007",
+                "study-011"
+              ],
+              [
+                "study-008",
+                "study-012",
+                "study-002"
+              ],
+              [
+                "study-013",
+                "study-003",
+                "study-009",
+                "study-006"
+              ],
+              [
+                "study-001"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Data Modeling",
+              "Dimensional Modeling",
+              "Third Normal Form",
+              "Data Vault",
+              "Python",
+              "Scala",
+              "ETL",
+              "ELT",
+              "Data Pipelines",
+              "Snowflake",
+              "Data Lake",
+              "Tableau",
+              "Sigma",
+              "Looker",
+              "Redshift",
+              "Databricks",
+              "Database Fundamentals",
+              "Performance Tuning",
+              "Data Quality",
+              "Workflow Orchestration",
+              "Real-time Processing",
+              "Stream Processing",
+              "Machine Learning",
+              "Data Warehousing",
+              "Dashboarding",
+              "Data Visualization"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.02962962962962963,
+              "study-002": 0.2062962962962963,
+              "study-003": 0.08407407407407408,
+              "study-004": 0.2661111111111111,
+              "study-005": 0.292962962962963,
+              "study-006": 0.07185185185185185,
+              "study-007": 0.26685185185185184,
+              "study-008": 0.252037037037037,
+              "study-009": 0.08314814814814815,
+              "study-010": 0.29314814814814816,
+              "study-011": 0.2555555555555556,
+              "study-012": 0.2290740740740741,
+              "study-013": 0.09222222222222222,
+              "study-015": 0.297962962962963
+            },
+            "adjusted": {
+              "study-001": 0.02962962962962963,
+              "study-002": 0.2062962962962963,
+              "study-003": 0.08407407407407408,
+              "study-004": 0.2711595923707895,
+              "study-005": 0.29319399422498155,
+              "study-006": 0.07185185185185185,
+              "study-007": 0.2670971375199165,
+              "study-008": 0.2443827160493827,
+              "study-009": 0.08314814814814815,
+              "study-010": 0.2933706226967586,
+              "study-011": 0.25942263042120195,
+              "study-012": 0.2290740740740741,
+              "study-013": 0.09222222222222222,
+              "study-015": 0.297962962962963
+            },
+            "clusters": [
+              [
+                "study-015",
+                "study-010",
+                "study-005",
+                "study-007",
+                "study-004",
+                "study-011",
+                "study-008"
+              ],
+              [
+                "study-012",
+                "study-002"
+              ],
+              [
+                "study-013",
+                "study-003",
+                "study-009",
+                "study-006"
+              ],
+              [
+                "study-001"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Data Modeling",
+              "Dimensional Modeling",
+              "Third Normal Form",
+              "Data Vault",
+              "Python",
+              "Scala",
+              "ETL",
+              "ELT",
+              "Data Pipelines",
+              "Snowflake",
+              "Data Lake",
+              "Tableau",
+              "Sigma",
+              "Looker",
+              "Redshift",
+              "Databricks",
+              "Database Fundamentals",
+              "Performance Tuning",
+              "Data Quality",
+              "Workflow Orchestration",
+              "Real-time Processing",
+              "Stream Processing",
+              "Machine Learning",
+              "Data Warehousing",
+              "Dashboarding",
+              "Data Visualization"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-002": 0.22568181818181818,
+              "study-003": 0.11136363636363637,
+              "study-004": 0.2581818181818182,
+              "study-005": 0.245,
+              "study-006": 0.10386363636363637,
+              "study-007": 0.22613636363636366,
+              "study-009": 0.06681818181818182,
+              "study-010": 0.2761363636363636,
+              "study-011": 0.27159090909090905,
+              "study-014": 0.06681818181818182,
+              "study-015": 0.28863636363636364
+            },
+            "adjusted": {
+              "study-002": 0.22568181818181818,
+              "study-003": 0.11136363636363637,
+              "study-004": 0.2581818181818182,
+              "study-005": 0.245,
+              "study-006": 0.10386363636363637,
+              "study-007": 0.22613636363636366,
+              "study-009": 0.06681818181818182,
+              "study-010": 0.2761363636363636,
+              "study-011": 0.27159090909090905,
+              "study-014": 0.06681818181818182,
+              "study-015": 0.28863636363636364
+            },
+            "clusters": [
+              [
+                "study-015",
+                "study-010",
+                "study-011",
+                "study-004",
+                "study-005"
+              ],
+              [
+                "study-007",
+                "study-002"
+              ],
+              [
+                "study-003",
+                "study-006",
+                "study-009",
+                "study-014"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Data Modeling",
+              "Dimensional Modeling",
+              "3NF",
+              "Data Vault",
+              "Python",
+              "Scala",
+              "ETL/ELT",
+              "Snowflake",
+              "Data Lake",
+              "Tableau",
+              "Sigma",
+              "Looker",
+              "SQL Performance Tuning",
+              "Data Quality",
+              "Orchestration",
+              "KPI Definition",
+              "Stakeholder Communication",
+              "Streaming",
+              "Databricks",
+              "Redshift",
+              "Machine Learning"
+            ],
+            "pair_calls": 0
+          },
+          {
+            "base": {
+              "study-002": 0.22333333333333336,
+              "study-003": 0.11642857142857142,
+              "study-004": 0.24071428571428571,
+              "study-005": 0.2261904761904762,
+              "study-006": 0.11476190476190477,
+              "study-007": 0.24309523809523811,
+              "study-009": 0.06214285714285714,
+              "study-010": 0.24357142857142858,
+              "study-011": 0.2388095238095238,
+              "study-014": 0.04666666666666667,
+              "study-015": 0.2507142857142857
+            },
+            "adjusted": {
+              "study-002": 0.22008333333333335,
+              "study-003": 0.11642857142857142,
+              "study-004": 0.2384642857142857,
+              "study-005": 0.22781547619047618,
+              "study-006": 0.11476190476190477,
+              "study-007": 0.24309523809523811,
+              "study-009": 0.06214285714285714,
+              "study-010": 0.24357142857142858,
+              "study-011": 0.2399345238095238,
+              "study-014": 0.04666666666666667,
+              "study-015": 0.2507142857142857
+            },
+            "clusters": [
+              [
+                "study-015",
+                "study-010",
+                "study-007",
+                "study-004",
+                "study-011",
+                "study-005",
+                "study-002"
+              ],
+              [
+                "study-003",
+                "study-006"
+              ],
+              [
+                "study-009",
+                "study-014"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Data Modeling",
+              "Dimensional Modeling",
+              "3NF",
+              "Data Vault",
+              "Python",
+              "Scala",
+              "ETL/ELT",
+              "Snowflake",
+              "Data Lake",
+              "Tableau",
+              "Sigma",
+              "Looker",
+              "Databricks",
+              "Redshift",
+              "Data Quality",
+              "Orchestration",
+              "Streaming",
+              "Machine Learning",
+              "Stakeholder Communication",
+              "KPI Definition"
+            ],
+            "pair_calls": 3
+          }
+        ]
+      }
+    },
+    "cloud-engineer": {
+      "fixed": {
+        "pool_overlap": 10,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 13,
+        "shared_within_cluster_order_reversals": 0,
+        "common_pool_kendall_tau_b": 0.9999999999999999,
+        "pool_sizes": [
+          10,
+          10
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 8,
+        "pool_jaccard": 0.7272727272727273,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 1,
+        "shared_within_cluster_order_reversals": 0,
+        "common_pool_kendall_tau_b": 0.9285714285714285,
+        "pool_sizes": [
+          8,
+          11
+        ],
+        "pair_calls": 4
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 8,
+          "pool_jaccard": 0.8,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 4,
+          "shared_within_cluster_order_reversals": 0,
+          "common_pool_kendall_tau_b": 0.9999999999999998
+        },
+        {
+          "pool_overlap": 10,
+          "pool_jaccard": 0.9090909090909091,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 4,
+          "shared_within_cluster_order_reversals": 0,
+          "common_pool_kendall_tau_b": 0.911111111111111
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 29
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:05.784552+00:00",
+          "2026-12-17T08:53:36.793959+00:00"
+        ],
+        "reported_input_tokens": 92544,
+        "reported_output_tokens": 21299
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.21,
+              "study-002": 0.2318421052631579,
+              "study-003": 0.15631578947368419,
+              "study-004": 0.1860526315789474,
+              "study-005": 0.2889473684210526,
+              "study-006": 0.11842105263157894,
+              "study-007": 0.14315789473684212,
+              "study-008": 0.17605263157894738,
+              "study-009": 0.1336842105263158,
+              "study-010": 0.1276315789473684
+            },
+            "adjusted": {
+              "study-001": 0.21,
+              "study-002": 0.2318421052631579,
+              "study-003": 0.14581325409186324,
+              "study-004": 0.1860526315789474,
+              "study-005": 0.2889473684210526,
+              "study-006": 0.11842105263157894,
+              "study-007": 0.13442236911813327,
+              "study-008": 0.1793859649122807,
+              "study-009": 0.1261842105263158,
+              "study-010": 0.12751294578306052
+            },
+            "clusters": [
+              [
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-001",
+                "study-004"
+              ],
+              [
+                "study-008",
+                "study-003",
+                "study-007",
+                "study-009",
+                "study-010"
+              ],
+              [
+                "study-006"
+              ]
+            ],
+            "criteria": [
+              "AWS",
+              "VPC Design",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "C++",
+              "Go",
+              "Python",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Network Automation",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.21078947368421053,
+              "study-002": 0.2331578947368421,
+              "study-003": 0.1539473684210526,
+              "study-004": 0.18447368421052632,
+              "study-005": 0.28526315789473683,
+              "study-006": 0.11763157894736842,
+              "study-007": 0.14210526315789473,
+              "study-008": 0.17500000000000002,
+              "study-009": 0.13657894736842105,
+              "study-010": 0.13052631578947368
+            },
+            "adjusted": {
+              "study-001": 0.21078947368421053,
+              "study-002": 0.2331578947368421,
+              "study-003": 0.14419672211590362,
+              "study-004": 0.18447368421052632,
+              "study-005": 0.28526315789473683,
+              "study-006": 0.11763157894736842,
+              "study-007": 0.13169778745406133,
+              "study-008": 0.17815789473684213,
+              "study-009": 0.1262280701754386,
+              "study-010": 0.1307575006262897
+            },
+            "clusters": [
+              [
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-001",
+                "study-004"
+              ],
+              [
+                "study-008",
+                "study-003",
+                "study-007",
+                "study-009",
+                "study-010"
+              ],
+              [
+                "study-006"
+              ]
+            ],
+            "criteria": [
+              "AWS",
+              "VPC Design",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "C++",
+              "Go",
+              "Python",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Network Automation",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.225,
+              "study-002": 0.24342105263157895,
+              "study-003": 0.1636842105263158,
+              "study-004": 0.19710526315789476,
+              "study-005": 0.34,
+              "study-006": 0.12631578947368421,
+              "study-008": 0.1863157894736842,
+              "study-009": 0.12947368421052632
+            },
+            "adjusted": {
+              "study-001": 0.225,
+              "study-002": 0.24342105263157895,
+              "study-003": 0.15568421052631579,
+              "study-004": 0.19710526315789476,
+              "study-005": 0.34,
+              "study-006": 0.12631578947368421,
+              "study-008": 0.1899122807017544,
+              "study-009": 0.12947368421052632
+            },
+            "clusters": [
+              [
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-001",
+                "study-004"
+              ],
+              [
+                "study-008",
+                "study-003"
+              ],
+              [
+                "study-009",
+                "study-006"
+              ]
+            ],
+            "criteria": [
+              "AWS",
+              "VPC",
+              "Subnetting",
+              "Security Groups",
+              "Routing",
+              "C++",
+              "Go",
+              "Python",
+              "Networking Fundamentals",
+              "Network Protocols",
+              "Production Troubleshooting",
+              "Load Balancers",
+              "Network Gateways",
+              "IPv6",
+              "Docker",
+              "Kubernetes",
+              "Microservices",
+              "Distributed Systems",
+              "Temporal"
+            ],
+            "pair_calls": 1
+          },
+          {
+            "base": {
+              "study-001": 0.22309523809523807,
+              "study-002": 0.2580952380952381,
+              "study-003": 0.17595238095238094,
+              "study-004": 0.1969047619047619,
+              "study-005": 0.3254761904761905,
+              "study-006": 0.12285714285714286,
+              "study-007": 0.15309523809523812,
+              "study-008": 0.20833333333333334,
+              "study-009": 0.1488095238095238,
+              "study-010": 0.14523809523809522,
+              "study-011": 0.10428571428571429
+            },
+            "adjusted": {
+              "study-001": 0.22309523809523807,
+              "study-002": 0.2580952380952381,
+              "study-003": 0.17726137966213582,
+              "study-004": 0.2007142857142857,
+              "study-005": 0.3254761904761905,
+              "study-006": 0.12285714285714286,
+              "study-007": 0.14999444894529962,
+              "study-008": 0.20833333333333334,
+              "study-009": 0.14761904761904762,
+              "study-010": 0.14523809523809522,
+              "study-011": 0.10428571428571429
+            },
+            "clusters": [
+              [
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-001",
+                "study-008"
+              ],
+              [
+                "study-004",
+                "study-003",
+                "study-007",
+                "study-009"
+              ],
+              [
+                "study-010",
+                "study-006",
+                "study-011"
+              ]
+            ],
+            "criteria": [
+              "AWS",
+              "VPC design",
+              "Subnetting",
+              "Security groups",
+              "Routing",
+              "IPv6",
+              "Load balancers",
+              "Network gateways",
+              "C++",
+              "Go",
+              "Python",
+              "Networking fundamentals",
+              "Network protocols",
+              "Production troubleshooting",
+              "Cloud-native technologies",
+              "Distributed systems",
+              "Microservices",
+              "Docker",
+              "Kubernetes",
+              "Temporal",
+              "Network automation"
+            ],
+            "pair_calls": 3
+          }
+        ]
+      }
+    },
+    "data-analyst": {
+      "fixed": {
+        "pool_overlap": 10,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 16,
+        "shared_within_cluster_order_reversals": 1,
+        "common_pool_kendall_tau_b": 0.9555555555555554,
+        "pool_sizes": [
+          10,
+          10
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 15,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 4,
+        "shared_within_cluster_order_reversals": 3,
+        "common_pool_kendall_tau_b": 0.8857142857142857,
+        "pool_sizes": [
+          15,
+          15
+        ],
+        "pair_calls": 2
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 7,
+          "pool_jaccard": 0.3888888888888889,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 1,
+          "shared_within_cluster_order_reversals": 1,
+          "common_pool_kendall_tau_b": 0.7142857142857143
+        },
+        {
+          "pool_overlap": 7,
+          "pool_jaccard": 0.3888888888888889,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 4,
+          "shared_within_cluster_order_reversals": 1,
+          "common_pool_kendall_tau_b": 0.9047619047619049
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 38
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:04.229340+00:00",
+          "2026-12-17T08:53:28.552942+00:00"
+        ],
+        "reported_input_tokens": 99953,
+        "reported_output_tokens": 21838
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.2634375,
+              "study-004": 0.29875,
+              "study-005": 0.373125,
+              "study-007": 0.2753125,
+              "study-012": 0.2884375,
+              "study-013": 0.1,
+              "study-014": 0.28,
+              "study-015": 0.27468750000000003,
+              "study-017": 0.240625,
+              "study-018": 0.4040625
+            },
+            "adjusted": {
+              "study-001": 0.2634375,
+              "study-004": 0.29875,
+              "study-005": 0.373125,
+              "study-007": 0.2681875,
+              "study-012": 0.2934375,
+              "study-013": 0.1,
+              "study-014": 0.28837500000000005,
+              "study-015": 0.2671875,
+              "study-017": 0.240625,
+              "study-018": 0.4040625
+            },
+            "clusters": [
+              [
+                "study-018",
+                "study-005"
+              ],
+              [
+                "study-004",
+                "study-012",
+                "study-014",
+                "study-007",
+                "study-015",
+                "study-001"
+              ],
+              [
+                "study-017"
+              ],
+              [
+                "study-013"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Topic tagging",
+              "Data pipelines",
+              "Statistical analysis",
+              "Data visualization",
+              "Tableau",
+              "Dashboard development",
+              "Relational databases",
+              "Data storytelling",
+              "Marketing analytics",
+              "Social media measurement",
+              "Data mining"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.2634375,
+              "study-004": 0.2978125,
+              "study-005": 0.37875000000000003,
+              "study-007": 0.27375,
+              "study-012": 0.29,
+              "study-013": 0.09625,
+              "study-014": 0.279375,
+              "study-015": 0.271875,
+              "study-017": 0.2421875,
+              "study-018": 0.40750000000000003
+            },
+            "adjusted": {
+              "study-001": 0.25635416666666666,
+              "study-004": 0.2978125,
+              "study-005": 0.37875000000000003,
+              "study-007": 0.2659888497652582,
+              "study-012": 0.29051349765258216,
+              "study-013": 0.09625,
+              "study-014": 0.28915101721439745,
+              "study-015": 0.2665727699530516,
+              "study-017": 0.2421875,
+              "study-018": 0.40750000000000003
+            },
+            "clusters": [
+              [
+                "study-018",
+                "study-005"
+              ],
+              [
+                "study-004",
+                "study-012",
+                "study-014",
+                "study-007",
+                "study-015",
+                "study-001"
+              ],
+              [
+                "study-017"
+              ],
+              [
+                "study-013"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social listening",
+              "Topic tagging",
+              "Data pipelines",
+              "Statistical analysis",
+              "Data visualization",
+              "Tableau",
+              "Dashboard development",
+              "Relational databases",
+              "Data storytelling",
+              "Marketing analytics",
+              "Social media measurement",
+              "Data mining"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-002": 0.3313333333333333,
+              "study-003": 0.29333333333333333,
+              "study-004": 0.374,
+              "study-005": 0.4563333333333333,
+              "study-006": 0.27066666666666667,
+              "study-008": 0.24833333333333335,
+              "study-009": 0.19133333333333333,
+              "study-010": 0.3453333333333334,
+              "study-011": 0.24633333333333332,
+              "study-012": 0.384,
+              "study-013": 0.21233333333333335,
+              "study-014": 0.4066666666666667,
+              "study-016": 0.143,
+              "study-017": 0.2903333333333334,
+              "study-018": 0.529
+            },
+            "adjusted": {
+              "study-002": 0.3313333333333333,
+              "study-003": 0.29333333333333333,
+              "study-004": 0.38059911231475213,
+              "study-005": 0.4563333333333333,
+              "study-006": 0.27066666666666667,
+              "study-008": 0.24833333333333335,
+              "study-009": 0.19133333333333333,
+              "study-010": 0.3406666666666667,
+              "study-011": 0.24633333333333332,
+              "study-012": 0.39155555555555555,
+              "study-013": 0.21233333333333335,
+              "study-014": 0.4066666666666667,
+              "study-016": 0.143,
+              "study-017": 0.2903333333333334,
+              "study-018": 0.529
+            },
+            "clusters": [
+              [
+                "study-018"
+              ],
+              [
+                "study-005",
+                "study-014"
+              ],
+              [
+                "study-012",
+                "study-004",
+                "study-010"
+              ],
+              [
+                "study-002",
+                "study-003",
+                "study-017"
+              ],
+              [
+                "study-006",
+                "study-008",
+                "study-011"
+              ],
+              [
+                "study-013",
+                "study-009"
+              ],
+              [
+                "study-016"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social Listening",
+              "Statistical Analysis",
+              "Data Pipelines",
+              "Tableau",
+              "Data Visualization",
+              "Data Storytelling",
+              "Relational Databases",
+              "Object-Oriented Programming",
+              "Marketing Analytics",
+              "Social Media Measurement",
+              "Project Management"
+            ],
+            "pair_calls": 2
+          },
+          {
+            "base": {
+              "study-002": 0.28923076923076924,
+              "study-003": 0.3030769230769231,
+              "study-004": 0.4115384615384615,
+              "study-005": 0.5169230769230769,
+              "study-006": 0.24730769230769228,
+              "study-008": 0.21346153846153845,
+              "study-009": 0.15846153846153846,
+              "study-010": 0.3523076923076923,
+              "study-011": 0.2226923076923077,
+              "study-012": 0.3861538461538462,
+              "study-013": 0.1696153846153846,
+              "study-014": 0.39,
+              "study-016": 0.11692307692307692,
+              "study-017": 0.3211538461538461,
+              "study-018": 0.5380769230769231
+            },
+            "adjusted": {
+              "study-002": 0.28923076923076924,
+              "study-003": 0.3030769230769231,
+              "study-004": 0.4115384615384615,
+              "study-005": 0.5169230769230769,
+              "study-006": 0.24730769230769228,
+              "study-008": 0.21346153846153845,
+              "study-009": 0.15846153846153846,
+              "study-010": 0.3523076923076923,
+              "study-011": 0.2226923076923077,
+              "study-012": 0.3861538461538462,
+              "study-013": 0.1696153846153846,
+              "study-014": 0.39,
+              "study-016": 0.11692307692307692,
+              "study-017": 0.3211538461538461,
+              "study-018": 0.5380769230769231
+            },
+            "clusters": [
+              [
+                "study-018",
+                "study-005"
+              ],
+              [
+                "study-004",
+                "study-014",
+                "study-012"
+              ],
+              [
+                "study-010",
+                "study-017",
+                "study-003"
+              ],
+              [
+                "study-002",
+                "study-006"
+              ],
+              [
+                "study-011",
+                "study-008"
+              ],
+              [
+                "study-013",
+                "study-009"
+              ],
+              [
+                "study-016"
+              ]
+            ],
+            "criteria": [
+              "SQL",
+              "Python",
+              "R",
+              "NLP",
+              "Social Listening",
+              "Statistical Analysis",
+              "Data Visualization",
+              "Tableau",
+              "Data Pipelines",
+              "Relational Databases",
+              "Data Storytelling",
+              "Marketing Analytics",
+              "Project Management"
+            ],
+            "pair_calls": 0
+          }
+        ]
+      }
+    },
+    "data-engineer": {
+      "fixed": {
+        "pool_overlap": 56,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 384,
+        "shared_within_cluster_order_reversals": 20,
+        "common_pool_kendall_tau_b": 0.9714285714285715,
+        "pool_sizes": [
+          56,
+          56
+        ],
+        "pair_calls": 3
+      },
+      "refreshed": {
+        "pool_overlap": 39,
+        "pool_jaccard": 0.9285714285714286,
+        "top_five_overlap_base": 3,
+        "top_five_overlap_final": 3,
+        "shared_within_cluster_pairs": 85,
+        "shared_within_cluster_order_reversals": 31,
+        "common_pool_kendall_tau_b": 0.8380566801619433,
+        "pool_sizes": [
+          42,
+          39
+        ],
+        "pair_calls": 3
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 42,
+          "pool_jaccard": 0.75,
+          "top_five_overlap_base": 3,
+          "top_five_overlap_final": 4,
+          "shared_within_cluster_pairs": 120,
+          "shared_within_cluster_order_reversals": 52,
+          "common_pool_kendall_tau_b": 0.7746806039488966
+        },
+        {
+          "pool_overlap": 39,
+          "pool_jaccard": 0.6964285714285714,
+          "top_five_overlap_base": 4,
+          "top_five_overlap_final": 4,
+          "shared_within_cluster_pairs": 114,
+          "shared_within_cluster_order_reversals": 57,
+          "common_pool_kendall_tau_b": 0.7597840755735493
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 87
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:29.448538+00:00",
+          "2026-12-17T08:54:08.641216+00:00"
+        ],
+        "reported_input_tokens": 248288,
+        "reported_output_tokens": 63967
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.146875,
+              "study-002": 0.10875,
+              "study-003": 0.03145833333333333,
+              "study-004": 0.19000000000000003,
+              "study-005": 0.11083333333333334,
+              "study-006": 0.09208333333333334,
+              "study-007": 0.044583333333333336,
+              "study-008": 0.13479166666666667,
+              "study-009": 0.14645833333333333,
+              "study-010": 0.22666666666666666,
+              "study-011": 0.0825,
+              "study-012": 0.058958333333333335,
+              "study-013": 0.06395833333333334,
+              "study-014": 0.15791666666666668,
+              "study-015": 0.10208333333333335,
+              "study-016": 0.15458333333333332,
+              "study-017": 0.12416666666666666,
+              "study-018": 0.11520833333333334,
+              "study-019": 0.17041666666666666,
+              "study-020": 0.06604166666666667,
+              "study-021": 0.14541666666666667,
+              "study-022": 0.086875,
+              "study-023": 0.06770833333333333,
+              "study-024": 0.13166666666666668,
+              "study-025": 0.13375,
+              "study-026": 0.08729166666666667,
+              "study-027": 0.15854166666666666,
+              "study-028": 0.039375,
+              "study-029": 0.0825,
+              "study-030": 0.034374999999999996,
+              "study-031": 0.204375,
+              "study-032": 0.11708333333333333,
+              "study-033": 0.13375,
+              "study-034": 0.10083333333333333,
+              "study-035": 0.057291666666666664,
+              "study-036": 0.04708333333333334,
+              "study-037": 0.11791666666666667,
+              "study-038": 0.085,
+              "study-039": 0.075625,
+              "study-040": 0.15333333333333335,
+              "study-041": 0.27395833333333336,
+              "study-042": 0.13458333333333333,
+              "study-043": 0.22208333333333333,
+              "study-044": 0.06291666666666666,
+              "study-045": 0.13645833333333332,
+              "study-046": 0.03333333333333333,
+              "study-047": 0.1325,
+              "study-048": 0.051875000000000004,
+              "study-049": 0.07458333333333333,
+              "study-050": 0.146875,
+              "study-051": 0.08625,
+              "study-052": 0.031875,
+              "study-053": 0.080625,
+              "study-054": 0.022500000000000003,
+              "study-055": 0.08645833333333335,
+              "study-056": 0.17041666666666666
+            },
+            "adjusted": {
+              "study-001": 0.146875,
+              "study-002": 0.10875,
+              "study-003": 0.03145833333333333,
+              "study-004": 0.19000000000000003,
+              "study-005": 0.11083333333333334,
+              "study-006": 0.09208333333333334,
+              "study-007": 0.044583333333333336,
+              "study-008": 0.13479166666666667,
+              "study-009": 0.14645833333333333,
+              "study-010": 0.22666666666666666,
+              "study-011": 0.0825,
+              "study-012": 0.058958333333333335,
+              "study-013": 0.06395833333333334,
+              "study-014": 0.15791666666666668,
+              "study-015": 0.10208333333333335,
+              "study-016": 0.15458333333333332,
+              "study-017": 0.12416666666666666,
+              "study-018": 0.11520833333333334,
+              "study-019": 0.17041666666666666,
+              "study-020": 0.06604166666666667,
+              "study-021": 0.14541666666666667,
+              "study-022": 0.086875,
+              "study-023": 0.06770833333333333,
+              "study-024": 0.13166666666666668,
+              "study-025": 0.13375,
+              "study-026": 0.08729166666666667,
+              "study-027": 0.15854166666666666,
+              "study-028": 0.039375,
+              "study-029": 0.0825,
+              "study-030": 0.034374999999999996,
+              "study-031": 0.204375,
+              "study-032": 0.11708333333333333,
+              "study-033": 0.13375,
+              "study-034": 0.10083333333333333,
+              "study-035": 0.057291666666666664,
+              "study-036": 0.04708333333333334,
+              "study-037": 0.11791666666666667,
+              "study-038": 0.085,
+              "study-039": 0.075625,
+              "study-040": 0.15333333333333335,
+              "study-041": 0.27395833333333336,
+              "study-042": 0.13458333333333333,
+              "study-043": 0.22208333333333333,
+              "study-044": 0.06291666666666666,
+              "study-045": 0.13645833333333332,
+              "study-046": 0.03333333333333333,
+              "study-047": 0.1325,
+              "study-048": 0.051875000000000004,
+              "study-049": 0.07458333333333333,
+              "study-050": 0.146875,
+              "study-051": 0.08625,
+              "study-052": 0.031875,
+              "study-053": 0.080625,
+              "study-054": 0.022500000000000003,
+              "study-055": 0.08645833333333335,
+              "study-056": 0.17041666666666666
+            },
+            "clusters": [
+              [
+                "study-041",
+                "study-010"
+              ],
+              [
+                "study-043",
+                "study-031",
+                "study-004"
+              ],
+              [
+                "study-019",
+                "study-056",
+                "study-027",
+                "study-014",
+                "study-016",
+                "study-040",
+                "study-001",
+                "study-050",
+                "study-009",
+                "study-021",
+                "study-045",
+                "study-008",
+                "study-042",
+                "study-025",
+                "study-033",
+                "study-047",
+                "study-024",
+                "study-017"
+              ],
+              [
+                "study-037",
+                "study-032",
+                "study-018",
+                "study-005",
+                "study-002",
+                "study-015",
+                "study-034",
+                "study-006",
+                "study-026",
+                "study-022",
+                "study-055",
+                "study-051",
+                "study-038",
+                "study-011",
+                "study-029",
+                "study-053",
+                "study-039",
+                "study-049"
+              ],
+              [
+                "study-023",
+                "study-020",
+                "study-013",
+                "study-044",
+                "study-012",
+                "study-035",
+                "study-048",
+                "study-036",
+                "study-007",
+                "study-028",
+                "study-030",
+                "study-046",
+                "study-052",
+                "study-003",
+                "study-054"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "SQL",
+              "PostgreSQL",
+              "Airflow",
+              "dbt",
+              "BigQuery",
+              "Databricks",
+              "Snowflake",
+              "AWS",
+              "GCP",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "Segment",
+              "Data Modeling",
+              "Data Vault",
+              "Medallion Architecture",
+              "Data Pipeline Engineering",
+              "Data Observability",
+              "Data Testing",
+              "API Development",
+              "Feature Store",
+              "Data Replication",
+              "Multi-Cloud Architecture"
+            ],
+            "pair_calls": 0
+          },
+          {
+            "base": {
+              "study-001": 0.14854166666666666,
+              "study-002": 0.10791666666666666,
+              "study-003": 0.03125,
+              "study-004": 0.19229166666666667,
+              "study-005": 0.10833333333333334,
+              "study-006": 0.09458333333333334,
+              "study-007": 0.046250000000000006,
+              "study-008": 0.13125,
+              "study-009": 0.146875,
+              "study-010": 0.22791666666666666,
+              "study-011": 0.08416666666666667,
+              "study-012": 0.06,
+              "study-013": 0.06645833333333333,
+              "study-014": 0.15875,
+              "study-015": 0.10270833333333335,
+              "study-016": 0.15729166666666666,
+              "study-017": 0.12479166666666668,
+              "study-018": 0.11520833333333334,
+              "study-019": 0.16958333333333334,
+              "study-020": 0.06770833333333333,
+              "study-021": 0.145,
+              "study-022": 0.08395833333333334,
+              "study-023": 0.065625,
+              "study-024": 0.13333333333333333,
+              "study-025": 0.13375,
+              "study-026": 0.08895833333333332,
+              "study-027": 0.15958333333333333,
+              "study-028": 0.03729166666666667,
+              "study-029": 0.07625,
+              "study-030": 0.034999999999999996,
+              "study-031": 0.20166666666666666,
+              "study-032": 0.116875,
+              "study-033": 0.136875,
+              "study-034": 0.101875,
+              "study-035": 0.058750000000000004,
+              "study-036": 0.04916666666666667,
+              "study-037": 0.116875,
+              "study-038": 0.08395833333333334,
+              "study-039": 0.07520833333333334,
+              "study-040": 0.15562499999999999,
+              "study-041": 0.27416666666666667,
+              "study-042": 0.13458333333333333,
+              "study-043": 0.22124999999999997,
+              "study-044": 0.06333333333333334,
+              "study-045": 0.135625,
+              "study-046": 0.03270833333333333,
+              "study-047": 0.13729166666666667,
+              "study-048": 0.05375,
+              "study-049": 0.07520833333333334,
+              "study-050": 0.1475,
+              "study-051": 0.08708333333333333,
+              "study-052": 0.031875,
+              "study-053": 0.08208333333333333,
+              "study-054": 0.021458333333333333,
+              "study-055": 0.08458333333333333,
+              "study-056": 0.173125
+            },
+            "adjusted": {
+              "study-001": 0.14854166666666666,
+              "study-002": 0.10791666666666666,
+              "study-003": 0.03125,
+              "study-004": 0.19154166666666667,
+              "study-005": 0.10833333333333334,
+              "study-006": 0.09458333333333334,
+              "study-007": 0.046250000000000006,
+              "study-008": 0.13125,
+              "study-009": 0.146875,
+              "study-010": 0.22791666666666666,
+              "study-011": 0.08416666666666667,
+              "study-012": 0.06,
+              "study-013": 0.06645833333333333,
+              "study-014": 0.15875,
+              "study-015": 0.10270833333333335,
+              "study-016": 0.15729166666666666,
+              "study-017": 0.12479166666666668,
+              "study-018": 0.11520833333333334,
+              "study-019": 0.16958333333333334,
+              "study-020": 0.06770833333333333,
+              "study-021": 0.145,
+              "study-022": 0.08395833333333334,
+              "study-023": 0.065625,
+              "study-024": 0.13333333333333333,
+              "study-025": 0.13375,
+              "study-026": 0.08895833333333332,
+              "study-027": 0.15958333333333333,
+              "study-028": 0.03729166666666667,
+              "study-029": 0.07625,
+              "study-030": 0.034999999999999996,
+              "study-031": 0.19641666666666666,
+              "study-032": 0.116875,
+              "study-033": 0.136875,
+              "study-034": 0.101875,
+              "study-035": 0.058750000000000004,
+              "study-036": 0.04916666666666667,
+              "study-037": 0.116875,
+              "study-038": 0.08395833333333334,
+              "study-039": 0.07520833333333334,
+              "study-040": 0.15562499999999999,
+              "study-041": 0.27416666666666667,
+              "study-042": 0.13458333333333333,
+              "study-043": 0.21999999999999997,
+              "study-044": 0.06333333333333334,
+              "study-045": 0.135625,
+              "study-046": 0.03270833333333333,
+              "study-047": 0.13729166666666667,
+              "study-048": 0.05375,
+              "study-049": 0.07520833333333334,
+              "study-050": 0.1475,
+              "study-051": 0.08708333333333333,
+              "study-052": 0.031875,
+              "study-053": 0.08208333333333333,
+              "study-054": 0.021458333333333333,
+              "study-055": 0.08458333333333333,
+              "study-056": 0.17554166666666668
+            },
+            "clusters": [
+              [
+                "study-041",
+                "study-010"
+              ],
+              [
+                "study-043",
+                "study-031",
+                "study-004",
+                "study-056"
+              ],
+              [
+                "study-019",
+                "study-027",
+                "study-014",
+                "study-016",
+                "study-040",
+                "study-001",
+                "study-050",
+                "study-009",
+                "study-021",
+                "study-047",
+                "study-033",
+                "study-045",
+                "study-042",
+                "study-025",
+                "study-024",
+                "study-008",
+                "study-017"
+              ],
+              [
+                "study-032",
+                "study-037",
+                "study-018",
+                "study-005",
+                "study-002",
+                "study-015",
+                "study-034",
+                "study-006",
+                "study-026",
+                "study-051",
+                "study-055",
+                "study-011",
+                "study-022",
+                "study-038",
+                "study-053",
+                "study-029",
+                "study-039",
+                "study-049",
+                "study-020"
+              ],
+              [
+                "study-013",
+                "study-023",
+                "study-044",
+                "study-012",
+                "study-035",
+                "study-048",
+                "study-036",
+                "study-007",
+                "study-028",
+                "study-030",
+                "study-046",
+                "study-052",
+                "study-003",
+                "study-054"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "SQL",
+              "PostgreSQL",
+              "Airflow",
+              "dbt",
+              "BigQuery",
+              "Databricks",
+              "Snowflake",
+              "AWS",
+              "GCP",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "Segment",
+              "Data Modeling",
+              "Data Vault",
+              "Medallion Architecture",
+              "Data Pipeline Engineering",
+              "Data Observability",
+              "Data Testing",
+              "API Development",
+              "Feature Store",
+              "Data Replication",
+              "Multi-Cloud Architecture"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.1825,
+              "study-003": 0.04638888888888889,
+              "study-004": 0.2033333333333333,
+              "study-005": 0.16305555555555556,
+              "study-006": 0.1527777777777778,
+              "study-007": 0.0963888888888889,
+              "study-008": 0.20416666666666666,
+              "study-009": 0.16333333333333333,
+              "study-010": 0.24000000000000002,
+              "study-011": 0.14694444444444443,
+              "study-013": 0.11083333333333333,
+              "study-014": 0.16472222222222224,
+              "study-017": 0.1611111111111111,
+              "study-018": 0.18722222222222223,
+              "study-019": 0.23249999999999998,
+              "study-020": 0.09527777777777778,
+              "study-021": 0.2222222222222222,
+              "study-022": 0.13055555555555556,
+              "study-023": 0.0875,
+              "study-025": 0.22277777777777777,
+              "study-026": 0.11444444444444445,
+              "study-027": 0.18777777777777777,
+              "study-029": 0.1302777777777778,
+              "study-031": 0.26249999999999996,
+              "study-032": 0.17472222222222222,
+              "study-034": 0.11027777777777778,
+              "study-035": 0.1163888888888889,
+              "study-036": 0.0661111111111111,
+              "study-037": 0.13833333333333334,
+              "study-038": 0.14333333333333334,
+              "study-039": 0.11666666666666667,
+              "study-040": 0.2247222222222222,
+              "study-041": 0.2605555555555556,
+              "study-042": 0.2036111111111111,
+              "study-043": 0.21666666666666667,
+              "study-044": 0.08388888888888889,
+              "study-045": 0.19833333333333333,
+              "study-047": 0.19722222222222224,
+              "study-048": 0.105,
+              "study-053": 0.11694444444444445,
+              "study-054": 0.05861111111111111,
+              "study-055": 0.15194444444444444
+            },
+            "adjusted": {
+              "study-001": 0.1825,
+              "study-003": 0.04638888888888889,
+              "study-004": 0.2033333333333333,
+              "study-005": 0.16305555555555556,
+              "study-006": 0.1527777777777778,
+              "study-007": 0.0963888888888889,
+              "study-008": 0.20416666666666666,
+              "study-009": 0.16333333333333333,
+              "study-010": 0.24077253218884123,
+              "study-011": 0.14694444444444443,
+              "study-013": 0.11083333333333333,
+              "study-014": 0.16472222222222224,
+              "study-017": 0.1611111111111111,
+              "study-018": 0.18722222222222223,
+              "study-019": 0.23353004291845492,
+              "study-020": 0.09527777777777778,
+              "study-021": 0.2125,
+              "study-022": 0.13055555555555556,
+              "study-023": 0.0875,
+              "study-025": 0.21617489270386267,
+              "study-026": 0.11444444444444445,
+              "study-027": 0.18777777777777777,
+              "study-029": 0.1302777777777778,
+              "study-031": 0.26249999999999996,
+              "study-032": 0.17472222222222222,
+              "study-034": 0.11027777777777778,
+              "study-035": 0.1163888888888889,
+              "study-036": 0.0661111111111111,
+              "study-037": 0.13833333333333334,
+              "study-038": 0.14333333333333334,
+              "study-039": 0.11666666666666667,
+              "study-040": 0.22875536480686695,
+              "study-041": 0.26062231759656657,
+              "study-042": 0.2036111111111111,
+              "study-043": 0.2291040772532189,
+              "study-044": 0.08388888888888889,
+              "study-045": 0.19833333333333333,
+              "study-047": 0.19722222222222224,
+              "study-048": 0.105,
+              "study-053": 0.11694444444444445,
+              "study-054": 0.05861111111111111,
+              "study-055": 0.15194444444444444
+            },
+            "clusters": [
+              [
+                "study-031",
+                "study-041",
+                "study-010",
+                "study-019",
+                "study-040",
+                "study-025",
+                "study-021",
+                "study-043"
+              ],
+              [
+                "study-008",
+                "study-042",
+                "study-004",
+                "study-045",
+                "study-047",
+                "study-027",
+                "study-018",
+                "study-001",
+                "study-032",
+                "study-014",
+                "study-009",
+                "study-005",
+                "study-017"
+              ],
+              [
+                "study-006",
+                "study-055",
+                "study-011",
+                "study-038",
+                "study-037",
+                "study-022",
+                "study-029",
+                "study-053",
+                "study-039",
+                "study-035",
+                "study-026",
+                "study-013",
+                "study-034",
+                "study-048"
+              ],
+              [
+                "study-007",
+                "study-020",
+                "study-023",
+                "study-044",
+                "study-036",
+                "study-054"
+              ],
+              [
+                "study-003"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "SQL",
+              "Docker",
+              "Kubernetes",
+              "AWS",
+              "GCP",
+              "BigQuery",
+              "Databricks",
+              "Snowflake",
+              "Airflow",
+              "dbt",
+              "Postgres",
+              "Data Pipelines",
+              "Data Modeling",
+              "Streaming",
+              "Terraform",
+              "Data Observability",
+              "Stakeholder Communication"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.2009375,
+              "study-003": 0.06125,
+              "study-004": 0.24375,
+              "study-005": 0.17375,
+              "study-006": 0.14,
+              "study-007": 0.0934375,
+              "study-008": 0.20875,
+              "study-009": 0.2084375,
+              "study-010": 0.258125,
+              "study-011": 0.1575,
+              "study-013": 0.09,
+              "study-014": 0.1853125,
+              "study-017": 0.1359375,
+              "study-018": 0.16875,
+              "study-019": 0.19843750000000002,
+              "study-020": 0.08875,
+              "study-021": 0.2275,
+              "study-022": 0.1309375,
+              "study-023": 0.0759375,
+              "study-025": 0.2425,
+              "study-026": 0.11375,
+              "study-027": 0.1890625,
+              "study-029": 0.1090625,
+              "study-031": 0.276875,
+              "study-034": 0.124375,
+              "study-035": 0.1096875,
+              "study-036": 0.053125,
+              "study-037": 0.1303125,
+              "study-038": 0.1278125,
+              "study-039": 0.1203125,
+              "study-040": 0.220625,
+              "study-041": 0.2815625,
+              "study-042": 0.1940625,
+              "study-043": 0.214375,
+              "study-044": 0.0921875,
+              "study-045": 0.180625,
+              "study-048": 0.0934375,
+              "study-053": 0.1296875,
+              "study-055": 0.1584375
+            },
+            "adjusted": {
+              "study-001": 0.2009375,
+              "study-003": 0.06125,
+              "study-004": 0.24375,
+              "study-005": 0.17375,
+              "study-006": 0.14,
+              "study-007": 0.0934375,
+              "study-008": 0.20875,
+              "study-009": 0.2084375,
+              "study-010": 0.258125,
+              "study-011": 0.1575,
+              "study-013": 0.09,
+              "study-014": 0.1853125,
+              "study-017": 0.1359375,
+              "study-018": 0.16875,
+              "study-019": 0.19843750000000002,
+              "study-020": 0.08875,
+              "study-021": 0.2275,
+              "study-022": 0.1309375,
+              "study-023": 0.0759375,
+              "study-025": 0.2425,
+              "study-026": 0.11375,
+              "study-027": 0.1890625,
+              "study-029": 0.1090625,
+              "study-031": 0.276875,
+              "study-034": 0.124375,
+              "study-035": 0.1096875,
+              "study-036": 0.053125,
+              "study-037": 0.1303125,
+              "study-038": 0.1278125,
+              "study-039": 0.1203125,
+              "study-040": 0.220625,
+              "study-041": 0.2815625,
+              "study-042": 0.1940625,
+              "study-043": 0.214375,
+              "study-044": 0.0921875,
+              "study-045": 0.180625,
+              "study-048": 0.0934375,
+              "study-053": 0.1296875,
+              "study-055": 0.1584375
+            },
+            "clusters": [
+              [
+                "study-041",
+                "study-031",
+                "study-010",
+                "study-004",
+                "study-025"
+              ],
+              [
+                "study-021",
+                "study-040",
+                "study-043",
+                "study-008",
+                "study-009",
+                "study-001",
+                "study-019",
+                "study-042",
+                "study-027",
+                "study-014",
+                "study-045"
+              ],
+              [
+                "study-005",
+                "study-018",
+                "study-055",
+                "study-011",
+                "study-006",
+                "study-017",
+                "study-022",
+                "study-037",
+                "study-053",
+                "study-038",
+                "study-034"
+              ],
+              [
+                "study-039",
+                "study-026",
+                "study-035",
+                "study-029",
+                "study-007",
+                "study-048",
+                "study-044",
+                "study-013",
+                "study-020",
+                "study-023"
+              ],
+              [
+                "study-003",
+                "study-036"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Docker",
+              "Kubernetes",
+              "AWS",
+              "GCP",
+              "SQL",
+              "Postgres",
+              "BigQuery",
+              "Databricks",
+              "Snowflake",
+              "Airflow",
+              "dbt",
+              "Data Pipelines",
+              "Data Modeling",
+              "Streaming Systems",
+              "Terraform"
+            ],
+            "pair_calls": 0
+          }
+        ]
+      }
+    },
+    "data-scientist": {
+      "fixed": {
+        "pool_overlap": 27,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 69,
+        "shared_within_cluster_order_reversals": 0,
+        "common_pool_kendall_tau_b": 1.0,
+        "pool_sizes": [
+          27,
+          27
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 6,
+        "pool_jaccard": 0.75,
+        "top_five_overlap_base": 4,
+        "top_five_overlap_final": 4,
+        "shared_within_cluster_pairs": 4,
+        "shared_within_cluster_order_reversals": 1,
+        "common_pool_kendall_tau_b": 0.8666666666666666,
+        "pool_sizes": [
+          8,
+          6
+        ],
+        "pair_calls": 1
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 8,
+          "pool_jaccard": 0.2962962962962963,
+          "top_five_overlap_base": 4,
+          "top_five_overlap_final": 4,
+          "shared_within_cluster_pairs": 3,
+          "shared_within_cluster_order_reversals": 1,
+          "common_pool_kendall_tau_b": 0.7857142857142856
+        },
+        {
+          "pool_overlap": 6,
+          "pool_jaccard": 0.2222222222222222,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 2,
+          "shared_within_cluster_order_reversals": 0,
+          "common_pool_kendall_tau_b": 0.8666666666666666
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 21
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:38.091713+00:00",
+          "2026-12-17T08:54:01.591601+00:00"
+        ],
+        "reported_input_tokens": 64976,
+        "reported_output_tokens": 12524
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.11735294117647058,
+              "study-002": 0.38117647058823534,
+              "study-003": 0.20911764705882355,
+              "study-004": 0.08029411764705882,
+              "study-005": 0.38735294117647057,
+              "study-006": 0.43470588235294116,
+              "study-007": 0.15617647058823528,
+              "study-008": 0.3447058823529412,
+              "study-009": 0.11176470588235295,
+              "study-010": 0.09647058823529411,
+              "study-011": 0.11352941176470588,
+              "study-012": 0.12264705882352941,
+              "study-013": 0.095,
+              "study-014": 0.12676470588235292,
+              "study-015": 0.3141176470588235,
+              "study-016": 0.14794117647058824,
+              "study-017": 0.0811764705882353,
+              "study-018": 0.16058823529411764,
+              "study-019": 0.34176470588235297,
+              "study-020": 0.12794117647058822,
+              "study-021": 0.36558823529411766,
+              "study-022": 0.07441176470588236,
+              "study-023": 0.05823529411764706,
+              "study-024": 0.34558823529411764,
+              "study-025": 0.09558823529411764,
+              "study-026": 0.22264705882352942,
+              "study-027": 0.5841176470588235
+            },
+            "adjusted": {
+              "study-001": 0.11735294117647058,
+              "study-002": 0.38117647058823534,
+              "study-003": 0.20911764705882355,
+              "study-004": 0.08029411764705882,
+              "study-005": 0.38735294117647057,
+              "study-006": 0.43470588235294116,
+              "study-007": 0.15617647058823528,
+              "study-008": 0.3364558823529412,
+              "study-009": 0.11176470588235295,
+              "study-010": 0.09647058823529411,
+              "study-011": 0.11352941176470588,
+              "study-012": 0.12264705882352941,
+              "study-013": 0.095,
+              "study-014": 0.12676470588235292,
+              "study-015": 0.3141176470588235,
+              "study-016": 0.14794117647058824,
+              "study-017": 0.0811764705882353,
+              "study-018": 0.16058823529411764,
+              "study-019": 0.33426470588235296,
+              "study-020": 0.12794117647058822,
+              "study-021": 0.371171568627451,
+              "study-022": 0.07441176470588236,
+              "study-023": 0.05823529411764706,
+              "study-024": 0.34458823529411764,
+              "study-025": 0.09558823529411764,
+              "study-026": 0.22264705882352942,
+              "study-027": 0.5841176470588235
+            },
+            "clusters": [
+              [
+                "study-027"
+              ],
+              [
+                "study-006",
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-021",
+                "study-024",
+                "study-008",
+                "study-019"
+              ],
+              [
+                "study-015"
+              ],
+              [
+                "study-026",
+                "study-003"
+              ],
+              [
+                "study-018",
+                "study-007",
+                "study-016",
+                "study-020",
+                "study-014",
+                "study-012",
+                "study-001",
+                "study-011",
+                "study-009"
+              ],
+              [
+                "study-010",
+                "study-025",
+                "study-013",
+                "study-017",
+                "study-004",
+                "study-022",
+                "study-023"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "R",
+              "SQL",
+              "Machine Learning",
+              "Statistical Modeling",
+              "Econometrics",
+              "Statistics",
+              "Data Analysis",
+              "Data Visualization",
+              "Tableau",
+              "Power BI",
+              "Streamlit",
+              "Forecasting",
+              "Time Series",
+              "Production Modeling",
+              "Large Datasets",
+              "Macroeconomic Data"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.11647058823529412,
+              "study-002": 0.3814705882352941,
+              "study-003": 0.20647058823529413,
+              "study-004": 0.0811764705882353,
+              "study-005": 0.3855882352941176,
+              "study-006": 0.43529411764705883,
+              "study-007": 0.1573529411764706,
+              "study-008": 0.3452941176470588,
+              "study-009": 0.11176470588235293,
+              "study-010": 0.09558823529411764,
+              "study-011": 0.11411764705882355,
+              "study-012": 0.12176470588235293,
+              "study-013": 0.09029411764705882,
+              "study-014": 0.12411764705882353,
+              "study-015": 0.3129411764705883,
+              "study-016": 0.14294117647058824,
+              "study-017": 0.08235294117647059,
+              "study-018": 0.16088235294117648,
+              "study-019": 0.3414705882352941,
+              "study-020": 0.13294117647058823,
+              "study-021": 0.36088235294117643,
+              "study-022": 0.07323529411764707,
+              "study-023": 0.056764705882352946,
+              "study-024": 0.34558823529411764,
+              "study-025": 0.09352941176470589,
+              "study-026": 0.22352941176470587,
+              "study-027": 0.5829411764705883
+            },
+            "adjusted": {
+              "study-001": 0.11647058823529412,
+              "study-002": 0.3814705882352941,
+              "study-003": 0.20647058823529413,
+              "study-004": 0.0811764705882353,
+              "study-005": 0.3855882352941176,
+              "study-006": 0.43529411764705883,
+              "study-007": 0.1573529411764706,
+              "study-008": 0.3371799307958478,
+              "study-009": 0.11176470588235293,
+              "study-010": 0.09558823529411764,
+              "study-011": 0.11411764705882355,
+              "study-012": 0.12176470588235293,
+              "study-013": 0.09029411764705882,
+              "study-014": 0.12411764705882353,
+              "study-015": 0.3129411764705883,
+              "study-016": 0.14294117647058824,
+              "study-017": 0.08235294117647059,
+              "study-018": 0.16088235294117648,
+              "study-019": 0.3319607843137255,
+              "study-020": 0.13294117647058823,
+              "study-021": 0.36749519415609383,
+              "study-022": 0.07323529411764707,
+              "study-023": 0.056764705882352946,
+              "study-024": 0.3467820069204153,
+              "study-025": 0.09352941176470589,
+              "study-026": 0.22352941176470587,
+              "study-027": 0.5829411764705883
+            },
+            "clusters": [
+              [
+                "study-027"
+              ],
+              [
+                "study-006",
+                "study-005"
+              ],
+              [
+                "study-002",
+                "study-021",
+                "study-024",
+                "study-008",
+                "study-019"
+              ],
+              [
+                "study-015"
+              ],
+              [
+                "study-026",
+                "study-003"
+              ],
+              [
+                "study-018",
+                "study-007",
+                "study-016",
+                "study-020",
+                "study-014",
+                "study-012",
+                "study-001",
+                "study-011",
+                "study-009"
+              ],
+              [
+                "study-010",
+                "study-025",
+                "study-013",
+                "study-017",
+                "study-004",
+                "study-022",
+                "study-023"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "R",
+              "SQL",
+              "Machine Learning",
+              "Statistical Modeling",
+              "Econometrics",
+              "Statistics",
+              "Data Analysis",
+              "Data Visualization",
+              "Tableau",
+              "Power BI",
+              "Streamlit",
+              "Forecasting",
+              "Time Series",
+              "Production Modeling",
+              "Large Datasets",
+              "Macroeconomic Data"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-002": 0.2715625,
+              "study-005": 0.3915625,
+              "study-006": 0.3771875,
+              "study-008": 0.346875,
+              "study-016": 0.1603125,
+              "study-019": 0.224375,
+              "study-021": 0.3603125,
+              "study-027": 0.5253125
+            },
+            "adjusted": {
+              "study-002": 0.2715625,
+              "study-005": 0.3915625,
+              "study-006": 0.3771875,
+              "study-008": 0.346875,
+              "study-016": 0.1603125,
+              "study-019": 0.224375,
+              "study-021": 0.3603125,
+              "study-027": 0.5253125
+            },
+            "clusters": [
+              [
+                "study-027"
+              ],
+              [
+                "study-005",
+                "study-006",
+                "study-021",
+                "study-008"
+              ],
+              [
+                "study-002",
+                "study-019"
+              ],
+              [
+                "study-016"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "R",
+              "SQL",
+              "Econometrics",
+              "Statistical Modeling",
+              "Machine Learning",
+              "Forecasting",
+              "Macroeconomic Data",
+              "Tableau",
+              "Power BI",
+              "Streamlit",
+              "Data Visualization",
+              "Stakeholder Communication",
+              "Project Leadership",
+              "Mentoring",
+              "Music Industry"
+            ],
+            "pair_calls": 0
+          },
+          {
+            "base": {
+              "study-002": 0.2571428571428572,
+              "study-005": 0.3510714285714286,
+              "study-006": 0.3535714285714286,
+              "study-019": 0.23964285714285713,
+              "study-021": 0.33321428571428574,
+              "study-027": 0.5167857142857143
+            },
+            "adjusted": {
+              "study-002": 0.26439285714285715,
+              "study-005": 0.3510714285714286,
+              "study-006": 0.3535714285714286,
+              "study-019": 0.23239285714285712,
+              "study-021": 0.33321428571428574,
+              "study-027": 0.5167857142857143
+            },
+            "clusters": [
+              [
+                "study-027"
+              ],
+              [
+                "study-006",
+                "study-005",
+                "study-021"
+              ],
+              [
+                "study-002",
+                "study-019"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "R",
+              "SQL",
+              "Machine Learning",
+              "Statistical Modeling",
+              "Econometrics",
+              "Forecasting",
+              "Macroeconomic Data",
+              "Tableau",
+              "Power BI",
+              "Streamlit",
+              "Project Leadership",
+              "Stakeholder Communication",
+              "Streaming Music"
+            ],
+            "pair_calls": 1
+          }
+        ]
+      }
+    },
+    "devops-engineer": {
+      "fixed": {
+        "pool_overlap": 22,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 4,
+        "shared_within_cluster_pairs": 84,
+        "shared_within_cluster_order_reversals": 5,
+        "common_pool_kendall_tau_b": 0.9567099567099567,
+        "pool_sizes": [
+          22,
+          22
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 17,
+        "pool_jaccard": 0.9444444444444444,
+        "top_five_overlap_base": 3,
+        "top_five_overlap_final": 2,
+        "shared_within_cluster_pairs": 65,
+        "shared_within_cluster_order_reversals": 31,
+        "common_pool_kendall_tau_b": 0.45588235294117646,
+        "pool_sizes": [
+          17,
+          18
+        ],
+        "pair_calls": 6
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 14,
+          "pool_jaccard": 0.56,
+          "top_five_overlap_base": 2,
+          "top_five_overlap_final": 1,
+          "shared_within_cluster_pairs": 21,
+          "shared_within_cluster_order_reversals": 12,
+          "common_pool_kendall_tau_b": 0.4945054945054945
+        },
+        {
+          "pool_overlap": 14,
+          "pool_jaccard": 0.5384615384615384,
+          "top_five_overlap_base": 1,
+          "top_five_overlap_final": 2,
+          "shared_within_cluster_pairs": 22,
+          "shared_within_cluster_order_reversals": 8,
+          "common_pool_kendall_tau_b": 0.42857142857142855
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 47
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:39.140548+00:00",
+          "2026-12-17T08:54:09.365501+00:00"
+        ],
+        "reported_input_tokens": 154679,
+        "reported_output_tokens": 45733
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-003": 0.16192307692307692,
+              "study-004": 0.17173076923076921,
+              "study-005": 0.12480769230769231,
+              "study-006": 0.08307692307692308,
+              "study-007": 0.1401923076923077,
+              "study-008": 0.10403846153846154,
+              "study-009": 0.13346153846153846,
+              "study-010": 0.19346153846153846,
+              "study-011": 0.10134615384615385,
+              "study-012": 0.1903846153846154,
+              "study-013": 0.12692307692307692,
+              "study-014": 0.1528846153846154,
+              "study-015": 0.1,
+              "study-017": 0.09365384615384616,
+              "study-018": 0.11923076923076924,
+              "study-019": 0.14365384615384616,
+              "study-020": 0.0698076923076923,
+              "study-021": 0.07596153846153847,
+              "study-022": 0.16423076923076924,
+              "study-023": 0.17673076923076922,
+              "study-025": 0.15653846153846154,
+              "study-026": 0.1519230769230769
+            },
+            "adjusted": {
+              "study-003": 0.16267307692307692,
+              "study-004": 0.17923076923076922,
+              "study-005": 0.12480769230769231,
+              "study-006": 0.08307692307692308,
+              "study-007": 0.1401923076923077,
+              "study-008": 0.10403846153846154,
+              "study-009": 0.13346153846153846,
+              "study-010": 0.19346153846153846,
+              "study-011": 0.10134615384615385,
+              "study-012": 0.1903846153846154,
+              "study-013": 0.12692307692307692,
+              "study-014": 0.1528846153846154,
+              "study-015": 0.1,
+              "study-017": 0.09365384615384616,
+              "study-018": 0.11923076923076924,
+              "study-019": 0.14365384615384616,
+              "study-020": 0.0698076923076923,
+              "study-021": 0.07596153846153847,
+              "study-022": 0.15523076923076923,
+              "study-023": 0.17673076923076922,
+              "study-025": 0.16553846153846155,
+              "study-026": 0.1519230769230769
+            },
+            "clusters": [
+              [
+                "study-010",
+                "study-012",
+                "study-023",
+                "study-004",
+                "study-022",
+                "study-003",
+                "study-025",
+                "study-014",
+                "study-026",
+                "study-019"
+              ],
+              [
+                "study-007",
+                "study-009",
+                "study-013",
+                "study-005",
+                "study-018",
+                "study-008",
+                "study-011",
+                "study-015",
+                "study-017"
+              ],
+              [
+                "study-006",
+                "study-021",
+                "study-020"
+              ]
+            ],
+            "criteria": [
+              "Linux",
+              "Terraform",
+              "Ansible",
+              "Puppet",
+              "EC2",
+              "EBS",
+              "S3",
+              "Lambda",
+              "Kubernetes",
+              "EKS",
+              "Docker",
+              "Diode",
+              "CI/CD",
+              "Python",
+              "Bash",
+              "Go",
+              "Git",
+              "Hadoop",
+              "Spark",
+              "PostgreSQL",
+              "Elasticsearch",
+              "Hive",
+              "Drill",
+              "Impala",
+              "Trino",
+              "Presto"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-003": 0.16192307692307692,
+              "study-004": 0.17346153846153844,
+              "study-005": 0.1253846153846154,
+              "study-006": 0.08538461538461539,
+              "study-007": 0.1423076923076923,
+              "study-008": 0.10596153846153847,
+              "study-009": 0.1323076923076923,
+              "study-010": 0.1926923076923077,
+              "study-011": 0.10384615384615385,
+              "study-012": 0.19442307692307692,
+              "study-013": 0.12942307692307692,
+              "study-014": 0.15519230769230768,
+              "study-015": 0.09884615384615386,
+              "study-017": 0.0948076923076923,
+              "study-018": 0.11846153846153847,
+              "study-019": 0.14519230769230768,
+              "study-020": 0.06903846153846153,
+              "study-021": 0.07826923076923077,
+              "study-022": 0.1630769230769231,
+              "study-023": 0.1755769230769231,
+              "study-025": 0.15519230769230768,
+              "study-026": 0.15115384615384617
+            },
+            "adjusted": {
+              "study-003": 0.17067307692307693,
+              "study-004": 0.17346153846153844,
+              "study-005": 0.1253846153846154,
+              "study-006": 0.08538461538461539,
+              "study-007": 0.1423076923076923,
+              "study-008": 0.10596153846153847,
+              "study-009": 0.1323076923076923,
+              "study-010": 0.1926923076923077,
+              "study-011": 0.10384615384615385,
+              "study-012": 0.19442307692307692,
+              "study-013": 0.12942307692307692,
+              "study-014": 0.1656923076923077,
+              "study-015": 0.09884615384615386,
+              "study-017": 0.0948076923076923,
+              "study-018": 0.11846153846153847,
+              "study-019": 0.14519230769230768,
+              "study-020": 0.06903846153846153,
+              "study-021": 0.07826923076923077,
+              "study-022": 0.15374358974358976,
+              "study-023": 0.1755769230769231,
+              "study-025": 0.1639423076923077,
+              "study-026": 0.15115384615384617
+            },
+            "clusters": [
+              [
+                "study-012",
+                "study-010",
+                "study-023",
+                "study-004",
+                "study-022",
+                "study-003",
+                "study-014",
+                "study-025",
+                "study-026",
+                "study-019"
+              ],
+              [
+                "study-007",
+                "study-009",
+                "study-013",
+                "study-005",
+                "study-018",
+                "study-008",
+                "study-011",
+                "study-015",
+                "study-017"
+              ],
+              [
+                "study-006",
+                "study-021",
+                "study-020"
+              ]
+            ],
+            "criteria": [
+              "Linux",
+              "Terraform",
+              "Ansible",
+              "Puppet",
+              "EC2",
+              "EBS",
+              "S3",
+              "Lambda",
+              "Kubernetes",
+              "EKS",
+              "Docker",
+              "Diode",
+              "CI/CD",
+              "Python",
+              "Bash",
+              "Go",
+              "Git",
+              "Hadoop",
+              "Spark",
+              "PostgreSQL",
+              "Elasticsearch",
+              "Hive",
+              "Drill",
+              "Impala",
+              "Trino",
+              "Presto"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.145,
+              "study-002": 0.0926,
+              "study-003": 0.1444,
+              "study-006": 0.1426,
+              "study-007": 0.13479999999999998,
+              "study-009": 0.1364,
+              "study-011": 0.1392,
+              "study-012": 0.1778,
+              "study-013": 0.1398,
+              "study-015": 0.1198,
+              "study-016": 0.10859999999999999,
+              "study-017": 0.1096,
+              "study-018": 0.1452,
+              "study-019": 0.1442,
+              "study-021": 0.1186,
+              "study-022": 0.157,
+              "study-026": 0.1442
+            },
+            "adjusted": {
+              "study-001": 0.13274999999999998,
+              "study-002": 0.0926,
+              "study-003": 0.13715,
+              "study-006": 0.1426,
+              "study-007": 0.13479999999999998,
+              "study-009": 0.1364,
+              "study-011": 0.1392,
+              "study-012": 0.1778,
+              "study-013": 0.1398,
+              "study-015": 0.1198,
+              "study-016": 0.10859999999999999,
+              "study-017": 0.1096,
+              "study-018": 0.1452,
+              "study-019": 0.153575,
+              "study-021": 0.1186,
+              "study-022": 0.157,
+              "study-026": 0.1522
+            },
+            "clusters": [
+              [
+                "study-012",
+                "study-022",
+                "study-018",
+                "study-001",
+                "study-003",
+                "study-019",
+                "study-026",
+                "study-006",
+                "study-013",
+                "study-011",
+                "study-009",
+                "study-007"
+              ],
+              [
+                "study-015",
+                "study-021",
+                "study-017",
+                "study-016",
+                "study-002"
+              ]
+            ],
+            "criteria": [
+              "Linux",
+              "Terraform",
+              "Ansible",
+              "Puppet",
+              "AWS EC2",
+              "AWS EBS",
+              "AWS S3",
+              "AWS Lambda",
+              "Kubernetes",
+              "EKS",
+              "CI/CD",
+              "Python",
+              "Bash",
+              "Go",
+              "Git",
+              "Agile",
+              "Hadoop",
+              "Spark",
+              "PostgreSQL",
+              "Elasticsearch",
+              "Hive",
+              "Drill",
+              "Impala",
+              "Trino",
+              "Presto"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.16017857142857142,
+              "study-002": 0.12589285714285714,
+              "study-003": 0.19642857142857142,
+              "study-006": 0.14607142857142857,
+              "study-007": 0.17821428571428571,
+              "study-009": 0.1982142857142857,
+              "study-011": 0.17875,
+              "study-012": 0.19017857142857145,
+              "study-013": 0.2017857142857143,
+              "study-015": 0.13017857142857142,
+              "study-016": 0.12,
+              "study-017": 0.12535714285714286,
+              "study-018": 0.17946428571428572,
+              "study-019": 0.16214285714285714,
+              "study-021": 0.12285714285714286,
+              "study-022": 0.17178571428571426,
+              "study-024": 0.1569642857142857,
+              "study-026": 0.17517857142857143
+            },
+            "adjusted": {
+              "study-001": 0.16017857142857142,
+              "study-002": 0.12589285714285714,
+              "study-003": 0.19642857142857142,
+              "study-006": 0.14607142857142857,
+              "study-007": 0.1742142857142857,
+              "study-009": 0.1982142857142857,
+              "study-011": 0.1775,
+              "study-012": 0.19017857142857145,
+              "study-013": 0.2017857142857143,
+              "study-015": 0.13017857142857142,
+              "study-016": 0.12,
+              "study-017": 0.12535714285714286,
+              "study-018": 0.1772142857142857,
+              "study-019": 0.16214285714285714,
+              "study-021": 0.12285714285714286,
+              "study-022": 0.17178571428571426,
+              "study-024": 0.1569642857142857,
+              "study-026": 0.18717857142857144
+            },
+            "clusters": [
+              [
+                "study-013",
+                "study-009",
+                "study-003",
+                "study-012",
+                "study-018",
+                "study-011",
+                "study-007",
+                "study-026",
+                "study-022",
+                "study-019",
+                "study-001",
+                "study-024"
+              ],
+              [
+                "study-006",
+                "study-015",
+                "study-002",
+                "study-017",
+                "study-021",
+                "study-016"
+              ]
+            ],
+            "criteria": [
+              "Linux",
+              "Terraform",
+              "Ansible",
+              "Puppet",
+              "AWS EC2",
+              "AWS EBS",
+              "AWS S3",
+              "AWS Lambda",
+              "Kubernetes",
+              "Amazon EKS",
+              "Python",
+              "Bash",
+              "Go",
+              "Git",
+              "CI/CD",
+              "Hadoop",
+              "Spark",
+              "PostgreSQL",
+              "Elasticsearch",
+              "Hive",
+              "Apache Drill",
+              "Impala",
+              "Trino",
+              "Presto",
+              "TS/SCI Clearance",
+              "Security+",
+              "BDP System Admin",
+              "Agile"
+            ],
+            "pair_calls": 3
+          }
+        ]
+      }
+    },
+    "full-stack-ai-engineer": {
+      "fixed": {
+        "pool_overlap": 26,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 4,
+        "top_five_overlap_final": 4,
+        "shared_within_cluster_pairs": 88,
+        "shared_within_cluster_order_reversals": 9,
+        "common_pool_kendall_tau_b": 0.9446153846153846,
+        "pool_sizes": [
+          26,
+          26
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 24,
+        "pool_jaccard": 0.8275862068965517,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 48,
+        "shared_within_cluster_order_reversals": 23,
+        "common_pool_kendall_tau_b": 0.717391304347826,
+        "pool_sizes": [
+          25,
+          28
+        ],
+        "pair_calls": 6
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 23,
+          "pool_jaccard": 0.8214285714285714,
+          "top_five_overlap_base": 3,
+          "top_five_overlap_final": 3,
+          "shared_within_cluster_pairs": 28,
+          "shared_within_cluster_order_reversals": 17,
+          "common_pool_kendall_tau_b": 0.4545454545454546
+        },
+        {
+          "pool_overlap": 25,
+          "pool_jaccard": 0.8620689655172413,
+          "top_five_overlap_base": 3,
+          "top_five_overlap_final": 3,
+          "shared_within_cluster_pairs": 38,
+          "shared_within_cluster_order_reversals": 20,
+          "common_pool_kendall_tau_b": 0.5799999999999998
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 65
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:53:43.112419+00:00",
+          "2026-12-17T08:54:26.420427+00:00"
+        ],
+        "reported_input_tokens": 233869,
+        "reported_output_tokens": 62343
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.28535714285714286,
+              "study-002": 0.35321428571428576,
+              "study-003": 0.28214285714285714,
+              "study-004": 0.3891071428571428,
+              "study-005": 0.2764285714285714,
+              "study-006": 0.28339285714285717,
+              "study-007": 0.3364285714285714,
+              "study-008": 0.35285714285714287,
+              "study-009": 0.34375,
+              "study-010": 0.3,
+              "study-011": 0.1669642857142857,
+              "study-013": 0.37910714285714286,
+              "study-014": 0.3582142857142857,
+              "study-015": 0.33464285714285713,
+              "study-016": 0.23517857142857143,
+              "study-018": 0.29232142857142857,
+              "study-019": 0.40249999999999997,
+              "study-020": 0.43535714285714283,
+              "study-021": 0.2225,
+              "study-022": 0.3516071428571429,
+              "study-023": 0.3614285714285714,
+              "study-025": 0.3217857142857143,
+              "study-026": 0.3505357142857143,
+              "study-027": 0.17607142857142857,
+              "study-029": 0.30303571428571424,
+              "study-030": 0.3489285714285714
+            },
+            "adjusted": {
+              "study-001": 0.28535714285714286,
+              "study-002": 0.36321428571428577,
+              "study-003": 0.28214285714285714,
+              "study-004": 0.3891071428571428,
+              "study-005": 0.2764285714285714,
+              "study-006": 0.28339285714285717,
+              "study-007": 0.3364285714285714,
+              "study-008": 0.3638571428571429,
+              "study-009": 0.34375,
+              "study-010": 0.3,
+              "study-011": 0.1669642857142857,
+              "study-013": 0.37910714285714286,
+              "study-014": 0.3602142857142857,
+              "study-015": 0.33464285714285713,
+              "study-016": 0.23517857142857143,
+              "study-018": 0.29232142857142857,
+              "study-019": 0.40249999999999997,
+              "study-020": 0.43535714285714283,
+              "study-021": 0.2225,
+              "study-022": 0.3516071428571429,
+              "study-023": 0.3537619047619047,
+              "study-025": 0.3217857142857143,
+              "study-026": 0.3505357142857143,
+              "study-027": 0.17607142857142857,
+              "study-029": 0.30303571428571424,
+              "study-030": 0.3489285714285714
+            },
+            "clusters": [
+              [
+                "study-020",
+                "study-019",
+                "study-004"
+              ],
+              [
+                "study-013",
+                "study-023",
+                "study-014",
+                "study-002",
+                "study-008",
+                "study-022",
+                "study-026",
+                "study-030",
+                "study-009",
+                "study-007",
+                "study-015"
+              ],
+              [
+                "study-025",
+                "study-029",
+                "study-010",
+                "study-018",
+                "study-001",
+                "study-006",
+                "study-003",
+                "study-005"
+              ],
+              [
+                "study-016",
+                "study-021"
+              ],
+              [
+                "study-027",
+                "study-011"
+              ]
+            ],
+            "criteria": [
+              "Machine learning",
+              "Natural language processing",
+              "Applied AI",
+              "LLMs",
+              "Transformers",
+              "Embeddings",
+              "RAG",
+              "Fine-tuning",
+              "Prompt engineering",
+              "Vector databases",
+              "Model evaluation",
+              "Data quality",
+              "OpenAI API",
+              "Hugging Face",
+              "LangChain",
+              "TypeScript",
+              "Node.js",
+              "React",
+              "Redux",
+              "REST APIs",
+              "Message queues",
+              "Storage systems",
+              "RBAC",
+              "Encryption",
+              "Application security",
+              "Automated testing",
+              "Monitoring",
+              "Technical documentation"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.28946428571428573,
+              "study-002": 0.3573214285714286,
+              "study-003": 0.2830357142857143,
+              "study-004": 0.3891071428571428,
+              "study-005": 0.2744642857142857,
+              "study-006": 0.2876785714285714,
+              "study-007": 0.33232142857142855,
+              "study-008": 0.35000000000000003,
+              "study-009": 0.34071428571428575,
+              "study-010": 0.30142857142857143,
+              "study-011": 0.16178571428571428,
+              "study-013": 0.37607142857142856,
+              "study-014": 0.3619642857142857,
+              "study-015": 0.33999999999999997,
+              "study-016": 0.23339285714285715,
+              "study-018": 0.28928571428571426,
+              "study-019": 0.3983928571428571,
+              "study-020": 0.42928571428571427,
+              "study-021": 0.22214285714285714,
+              "study-022": 0.3514285714285714,
+              "study-023": 0.3605357142857143,
+              "study-025": 0.32196428571428576,
+              "study-026": 0.34839285714285717,
+              "study-027": 0.17946428571428572,
+              "study-029": 0.3028571428571429,
+              "study-030": 0.34607142857142853
+            },
+            "adjusted": {
+              "study-001": 0.28946428571428573,
+              "study-002": 0.36582142857142863,
+              "study-003": 0.2830357142857143,
+              "study-004": 0.3891071428571428,
+              "study-005": 0.2744642857142857,
+              "study-006": 0.2876785714285714,
+              "study-007": 0.33232142857142855,
+              "study-008": 0.35000000000000003,
+              "study-009": 0.34071428571428575,
+              "study-010": 0.30142857142857143,
+              "study-011": 0.16178571428571428,
+              "study-013": 0.37607142857142856,
+              "study-014": 0.356547619047619,
+              "study-015": 0.33999999999999997,
+              "study-016": 0.23339285714285715,
+              "study-018": 0.28928571428571426,
+              "study-019": 0.3983928571428571,
+              "study-020": 0.42928571428571427,
+              "study-021": 0.22214285714285714,
+              "study-022": 0.3606785714285714,
+              "study-023": 0.3590357142857143,
+              "study-025": 0.32196428571428576,
+              "study-026": 0.34839285714285717,
+              "study-027": 0.17946428571428572,
+              "study-029": 0.3028571428571429,
+              "study-030": 0.34607142857142853
+            },
+            "clusters": [
+              [
+                "study-020",
+                "study-019",
+                "study-004"
+              ],
+              [
+                "study-013",
+                "study-014",
+                "study-023",
+                "study-002",
+                "study-022",
+                "study-008",
+                "study-026",
+                "study-030",
+                "study-009",
+                "study-015",
+                "study-007"
+              ],
+              [
+                "study-025",
+                "study-029",
+                "study-010",
+                "study-001",
+                "study-018",
+                "study-006",
+                "study-003",
+                "study-005"
+              ],
+              [
+                "study-016",
+                "study-021"
+              ],
+              [
+                "study-027",
+                "study-011"
+              ]
+            ],
+            "criteria": [
+              "Machine learning",
+              "Natural language processing",
+              "Applied AI",
+              "LLMs",
+              "Transformers",
+              "Embeddings",
+              "RAG",
+              "Fine-tuning",
+              "Prompt engineering",
+              "Vector databases",
+              "Model evaluation",
+              "Data quality",
+              "OpenAI API",
+              "Hugging Face",
+              "LangChain",
+              "TypeScript",
+              "Node.js",
+              "React",
+              "Redux",
+              "REST APIs",
+              "Message queues",
+              "Storage systems",
+              "RBAC",
+              "Encryption",
+              "Application security",
+              "Automated testing",
+              "Monitoring",
+              "Technical documentation"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.3472916666666667,
+              "study-002": 0.319375,
+              "study-003": 0.31604166666666667,
+              "study-004": 0.31979166666666664,
+              "study-005": 0.314375,
+              "study-006": 0.310625,
+              "study-007": 0.3877083333333333,
+              "study-008": 0.3575,
+              "study-009": 0.37999999999999995,
+              "study-010": 0.33666666666666667,
+              "study-013": 0.3927083333333334,
+              "study-015": 0.32416666666666666,
+              "study-017": 0.2647916666666667,
+              "study-018": 0.29875,
+              "study-019": 0.43520833333333336,
+              "study-020": 0.419375,
+              "study-021": 0.25895833333333335,
+              "study-022": 0.310625,
+              "study-023": 0.34,
+              "study-025": 0.3466666666666667,
+              "study-026": 0.3127083333333333,
+              "study-027": 0.25354166666666667,
+              "study-028": 0.09166666666666667,
+              "study-029": 0.3120833333333333,
+              "study-030": 0.29854166666666665
+            },
+            "adjusted": {
+              "study-001": 0.3497916666666667,
+              "study-002": 0.319375,
+              "study-003": 0.31604166666666667,
+              "study-004": 0.31979166666666664,
+              "study-005": 0.314375,
+              "study-006": 0.310625,
+              "study-007": 0.3877083333333333,
+              "study-008": 0.36274999999999996,
+              "study-009": 0.3783333333333333,
+              "study-010": 0.33666666666666667,
+              "study-013": 0.3927083333333334,
+              "study-015": 0.32416666666666666,
+              "study-017": 0.2647916666666667,
+              "study-018": 0.29875,
+              "study-019": 0.43520833333333336,
+              "study-020": 0.419375,
+              "study-021": 0.25895833333333335,
+              "study-022": 0.310625,
+              "study-023": 0.34,
+              "study-025": 0.3439166666666667,
+              "study-026": 0.3127083333333333,
+              "study-027": 0.25354166666666667,
+              "study-028": 0.09166666666666667,
+              "study-029": 0.3120833333333333,
+              "study-030": 0.29854166666666665
+            },
+            "clusters": [
+              [
+                "study-019",
+                "study-020",
+                "study-013",
+                "study-007"
+              ],
+              [
+                "study-009",
+                "study-008",
+                "study-001",
+                "study-025",
+                "study-023",
+                "study-010"
+              ],
+              [
+                "study-015",
+                "study-004",
+                "study-002",
+                "study-003",
+                "study-005",
+                "study-026",
+                "study-029",
+                "study-006",
+                "study-022",
+                "study-018",
+                "study-030"
+              ],
+              [
+                "study-017",
+                "study-021",
+                "study-027"
+              ],
+              [
+                "study-028"
+              ]
+            ],
+            "criteria": [
+              "TypeScript",
+              "Node.js",
+              "React",
+              "Redux",
+              "REST APIs",
+              "Queueing",
+              "Storage Systems",
+              "RBAC",
+              "Encryption",
+              "Security",
+              "Automated Testing",
+              "Monitoring",
+              "Machine Learning",
+              "NLP",
+              "Transformers",
+              "Embeddings",
+              "RAG",
+              "Fine-tuning",
+              "Prompt Engineering",
+              "Vector Databases",
+              "OpenAI",
+              "Hugging Face",
+              "LangChain",
+              "Python"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.2876,
+              "study-002": 0.2774,
+              "study-003": 0.244,
+              "study-004": 0.2768,
+              "study-005": 0.278,
+              "study-006": 0.2768,
+              "study-007": 0.34120000000000006,
+              "study-008": 0.321,
+              "study-009": 0.3428,
+              "study-010": 0.2914,
+              "study-011": 0.1604,
+              "study-012": 0.1466,
+              "study-013": 0.3486,
+              "study-015": 0.3078,
+              "study-016": 0.1986,
+              "study-017": 0.2306,
+              "study-018": 0.263,
+              "study-019": 0.4106,
+              "study-020": 0.4354,
+              "study-021": 0.21880000000000002,
+              "study-022": 0.2842,
+              "study-023": 0.3136,
+              "study-024": 0.17079999999999998,
+              "study-025": 0.3396,
+              "study-026": 0.2928,
+              "study-027": 0.19580000000000003,
+              "study-029": 0.272,
+              "study-030": 0.295
+            },
+            "adjusted": {
+              "study-001": 0.2876,
+              "study-002": 0.2774,
+              "study-003": 0.244,
+              "study-004": 0.2768,
+              "study-005": 0.278,
+              "study-006": 0.2768,
+              "study-007": 0.34020000000000006,
+              "study-008": 0.321,
+              "study-009": 0.34954999999999997,
+              "study-010": 0.2914,
+              "study-011": 0.1604,
+              "study-012": 0.1466,
+              "study-013": 0.35135,
+              "study-015": 0.3078,
+              "study-016": 0.1986,
+              "study-017": 0.2306,
+              "study-018": 0.263,
+              "study-019": 0.4106,
+              "study-020": 0.4354,
+              "study-021": 0.21880000000000002,
+              "study-022": 0.2842,
+              "study-023": 0.3136,
+              "study-024": 0.17079999999999998,
+              "study-025": 0.33676666666666666,
+              "study-026": 0.2928,
+              "study-027": 0.19580000000000003,
+              "study-029": 0.272,
+              "study-030": 0.295
+            },
+            "clusters": [
+              [
+                "study-020",
+                "study-019"
+              ],
+              [
+                "study-013",
+                "study-009",
+                "study-007",
+                "study-025",
+                "study-008",
+                "study-023",
+                "study-015"
+              ],
+              [
+                "study-030",
+                "study-026",
+                "study-010",
+                "study-001",
+                "study-022",
+                "study-005",
+                "study-002",
+                "study-004",
+                "study-006",
+                "study-029",
+                "study-018"
+              ],
+              [
+                "study-003",
+                "study-017",
+                "study-021",
+                "study-016",
+                "study-027"
+              ],
+              [
+                "study-024",
+                "study-011",
+                "study-012"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "TypeScript",
+              "Node.js",
+              "React",
+              "Redux",
+              "REST APIs",
+              "Queueing",
+              "Storage Systems",
+              "RBAC",
+              "Encryption",
+              "Application Security",
+              "Machine Learning",
+              "Natural Language Processing",
+              "Transformers",
+              "Embeddings",
+              "RAG",
+              "Fine-Tuning",
+              "Prompt Engineering",
+              "OpenAI API",
+              "Hugging Face",
+              "LangChain",
+              "Vector Databases",
+              "Automated Testing",
+              "Monitoring",
+              "Technical Documentation"
+            ],
+            "pair_calls": 3
+          }
+        ]
+      }
+    },
+    "ml-engineer": {
+      "fixed": {
+        "pool_overlap": 28,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 72,
+        "shared_within_cluster_order_reversals": 4,
+        "common_pool_kendall_tau_b": 0.9788359788359787,
+        "pool_sizes": [
+          28,
+          28
+        ],
+        "pair_calls": 3
+      },
+      "refreshed": {
+        "pool_overlap": 26,
+        "pool_jaccard": 0.8666666666666667,
+        "top_five_overlap_base": 5,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 55,
+        "shared_within_cluster_order_reversals": 26,
+        "common_pool_kendall_tau_b": 0.8215384615384616,
+        "pool_sizes": [
+          26,
+          30
+        ],
+        "pair_calls": 3
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 26,
+          "pool_jaccard": 0.9285714285714286,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 55,
+          "shared_within_cluster_order_reversals": 23,
+          "common_pool_kendall_tau_b": 0.7107692307692308
+        },
+        {
+          "pool_overlap": 26,
+          "pool_jaccard": 0.8125,
+          "top_five_overlap_base": 5,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 28,
+          "shared_within_cluster_order_reversals": 13,
+          "common_pool_kendall_tau_b": 0.7784615384615385
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 62
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:54:02.652317+00:00",
+          "2026-12-17T08:54:41.679562+00:00"
+        ],
+        "reported_input_tokens": 189909,
+        "reported_output_tokens": 44504
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.1328947368421053,
+              "study-002": 0.4678947368421053,
+              "study-003": 0.07736842105263157,
+              "study-004": 0.4394736842105263,
+              "study-005": 0.5781578947368421,
+              "study-006": 0.1513157894736842,
+              "study-007": 0.45894736842105255,
+              "study-009": 0.1668421052631579,
+              "study-010": 0.07973684210526315,
+              "study-011": 0.12,
+              "study-012": 0.1336842105263158,
+              "study-013": 0.12605263157894736,
+              "study-014": 0.045789473684210526,
+              "study-015": 0.15447368421052632,
+              "study-016": 0.11236842105263156,
+              "study-017": 0.056842105263157895,
+              "study-018": 0.21526315789473682,
+              "study-021": 0.15210526315789474,
+              "study-022": 0.4978947368421052,
+              "study-023": 0.5221052631578947,
+              "study-024": 0.08157894736842106,
+              "study-025": 0.0581578947368421,
+              "study-026": 0.16078947368421054,
+              "study-027": 0.12421052631578947,
+              "study-028": 0.4807894736842105,
+              "study-029": 0.10394736842105264,
+              "study-031": 0.07157894736842106,
+              "study-032": 0.5726315789473685
+            },
+            "adjusted": {
+              "study-001": 0.1328947368421053,
+              "study-002": 0.4678947368421053,
+              "study-003": 0.07736842105263157,
+              "study-004": 0.4394736842105263,
+              "study-005": 0.5781578947368421,
+              "study-006": 0.1513157894736842,
+              "study-007": 0.45894736842105255,
+              "study-009": 0.1668421052631579,
+              "study-010": 0.07973684210526315,
+              "study-011": 0.12,
+              "study-012": 0.1336842105263158,
+              "study-013": 0.12605263157894736,
+              "study-014": 0.045789473684210526,
+              "study-015": 0.15447368421052632,
+              "study-016": 0.11236842105263156,
+              "study-017": 0.056842105263157895,
+              "study-018": 0.21526315789473682,
+              "study-021": 0.15210526315789474,
+              "study-022": 0.4978947368421052,
+              "study-023": 0.5221052631578947,
+              "study-024": 0.08157894736842106,
+              "study-025": 0.0581578947368421,
+              "study-026": 0.16078947368421054,
+              "study-027": 0.12421052631578947,
+              "study-028": 0.4807894736842105,
+              "study-029": 0.10394736842105264,
+              "study-031": 0.07157894736842106,
+              "study-032": 0.5726315789473685
+            },
+            "clusters": [
+              [
+                "study-005",
+                "study-032"
+              ],
+              [
+                "study-023",
+                "study-022",
+                "study-028"
+              ],
+              [
+                "study-002",
+                "study-007",
+                "study-004"
+              ],
+              [
+                "study-018",
+                "study-009"
+              ],
+              [
+                "study-026",
+                "study-015",
+                "study-021",
+                "study-006",
+                "study-012",
+                "study-001",
+                "study-013",
+                "study-027",
+                "study-011",
+                "study-016"
+              ],
+              [
+                "study-029",
+                "study-024",
+                "study-010",
+                "study-003",
+                "study-031",
+                "study-025",
+                "study-017"
+              ],
+              [
+                "study-014"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Machine Learning",
+              "Software Engineering",
+              "Feature Engineering",
+              "Statistical Modeling",
+              "Model Deployment",
+              "Natural Language Processing",
+              "Deep Learning",
+              "CNNs",
+              "RNNs",
+              "LSTMs",
+              "Reinforcement Learning",
+              "Data Engineering",
+              "AWS",
+              "SQL",
+              "Data Visualization",
+              "UI/UX",
+              "Human-Machine Interaction",
+              "Data Product Integration"
+            ],
+            "pair_calls": 0
+          },
+          {
+            "base": {
+              "study-001": 0.13157894736842105,
+              "study-002": 0.47236842105263155,
+              "study-003": 0.07473684210526316,
+              "study-004": 0.43447368421052635,
+              "study-005": 0.5760526315789474,
+              "study-006": 0.15026315789473685,
+              "study-007": 0.46552631578947373,
+              "study-009": 0.16526315789473686,
+              "study-010": 0.08,
+              "study-011": 0.11578947368421054,
+              "study-012": 0.1331578947368421,
+              "study-013": 0.12236842105263157,
+              "study-014": 0.04684210526315789,
+              "study-015": 0.15,
+              "study-016": 0.1118421052631579,
+              "study-017": 0.05842105263157895,
+              "study-018": 0.21473684210526317,
+              "study-021": 0.1513157894736842,
+              "study-022": 0.4976315789473684,
+              "study-023": 0.5210526315789474,
+              "study-024": 0.08289473684210526,
+              "study-025": 0.053947368421052626,
+              "study-026": 0.15973684210526318,
+              "study-027": 0.12421052631578947,
+              "study-028": 0.48315789473684206,
+              "study-029": 0.09789473684210527,
+              "study-031": 0.07315789473684212,
+              "study-032": 0.5731578947368421
+            },
+            "adjusted": {
+              "study-001": 0.13157894736842105,
+              "study-002": 0.4752850877192982,
+              "study-003": 0.07473684210526316,
+              "study-004": 0.43447368421052635,
+              "study-005": 0.5760526315789474,
+              "study-006": 0.15026315789473685,
+              "study-007": 0.46552631578947373,
+              "study-009": 0.16526315789473686,
+              "study-010": 0.08,
+              "study-011": 0.11578947368421054,
+              "study-012": 0.1331578947368421,
+              "study-013": 0.12236842105263157,
+              "study-014": 0.04684210526315789,
+              "study-015": 0.15,
+              "study-016": 0.1118421052631579,
+              "study-017": 0.05842105263157895,
+              "study-018": 0.21473684210526317,
+              "study-021": 0.1513157894736842,
+              "study-022": 0.4901315789473684,
+              "study-023": 0.5188026315789475,
+              "study-024": 0.08289473684210526,
+              "study-025": 0.053947368421052626,
+              "study-026": 0.15973684210526318,
+              "study-027": 0.12421052631578947,
+              "study-028": 0.48415789473684206,
+              "study-029": 0.09789473684210527,
+              "study-031": 0.07315789473684212,
+              "study-032": 0.5731578947368421
+            },
+            "clusters": [
+              [
+                "study-005",
+                "study-032"
+              ],
+              [
+                "study-023",
+                "study-022",
+                "study-028",
+                "study-002"
+              ],
+              [
+                "study-007",
+                "study-004"
+              ],
+              [
+                "study-018",
+                "study-009"
+              ],
+              [
+                "study-026",
+                "study-021",
+                "study-006",
+                "study-015",
+                "study-012",
+                "study-001",
+                "study-027",
+                "study-013",
+                "study-011",
+                "study-016"
+              ],
+              [
+                "study-029",
+                "study-024",
+                "study-010",
+                "study-003",
+                "study-031",
+                "study-017",
+                "study-025"
+              ],
+              [
+                "study-014"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Machine Learning",
+              "Software Engineering",
+              "Feature Engineering",
+              "Statistical Modeling",
+              "Model Deployment",
+              "Natural Language Processing",
+              "Deep Learning",
+              "CNNs",
+              "RNNs",
+              "LSTMs",
+              "Reinforcement Learning",
+              "Data Engineering",
+              "AWS",
+              "SQL",
+              "Data Visualization",
+              "UI/UX",
+              "Human-Machine Interaction",
+              "Data Product Integration"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.17093750000000002,
+              "study-002": 0.3965625,
+              "study-003": 0.148125,
+              "study-004": 0.380625,
+              "study-005": 0.5003125,
+              "study-006": 0.18375,
+              "study-009": 0.1653125,
+              "study-010": 0.18375,
+              "study-011": 0.213125,
+              "study-012": 0.1896875,
+              "study-013": 0.1696875,
+              "study-014": 0.1403125,
+              "study-015": 0.1728125,
+              "study-016": 0.17375,
+              "study-017": 0.12843749999999998,
+              "study-018": 0.2015625,
+              "study-021": 0.2025,
+              "study-022": 0.4615625,
+              "study-023": 0.42625,
+              "study-025": 0.115,
+              "study-026": 0.2090625,
+              "study-027": 0.1853125,
+              "study-028": 0.3978125,
+              "study-029": 0.16625,
+              "study-031": 0.108125,
+              "study-032": 0.613125
+            },
+            "adjusted": {
+              "study-001": 0.17093750000000002,
+              "study-002": 0.39668749999999997,
+              "study-003": 0.148125,
+              "study-004": 0.376375,
+              "study-005": 0.5003125,
+              "study-006": 0.18375,
+              "study-009": 0.1653125,
+              "study-010": 0.18375,
+              "study-011": 0.213125,
+              "study-012": 0.1896875,
+              "study-013": 0.1696875,
+              "study-014": 0.1403125,
+              "study-015": 0.1728125,
+              "study-016": 0.17375,
+              "study-017": 0.12843749999999998,
+              "study-018": 0.2015625,
+              "study-021": 0.2025,
+              "study-022": 0.4615625,
+              "study-023": 0.42400000000000004,
+              "study-025": 0.115,
+              "study-026": 0.2090625,
+              "study-027": 0.1853125,
+              "study-028": 0.4009375,
+              "study-029": 0.16625,
+              "study-031": 0.108125,
+              "study-032": 0.613125
+            },
+            "clusters": [
+              [
+                "study-032"
+              ],
+              [
+                "study-005",
+                "study-022"
+              ],
+              [
+                "study-023",
+                "study-028",
+                "study-002",
+                "study-004"
+              ],
+              [
+                "study-011",
+                "study-026",
+                "study-021",
+                "study-018",
+                "study-012",
+                "study-027",
+                "study-006",
+                "study-010",
+                "study-016",
+                "study-015",
+                "study-001",
+                "study-013",
+                "study-029",
+                "study-009"
+              ],
+              [
+                "study-003",
+                "study-014",
+                "study-017",
+                "study-025",
+                "study-031"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Machine Learning",
+              "Software Engineering",
+              "Feature Engineering",
+              "Deep Learning",
+              "CNNs",
+              "RNNs",
+              "LSTMs",
+              "Reinforcement Learning",
+              "Natural Language Processing",
+              "SQL",
+              "AWS",
+              "Data Engineering",
+              "Data Visualization",
+              "UI/UX",
+              "Manufacturing Processes"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.16411764705882353,
+              "study-002": 0.33794117647058824,
+              "study-003": 0.1611764705882353,
+              "study-004": 0.31941176470588234,
+              "study-005": 0.44676470588235295,
+              "study-006": 0.21382352941176472,
+              "study-008": 0.12323529411764707,
+              "study-009": 0.19470588235294117,
+              "study-010": 0.185,
+              "study-011": 0.24852941176470586,
+              "study-012": 0.15735294117647058,
+              "study-013": 0.1773529411764706,
+              "study-014": 0.1252941176470588,
+              "study-015": 0.19147058823529411,
+              "study-016": 0.16676470588235293,
+              "study-017": 0.14058823529411765,
+              "study-018": 0.22735294117647056,
+              "study-019": 0.23176470588235293,
+              "study-020": 0.21058823529411766,
+              "study-021": 0.21647058823529414,
+              "study-022": 0.4041176470588235,
+              "study-023": 0.3720588235294118,
+              "study-025": 0.10970588235294118,
+              "study-026": 0.25411764705882356,
+              "study-027": 0.18029411764705883,
+              "study-028": 0.39558823529411763,
+              "study-029": 0.165,
+              "study-030": 0.1526470588235294,
+              "study-031": 0.10352941176470588,
+              "study-032": 0.5697058823529412
+            },
+            "adjusted": {
+              "study-001": 0.16411764705882353,
+              "study-002": 0.33794117647058824,
+              "study-003": 0.1611764705882353,
+              "study-004": 0.31941176470588234,
+              "study-005": 0.44676470588235295,
+              "study-006": 0.21382352941176472,
+              "study-008": 0.12323529411764707,
+              "study-009": 0.19470588235294117,
+              "study-010": 0.185,
+              "study-011": 0.24852941176470586,
+              "study-012": 0.15735294117647058,
+              "study-013": 0.1773529411764706,
+              "study-014": 0.1252941176470588,
+              "study-015": 0.19147058823529411,
+              "study-016": 0.16676470588235293,
+              "study-017": 0.14058823529411765,
+              "study-018": 0.22735294117647056,
+              "study-019": 0.23176470588235293,
+              "study-020": 0.21058823529411766,
+              "study-021": 0.21647058823529414,
+              "study-022": 0.4041176470588235,
+              "study-023": 0.3720588235294118,
+              "study-025": 0.10970588235294118,
+              "study-026": 0.25411764705882356,
+              "study-027": 0.18029411764705883,
+              "study-028": 0.39558823529411763,
+              "study-029": 0.165,
+              "study-030": 0.1526470588235294,
+              "study-031": 0.10352941176470588,
+              "study-032": 0.5697058823529412
+            },
+            "clusters": [
+              [
+                "study-032"
+              ],
+              [
+                "study-005",
+                "study-022"
+              ],
+              [
+                "study-028",
+                "study-023"
+              ],
+              [
+                "study-002",
+                "study-004"
+              ],
+              [
+                "study-026",
+                "study-011",
+                "study-019",
+                "study-018",
+                "study-021",
+                "study-006",
+                "study-020"
+              ],
+              [
+                "study-009",
+                "study-015",
+                "study-010",
+                "study-027",
+                "study-013",
+                "study-016",
+                "study-029",
+                "study-001",
+                "study-003",
+                "study-012",
+                "study-030"
+              ],
+              [
+                "study-017",
+                "study-014",
+                "study-008",
+                "study-025",
+                "study-031"
+              ]
+            ],
+            "criteria": [
+              "Python",
+              "Machine Learning",
+              "Software Engineering",
+              "Feature Engineering",
+              "Natural Language Processing",
+              "Deep Learning",
+              "CNNs",
+              "RNNs",
+              "LSTMs",
+              "Reinforcement Learning",
+              "AWS",
+              "SQL",
+              "Data Engineering",
+              "Data Visualization",
+              "UI/UX",
+              "Manufacturing Processes",
+              "Stakeholder Communication"
+            ],
+            "pair_calls": 0
+          }
+        ]
+      }
+    },
+    "systems-infrastructure-engineer": {
+      "fixed": {
+        "pool_overlap": 17,
+        "pool_jaccard": 1.0,
+        "top_five_overlap_base": 3,
+        "top_five_overlap_final": 5,
+        "shared_within_cluster_pairs": 68,
+        "shared_within_cluster_order_reversals": 8,
+        "common_pool_kendall_tau_b": 0.8823529411764705,
+        "pool_sizes": [
+          17,
+          17
+        ],
+        "pair_calls": 6
+      },
+      "refreshed": {
+        "pool_overlap": 10,
+        "pool_jaccard": 0.7142857142857143,
+        "top_five_overlap_base": 4,
+        "top_five_overlap_final": 3,
+        "shared_within_cluster_pairs": 10,
+        "shared_within_cluster_order_reversals": 3,
+        "common_pool_kendall_tau_b": 0.7333333333333333,
+        "pool_sizes": [
+          10,
+          14
+        ],
+        "pair_calls": 6
+      },
+      "fixed_vs_refreshed": [
+        {
+          "pool_overlap": 10,
+          "pool_jaccard": 0.5882352941176471,
+          "top_five_overlap_base": 2,
+          "top_five_overlap_final": 3,
+          "shared_within_cluster_pairs": 16,
+          "shared_within_cluster_order_reversals": 7,
+          "common_pool_kendall_tau_b": 0.4666666666666666
+        },
+        {
+          "pool_overlap": 13,
+          "pool_jaccard": 0.7222222222222222,
+          "top_five_overlap_base": 3,
+          "top_five_overlap_final": 5,
+          "shared_within_cluster_pairs": 24,
+          "shared_within_cluster_order_reversals": 9,
+          "common_pool_kendall_tau_b": 0.5128205128205127
+        }
+      ],
+      "request_journal": {
+        "attempts_by_status": [
+          {
+            "model": "deepseek-flash",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "model": "jev-1.14.0",
+            "status": "ok",
+            "count": 36
+          }
+        ],
+        "utc_window": [
+          "2026-12-17T08:54:09.493530+00:00",
+          "2026-12-17T08:54:38.776650+00:00"
+        ],
+        "reported_input_tokens": 99843,
+        "reported_output_tokens": 23587
+      },
+      "replay": {
+        "fixed": [
+          {
+            "base": {
+              "study-001": 0.21522727272727274,
+              "study-002": 0.26272727272727275,
+              "study-003": 0.15727272727272726,
+              "study-004": 0.2334090909090909,
+              "study-005": 0.2561363636363636,
+              "study-006": 0.2265909090909091,
+              "study-007": 0.25522727272727275,
+              "study-008": 0.22113636363636366,
+              "study-009": 0.21772727272727274,
+              "study-010": 0.17977272727272728,
+              "study-011": 0.22022727272727272,
+              "study-013": 0.22249999999999998,
+              "study-014": 0.22886363636363638,
+              "study-015": 0.18818181818181817,
+              "study-016": 0.22863636363636364,
+              "study-017": 0.21204545454545454,
+              "study-018": 0.15545454545454546
+            },
+            "adjusted": {
+              "study-001": 0.21522727272727274,
+              "study-002": 0.26272727272727275,
+              "study-003": 0.15727272727272726,
+              "study-004": 0.2316590909090909,
+              "study-005": 0.2561363636363636,
+              "study-006": 0.2245909090909091,
+              "study-007": 0.25522727272727275,
+              "study-008": 0.22113636363636366,
+              "study-009": 0.21772727272727274,
+              "study-010": 0.17977272727272728,
+              "study-011": 0.22022727272727272,
+              "study-013": 0.22249999999999998,
+              "study-014": 0.2267386363636364,
+              "study-015": 0.18818181818181817,
+              "study-016": 0.23263636363636364,
+              "study-017": 0.21204545454545454,
+              "study-018": 0.15545454545454546
+            },
+            "clusters": [
+              [
+                "study-002",
+                "study-005",
+                "study-007",
+                "study-004",
+                "study-014",
+                "study-016",
+                "study-006",
+                "study-013",
+                "study-008",
+                "study-011",
+                "study-009",
+                "study-001"
+              ],
+              [
+                "study-017",
+                "study-015",
+                "study-010"
+              ],
+              [
+                "study-003",
+                "study-018"
+              ]
+            ],
+            "criteria": [
+              "Java",
+              "Python",
+              "Go",
+              "Scala",
+              "Distributed systems",
+              "Backend infrastructure",
+              "Backend APIs",
+              "API design",
+              "Distributed algorithms",
+              "Data replication",
+              "Relational databases",
+              "Hadoop",
+              "MapReduce",
+              "YARN",
+              "HDFS",
+              "Hive",
+              "Spark",
+              "Presto",
+              "Kubernetes",
+              "gRPC",
+              "GraphQL",
+              "Azure"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.2168181818181818,
+              "study-002": 0.26,
+              "study-003": 0.1593181818181818,
+              "study-004": 0.2284090909090909,
+              "study-005": 0.25727272727272726,
+              "study-006": 0.22863636363636364,
+              "study-007": 0.25386363636363635,
+              "study-008": 0.22454545454545452,
+              "study-009": 0.22,
+              "study-010": 0.18363636363636363,
+              "study-011": 0.22022727272727272,
+              "study-013": 0.2240909090909091,
+              "study-014": 0.2281818181818182,
+              "study-015": 0.18545454545454546,
+              "study-016": 0.22840909090909092,
+              "study-017": 0.21181818181818182,
+              "study-018": 0.15545454545454546
+            },
+            "adjusted": {
+              "study-001": 0.2168181818181818,
+              "study-002": 0.26,
+              "study-003": 0.1593181818181818,
+              "study-004": 0.2345340909090909,
+              "study-005": 0.25727272727272726,
+              "study-006": 0.21738636363636363,
+              "study-007": 0.25386363636363635,
+              "study-008": 0.22454545454545452,
+              "study-009": 0.22,
+              "study-010": 0.18363636363636363,
+              "study-011": 0.22022727272727272,
+              "study-013": 0.2240909090909091,
+              "study-014": 0.2221818181818182,
+              "study-015": 0.18545454545454546,
+              "study-016": 0.23090909090909092,
+              "study-017": 0.21181818181818182,
+              "study-018": 0.15545454545454546
+            },
+            "clusters": [
+              [
+                "study-002",
+                "study-005",
+                "study-007",
+                "study-006",
+                "study-016",
+                "study-004",
+                "study-014",
+                "study-008",
+                "study-013",
+                "study-011",
+                "study-009",
+                "study-001",
+                "study-017"
+              ],
+              [
+                "study-015",
+                "study-010",
+                "study-003",
+                "study-018"
+              ]
+            ],
+            "criteria": [
+              "Java",
+              "Python",
+              "Go",
+              "Scala",
+              "Distributed systems",
+              "Backend infrastructure",
+              "Backend APIs",
+              "API design",
+              "Distributed algorithms",
+              "Data replication",
+              "Relational databases",
+              "Hadoop",
+              "MapReduce",
+              "YARN",
+              "HDFS",
+              "Hive",
+              "Spark",
+              "Presto",
+              "Kubernetes",
+              "gRPC",
+              "GraphQL",
+              "Azure"
+            ],
+            "pair_calls": 3
+          }
+        ],
+        "refreshed": [
+          {
+            "base": {
+              "study-001": 0.2785294117647059,
+              "study-003": 0.20382352941176474,
+              "study-004": 0.24558823529411763,
+              "study-005": 0.3158823529411765,
+              "study-007": 0.28441176470588236,
+              "study-008": 0.24323529411764705,
+              "study-009": 0.24588235294117644,
+              "study-013": 0.24794117647058822,
+              "study-014": 0.22088235294117647,
+              "study-016": 0.30176470588235293
+            },
+            "adjusted": {
+              "study-001": 0.2785294117647059,
+              "study-003": 0.20382352941176474,
+              "study-004": 0.24508823529411763,
+              "study-005": 0.3158823529411765,
+              "study-007": 0.28441176470588236,
+              "study-008": 0.23223529411764704,
+              "study-009": 0.24563235294117644,
+              "study-013": 0.2518578431372549,
+              "study-014": 0.22088235294117647,
+              "study-016": 0.30176470588235293
+            },
+            "clusters": [
+              [
+                "study-005",
+                "study-016",
+                "study-007",
+                "study-001"
+              ],
+              [
+                "study-013",
+                "study-009",
+                "study-004",
+                "study-008",
+                "study-014",
+                "study-003"
+              ]
+            ],
+            "criteria": [
+              "Distributed Systems",
+              "Backend Systems Infrastructure",
+              "Java",
+              "Python",
+              "Go",
+              "Scala",
+              "Kubernetes",
+              "gRPC",
+              "GraphQL",
+              "Hadoop",
+              "Spark",
+              "Presto",
+              "Hive",
+              "Relational Databases",
+              "Open Source Contribution",
+              "Azure",
+              "Mentoring"
+            ],
+            "pair_calls": 3
+          },
+          {
+            "base": {
+              "study-001": 0.33825,
+              "study-002": 0.34175,
+              "study-003": 0.24874999999999997,
+              "study-004": 0.33799999999999997,
+              "study-005": 0.35625,
+              "study-007": 0.33775,
+              "study-008": 0.29300000000000004,
+              "study-009": 0.3035,
+              "study-010": 0.32075,
+              "study-012": 0.08925000000000001,
+              "study-013": 0.3425,
+              "study-014": 0.29325,
+              "study-015": 0.2945,
+              "study-016": 0.36675
+            },
+            "adjusted": {
+              "study-001": 0.32625,
+              "study-002": 0.34325,
+              "study-003": 0.24874999999999997,
+              "study-004": 0.34312499999999996,
+              "study-005": 0.35625,
+              "study-007": 0.35,
+              "study-008": 0.29300000000000004,
+              "study-009": 0.3035,
+              "study-010": 0.32075,
+              "study-012": 0.08925000000000001,
+              "study-013": 0.3425,
+              "study-014": 0.29325,
+              "study-015": 0.2945,
+              "study-016": 0.36675
+            },
+            "clusters": [
+              [
+                "study-016",
+                "study-005",
+                "study-013",
+                "study-002",
+                "study-001",
+                "study-004",
+                "study-007",
+                "study-010"
+              ],
+              [
+                "study-009",
+                "study-015",
+                "study-014",
+                "study-008"
+              ],
+              [
+                "study-003"
+              ],
+              [
+                "study-012"
+              ]
+            ],
+            "criteria": [
+              "Distributed Systems",
+              "Backend Systems Infrastructure",
+              "Java",
+              "Python",
+              "Go",
+              "Scala",
+              "API Design",
+              "Large-Scale Systems",
+              "Databases",
+              "Hadoop",
+              "Spark",
+              "Hive",
+              "Presto",
+              "Kubernetes",
+              "gRPC",
+              "GraphQL",
+              "Azure",
+              "Open-Source Contribution",
+              "Open-Source Governance",
+              "Mentorship"
+            ],
+            "pair_calls": 3
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "fixed": {
+      "total_observations": 462,
+      "mean_pool_jaccard": 1.0,
+      "roles_with_changed_top_five": 2,
+      "shared_within_cluster_pairs": 842,
+      "shared_within_cluster_order_reversals": 51,
+      "pair_calls": 54
+    },
+    "refreshed": {
+      "total_observations": 400,
+      "mean_pool_jaccard": 0.8258827188137533,
+      "roles_with_changed_top_five": 6,
+      "shared_within_cluster_pairs": 295,
+      "shared_within_cluster_order_reversals": 120,
+      "pair_calls": 37
+    }
+  }
+}

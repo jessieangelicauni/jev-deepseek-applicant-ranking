@@ -1,0 +1,171 @@
+{
+  "input_hash": "6e4f0dc038f0ee87",
+  "value": {
+    "id": "ai-automation-specialist",
+    "raw_text": "AI Automation Specialist\n\nAt Foley, we are revolutionizing the way companies recruit, screen, and monitor drivers. This is an exciting time for us as we scale our B2B vertical SaaS business and modernize our products for the future. If you are a strategic thinker who thrives in complexity, is energized by impact, and wants to work with a team passionate about building great products and helping customers, we would love to talk to you.\n\nWe believe in Teammateship, Grit, and Innovation... our core values. Whether collaborating internally or assisting customers, we approach every challenge with humor, optimism, and a commitment to success.\n\nAI AUTOMATION SPECIALIST (Entry-Level)\n\nWe are looking for a motivated and innovative AI Automation Specialist to join our dynamic team. This role is perfect for recent graduates and those with less than 2 years of experience who are eager to dive into the world of AI and automation. You will have the opportunity to work with cutting-edge technologies and contribute to meaningful projects that enhance productivity and customer experience.\n\nThis is a REMOTE option - Those residing in AZ, CT, FL, GA, IL, IN, MA, NE, NH, NJ, NY, NC, PA, SC, TN, TX, & WI are welcome to apply!\n\nCompensation for this position starts at $75,000\n\nWhat You Will Do\n\n\nAssist in Designing and Developing: Help design and develop AI-driven automation workflows to streamline operations and improve efficiency\nLeverage Large Language Models: Use tools like OpenAI, GPT, or create intelligent solutions for task automation and enhanced communication interfaces\nSupport Integration: Work on integrating AI solutions into existing chat systems, phone systems, or other tools to provide seamless and intuitive user experiences\nCollaborate with Teams: Partner with cross-functional teams to identify automation opportunities and implement AI solutions tailored to business needs\nMonitor and Evaluate: Help monitor, evaluate, and fine-tune AI models and automation processes to ensure they perform optimally\nStay Updated: Keep up with the latest advancements in AI and machine learning technologies to propose innovative solutions\nDocument Processes: Document workflows, processes, and system integrations for future reference and scalability\nExplore New Technologies: Investigate and suggest new technologies to implement efficiencies in our environment\n\n\n\nWhat We'd Like You To Have\n\n\nBasic Understanding of AI: A foundational knowledge of AI technologies, particularly Large Language Models and their applications\nProgramming Skills: Basic programming skills in Python, Java, or other relevant languages\nInterest in NLP: An interest in natural language processing (NLP) and conversational AI\nProblem-Solving Skills: Strong problem-solving skills and the ability to work in fast-paced environments\nWillingness to Learn: A strong desire to learn and stay updated on the latest AI advancements\nPassion for Automation: A passion for creating intelligent automation systems\nCloud Platform Knowledge: Familiarity with cloud platforms (e.g., AWS, Google Cloud, or Azure) and their AI offerings is a plus\nData Analysis Skills: A Basic understanding of data analysis and visualization tools is a plus\nCustomer-Facing AI Experience: Prior experience with customer-facing AI applications, such as chatbots or virtual assistants, is a plus\n\n\nIf you are excited about this opportunity and believe your skills and experiences align with our needs, please submit your resume and a cover letter detailing your qualifications and interest in the role.\n\nWe look forward to welcoming an AI Automation Specialist who will help us unlock new possibilities through the power of AI!\n\nWhat You'll Love About Foley\n\nThe People: Our close-knit, exceptionally talented teams are the heart of Foley. Our employees and customers consistently highlight our team spirit. Check out our customer feedback on Trustpilot.\n\nOutstanding Benefits: Choose from 3 medical plans, 2 levels of dental, and 2 levels of vision plans. Enjoy generous vacation, sick, and personal time off, plus a 401K plan with a match. We support your well-being so you can live your best life.\n\nIdeas Over Egos: In our entrepreneurial environment, you have the freedom to explore new ideas and approaches, backed by a collaborative team.\n\nProfessional Growth: We prioritize internal growth and encourage employees to apply for new opportunities. Our People Operations team is here to help you plan and achieve your career goals.\n\nOur Environment: We celebrate success and believe in transparency and teamwork. We invest in collaboration tools to ensure face-to-face interactions, even in a virtual space. Many of our roles are remote, but we ensure our employees remain engaged and connected.\n\nWhat We Do, How We Do It\n\nMany companies handle recruitment, background screening, and regulatory management in a fragmented way, using different vendors for recruitment, screening, and regulatory requirements. This approach is inefficient, costly, and increases the risk of overlooking important details.\n\nAt Foley, we offer a seamless platform that manages recruitment, screening, and regulatory requirements under one roof. By integrating powerful technology with our deep expertise, we provide a comprehensive and superior experience for our customers.\n\nWhere We're Headed\n\nWe are continuously developing new solutions to address future challenges in recruitment, screening, and regulatory management. Our focus is on leveraging extensive data collection and innovative technologies, such as predictive analytics, to identify top talent and assess company risks. Our goal is to deliver cutting-edge solutions that drive success.\n\nWhat It's Like To Work With Us\n\n\nDiving Deep: Become an expert in a niche industry\nContinual Growth: Advance your career and skills\nLifelong Friends: Build lasting relationships along the way\n\n\nWe are a 250+ person company on the brink of explosive growth, thanks to our AI-powered technology and predictive analytics. If you're ready to join our journey, visit us at www.foleyservices.com\n\nKeywords:\n\nEntry-Level AI Automation Specialist\n\nJunior AI Systems Specialist\n\nGraduate AI Integration Specialist\n\nAI Operations Engineer\n\nAI Systems Specialist\n\nOperations Automation Analyst\n\nProcess Automation Specialist\n\nAI Integration Specialist\n\nAI Solutions Specialist\n\nAI and Machine Learning Operations Analyst\n\nOperations Data Scientist\nShow more",
+    "technical_skills": [
+      "Python",
+      "Java",
+      "Large Language Models",
+      "OpenAI API",
+      "GPT",
+      "Natural Language Processing",
+      "Conversational AI",
+      "Workflow Automation",
+      "Chatbot Development",
+      "Virtual Assistants",
+      "API Integration",
+      "Telephony Integration",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Data Analysis",
+      "Data Visualization",
+      "Machine Learning",
+      "Predictive Analytics",
+      "Prompt Engineering"
+    ],
+    "evaluation_criteria": [
+      {
+        "label": "Python",
+        "instructions": "Look for Python used in scripts, coursework, AI/automation projects, or internships; entry-level candidates need demonstrable coding fundamentals, not years of production ownership.",
+        "strong": "CV shows Python projects or internship work such as automation scripts, LLM API calls, or data processing with clear candidate contribution.",
+        "partial": "Python is listed as coursework or basic familiarity, but there is little evidence of applied use beyond tutorials.",
+        "none": "No Python mention, or only a language list without context."
+      },
+      {
+        "label": "Java",
+        "instructions": "Judge Java as an alternative programming foundation; accept academic or entry-level project evidence, not necessarily AI-specific Java.",
+        "strong": "CV includes Java coursework, project, or internship where the candidate wrote or maintained working code.",
+        "partial": "Java is listed as a class or beginner skill with no project detail.",
+        "none": "No Java mention."
+      },
+      {
+        "label": "Large Language Models",
+        "instructions": "Assess foundational understanding of LLMs and practical use in automation tasks, such as API-based LLM workflows or prompt-driven prototypes.",
+        "strong": "CV demonstrates hands-on LLM project or internship work: built or integrated an LLM-based workflow, evaluated outputs, or used prompts for automation.",
+        "partial": "Mentions LLM coursework, self-study, or simple experimentation but gives limited implementation detail.",
+        "none": "No LLM exposure, or only a vague claim of AI familiarity."
+      },
+      {
+        "label": "OpenAI API",
+        "instructions": "Look for direct use of OpenAI API or tools in projects, scripts, or automation prototypes; entry-level evidence may be a personal or academic integration.",
+        "strong": "CV shows a project calling the OpenAI API for automation, chat, or LLM features with described implementation.",
+        "partial": "Lists OpenAI as a familiar tool or completed tutorial, without a concrete integration.",
+        "none": "No OpenAI API or tool mention."
+      },
+      {
+        "label": "GPT",
+        "instructions": "Judge familiarity with the GPT model family for task automation or communication interfaces, distinguishing tutorial use from applied prototyping.",
+        "strong": "CV describes building a GPT-powered chatbot, workflow, or automation prototype and what it accomplished.",
+        "partial": "Mentions using GPT in coursework or experiments but lacks project outcome or implementation detail.",
+        "none": "No GPT mention."
+      },
+      {
+        "label": "Natural Language Processing",
+        "instructions": "Assess NLP interest and foundational concepts relevant to conversational AI; entry-level candidates may show coursework or small NLP projects.",
+        "strong": "CV shows NLP coursework, project, or internship involving text processing, classification, or conversational data.",
+        "partial": "Expresses interest in NLP or lists a related class but no applied NLP project.",
+        "none": "No NLP interest, coursework, or project evidence."
+      },
+      {
+        "label": "Conversational AI",
+        "instructions": "Look for exposure to conversational AI concepts or tools, especially for chat or voice interfaces; entry-level can be academic or hobby projects.",
+        "strong": "CV includes a conversational AI project or internship, such as dialogue flow, chatbot, or virtual assistant prototype.",
+        "partial": "Mentions interest or coursework in conversational AI but gives limited hands-on evidence.",
+        "none": "No conversational AI mention."
+      },
+      {
+        "label": "Workflow Automation",
+        "instructions": "Judge ability to design or assist with automation workflows that streamline operations; entry-level evidence may be scripts or no-code workflow projects.",
+        "strong": "CV shows a concrete automation workflow built, such as a script, no-code automation, or orchestration with a time-saving or process outcome.",
+        "partial": "Mentions automation interest or a class exercise but no implemented workflow.",
+        "none": "No workflow automation evidence."
+      },
+      {
+        "label": "Chatbot Development",
+        "instructions": "Assess customer-facing chatbot experience as a plus; entry-level candidates may show class, hackathon, or personal chatbot projects.",
+        "strong": "CV describes building or contributing to a chatbot with user interaction, integration, or evaluation details.",
+        "partial": "Mentions a chatbot tutorial or coursework but not a functional project.",
+        "none": "No chatbot development evidence."
+      },
+      {
+        "label": "Virtual Assistants",
+        "instructions": "Look for familiarity with virtual assistant applications as customer-facing AI examples; entry-level exposure can be coursework or a prototype.",
+        "strong": "CV includes a virtual assistant prototype, internship, or integration work with a defined user flow.",
+        "partial": "Mentions virtual assistants in coursework or states interest only.",
+        "none": "No virtual assistant evidence."
+      },
+      {
+        "label": "API Integration",
+        "instructions": "Evaluate experience connecting AI solutions into existing systems via APIs; entry-level can be small integrations in projects.",
+        "strong": "CV shows an API integration project, such as connecting an LLM or automation service to another tool, with endpoints or auth basics.",
+        "partial": "Mentions API usage in coursework or a tutorial but gives limited implementation detail.",
+        "none": "No API integration evidence."
+      },
+      {
+        "label": "Telephony Integration",
+        "instructions": "Judge familiarity integrating with phone systems or telephony, a bonus for seamless voice experiences; entry-level exposure may be coursework or lab work.",
+        "strong": "CV shows project or internship work integrating telephony or voice systems with software.",
+        "partial": "Mentions phone systems or telephony interest, or basic exposure without integration detail.",
+        "none": "No telephony or phone-system integration evidence."
+      },
+      {
+        "label": "AWS",
+        "instructions": "Assess familiarity with AWS and its AI offerings as a plus; entry-level can be cloud coursework, certifications, or small deployments.",
+        "strong": "CV shows an AWS project, certification, or internship using AWS services, especially AI/ML or compute.",
+        "partial": "Mentions AWS coursework or familiarity but provides little applied evidence.",
+        "none": "No AWS mention."
+      },
+      {
+        "label": "Google Cloud",
+        "instructions": "Assess familiarity with Google Cloud and its AI offerings as a plus; entry-level evidence may be coursework, labs, or small projects.",
+        "strong": "CV shows a Google Cloud project, certification, or lab work involving cloud or AI services.",
+        "partial": "Mentions Google Cloud familiarity or coursework with limited hands-on detail.",
+        "none": "No Google Cloud mention."
+      },
+      {
+        "label": "Azure",
+        "instructions": "Assess familiarity with Azure and its AI offerings as a plus; entry-level candidates may show academic cloud labs or certifications.",
+        "strong": "CV shows an Azure project, certification, or internship using Azure services.",
+        "partial": "Mentions Azure coursework or familiarity without an applied project.",
+        "none": "No Azure mention."
+      },
+      {
+        "label": "Data Analysis",
+        "instructions": "Judge basic data analysis ability for monitoring and evaluating AI model performance; entry-level can be coursework or small analyses.",
+        "strong": "CV shows a data analysis project or internship using datasets, metrics, or model evaluation.",
+        "partial": "Mentions data analysis coursework or basic spreadsheet/statistics exposure.",
+        "none": "No data analysis evidence."
+      },
+      {
+        "label": "Data Visualization",
+        "instructions": "Look for basic visualization tool experience to communicate AI or automation results; entry-level may be class dashboards or project charts.",
+        "strong": "CV shows a visualization project using a named tool, such as Tableau, Power BI, or matplotlib, tied to analysis.",
+        "partial": "Mentions visualization familiarity or coursework but no concrete output.",
+        "none": "No data visualization evidence."
+      },
+      {
+        "label": "Machine Learning",
+        "instructions": "Assess foundational ML knowledge relevant to AI automation; entry-level candidates may have coursework or small predictive modeling projects.",
+        "strong": "CV shows ML coursework, project, or internship with model training, evaluation, or application.",
+        "partial": "Mentions ML interest or a class but gives limited hands-on modeling evidence.",
+        "none": "No machine learning evidence."
+      },
+      {
+        "label": "Predictive Analytics",
+        "instructions": "Consider predictive analytics exposure a plus for understanding Foley's data-driven direction; entry-level evidence may be academic projects.",
+        "strong": "CV includes a predictive analytics project or internship applying models to forecast or score outcomes.",
+        "partial": "Mentions predictive analytics coursework or interest only.",
+        "none": "No predictive analytics evidence."
+      },
+      {
+        "label": "Prompt Engineering",
+        "instructions": "Since the role uses LLMs for automation and communication, look for prompt design experience; entry-level can be experiments or project prompts.",
+        "strong": "CV demonstrates prompt engineering with iterative LLM outputs, evaluation, or an automation use case.",
+        "partial": "Mentions prompt experimentation or LLM use without describing prompt design or evaluation.",
+        "none": "No prompt engineering evidence."
+      }
+    ]
+  }
+}

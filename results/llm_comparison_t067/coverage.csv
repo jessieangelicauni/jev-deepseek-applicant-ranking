@@ -1,0 +1,11 @@
+job,n_pool,n_compared,n_criterion_decisions,status
+ai-automation-specialist,21,21,420,complete
+analytics-engineer,14,14,378,complete
+cloud-engineer,10,10,190,complete
+data-analyst,10,10,160,complete
+data-engineer,56,56,1344,complete
+data-scientist,27,27,459,complete
+devops-engineer,22,22,572,complete
+full-stack-ai-engineer,26,26,728,complete
+ml-engineer,28,28,532,complete
+systems-infrastructure-engineer,17,17,374,complete

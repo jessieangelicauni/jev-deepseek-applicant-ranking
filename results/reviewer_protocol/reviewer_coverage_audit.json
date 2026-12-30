@@ -1,0 +1,1512 @@
+{
+  "gate": {
+    "roles": {
+      "ai-automation-specialist": {
+        "0.64": {
+          "retained": 65,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 21,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 9,
+          "reference_top_five_fraction": 1.0
+        }
+      },
+      "analytics-engineer": {
+        "0.64": {
+          "retained": 54,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 14,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 8,
+          "reference_top_five_fraction": 1.0
+        }
+      },
+      "cloud-engineer": {
+        "0.64": {
+          "retained": 18,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 10,
+          "reference_top_five_fraction": 0.8
+        },
+        "0.7": {
+          "retained": 5,
+          "reference_top_five_fraction": 0.6
+        }
+      },
+      "data-analyst": {
+        "0.64": {
+          "retained": 31,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 10,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 5,
+          "reference_top_five_fraction": 0.8
+        }
+      },
+      "data-engineer": {
+        "0.64": {
+          "retained": 63,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 56,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 36,
+          "reference_top_five_fraction": 1.0
+        }
+      },
+      "data-scientist": {
+        "0.64": {
+          "retained": 50,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 27,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 6,
+          "reference_top_five_fraction": 0.8
+        }
+      },
+      "devops-engineer": {
+        "0.64": {
+          "retained": 24,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 22,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 18,
+          "reference_top_five_fraction": 0.5599999999999999
+        }
+      },
+      "full-stack-ai-engineer": {
+        "0.64": {
+          "retained": 45,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 26,
+          "reference_top_five_fraction": 0.8
+        },
+        "0.7": {
+          "retained": 19,
+          "reference_top_five_fraction": 0.8
+        }
+      },
+      "ml-engineer": {
+        "0.64": {
+          "retained": 59,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 28,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 9,
+          "reference_top_five_fraction": 1.0
+        }
+      },
+      "systems-infrastructure-engineer": {
+        "0.64": {
+          "retained": 47,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.67": {
+          "retained": 17,
+          "reference_top_five_fraction": 1.0
+        },
+        "0.7": {
+          "retained": 10,
+          "reference_top_five_fraction": 0.9333333333333333
+        }
+      }
+    },
+    "tiers": {
+      "short": {
+        "cvs": 33,
+        "retained_per_threshold": {
+          "0.64": 112,
+          "0.67": 60,
+          "0.7": 28
+        },
+        "role_cv_denominator": 330
+      },
+      "medium": {
+        "cvs": 33,
+        "retained_per_threshold": {
+          "0.64": 165,
+          "0.67": 79,
+          "0.7": 39
+        },
+        "role_cv_denominator": 330
+      },
+      "long": {
+        "cvs": 34,
+        "retained_per_threshold": {
+          "0.64": 179,
+          "0.67": 92,
+          "0.7": 58
+        },
+        "role_cv_denominator": 340
+      }
+    },
+    "mean_model_reference_retention": {
+      "0.64": 1.0,
+      "0.67": 0.96,
+      "0.7": 0.8493333333333334
+    },
+    "encoder_revision": "e9b6763023c676ca8431644204f50c2b100d9aab"
+  },
+  "excerpt": {
+    "sample": 117,
+    "excerpt_present": 59,
+    "supports_assigned_strength": 28,
+    "sample_policy": "Up to three records per role, positive label, and excerpt-presence stratum",
+    "roles": 10,
+    "records": [
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ai-automation-specialist",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "analytics-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "cloud-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-analyst",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "data-scientist",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "devops-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "strong",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "full-stack-ai-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "ml-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": true
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "partial",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "none",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": true,
+        "deepseek_excerpt_strength": "partial",
+        "supports_assigned_strength": false
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      },
+      {
+        "role": "systems-infrastructure-engineer",
+        "assigned_strength": "strong",
+        "excerpt_present": false,
+        "deepseek_excerpt_strength": null,
+        "supports_assigned_strength": null
+      }
+    ],
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 59
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T08:55:19.543802+00:00",
+        "2026-12-17T08:55:46.232390+00:00"
+      ],
+      "reported_input_tokens": 10511,
+      "reported_output_tokens": 472
+    }
+  },
+  "frozen_input_manifest": {
+    "cv": [
+      {
+        "path": "cv/cv_00201.pdf",
+        "sha256": "e64e5bdf4030c7bbbd1a94e70913fdf0d0c335651de39906258f6be5cfa3070f"
+      },
+      {
+        "path": "cv/cv_00202.pdf",
+        "sha256": "04f8d316cc3d140e2ee8b117f7b12084a300465160363f6ae2c40d10d6f4f213"
+      },
+      {
+        "path": "cv/cv_00203.pdf",
+        "sha256": "7b0d8a3327d794face044c74298be641bb8ccc7825ead74e43126d1e6b704a44"
+      },
+      {
+        "path": "cv/cv_00204.pdf",
+        "sha256": "b3b981c3dd07e1d1aa9e30a93d057aea18bff39c4598d27295a911752447fa6a"
+      },
+      {
+        "path": "cv/cv_00205.pdf",
+        "sha256": "43650ba482e70122c4d682cb7e6097bd37e9b4a1fddf108e19263d8cd51a3624"
+      },
+      {
+        "path": "cv/cv_00206.pdf",
+        "sha256": "8f7e711280e9db5a53f70f13e578091662b950868505adb85bcfadf199a69556"
+      },
+      {
+        "path": "cv/cv_00207.pdf",
+        "sha256": "602fe6ea903c292aeadd0a6ae4daebf37a1b120e21f9e3b6b0173393b068908b"
+      },
+      {
+        "path": "cv/cv_00208.pdf",
+        "sha256": "0edebd9350d79fabf5fc51f2f179e3a01b01ae8ce6600006bbe295c6927599ee"
+      },
+      {
+        "path": "cv/cv_00209.pdf",
+        "sha256": "a23aab34c0f63b74ec818f74cbee314a87df5eea855ec5ad25a6b72e8f271bad"
+      },
+      {
+        "path": "cv/cv_00210.pdf",
+        "sha256": "fadd78b5cf5de17d50bfb3c6ea6304e440ab7dafdb808c8f92ae1b6dc65e5298"
+      },
+      {
+        "path": "cv/cv_00211.pdf",
+        "sha256": "2a3ab491c3e8a9580d1143697d67b52e2ef7cfb378bb4477a03c63a584a203d6"
+      },
+      {
+        "path": "cv/cv_00212.pdf",
+        "sha256": "6df333757425d8c3169549560e8889a6f584a66e1e9f60d0a2f7e2b46cf21ded"
+      },
+      {
+        "path": "cv/cv_00213.pdf",
+        "sha256": "a0dd66b48e2d148e2d1abc7f1d0a14fc40f3d6ec2226079a2951e172c1fb2ee4"
+      },
+      {
+        "path": "cv/cv_00214.pdf",
+        "sha256": "1a33c747af82acbcdda8442ad03287b55db2da40a46a44fc8d4248c8bc756015"
+      },
+      {
+        "path": "cv/cv_00215.pdf",
+        "sha256": "4cf7218d4e6ed9c784e0020ffb58c50c855cebb1347c2fb3e9380a3d00c93238"
+      },
+      {
+        "path": "cv/cv_00216.pdf",
+        "sha256": "a5593b5663924e7ace279eb3ead359bb69ca89c1cae86466a8e1b38f890fe2b1"
+      },
+      {
+        "path": "cv/cv_00217.pdf",
+        "sha256": "9d430475f5a64c14d81000bd2744d07852cac08430533928496c42193b2354c1"
+      },
+      {
+        "path": "cv/cv_00218.pdf",
+        "sha256": "3f79c6dd4803d868755c5a0c19aafb8935fa2f87d9e27848e9f0eb569034a830"
+      },
+      {
+        "path": "cv/cv_00219.pdf",
+        "sha256": "c3d5c9dc82884135fa15a334386928db446f2544e633ee4307f0e5e3274450ee"
+      },
+      {
+        "path": "cv/cv_00220.pdf",
+        "sha256": "3fa2299bda87178a29ce91d0f927a6f1cc7f3b1fe438354696fc15fd9ef51b6d"
+      },
+      {
+        "path": "cv/cv_00221.pdf",
+        "sha256": "4b9c579f121d208f2a8274f9ea51f7377bbd375be7640190e964f8ec63f850b4"
+      },
+      {
+        "path": "cv/cv_00222.pdf",
+        "sha256": "4fd5ea19e11b8fe5f60caa9477d5d63625526257f49da3c50b953a8fdf7d2011"
+      },
+      {
+        "path": "cv/cv_00223.pdf",
+        "sha256": "428946d73d36553ae3f358a4b5fc432a6e4b349d96fef2166c77bc8bc9737f7d"
+      },
+      {
+        "path": "cv/cv_00224.pdf",
+        "sha256": "5cb61ed2acf6795dd1e41d8b94308b939883cd1a9a342484f7c9414dbcf8f2d9"
+      },
+      {
+        "path": "cv/cv_00225.pdf",
+        "sha256": "6a7dc4a82a86446263e7175046790dbea4b08761ee2094a2cf8808e087304705"
+      },
+      {
+        "path": "cv/cv_00226.pdf",
+        "sha256": "83e4aa5cedd18bdf8420997b49e8dc96c0847ec486195c5dcfbe465acb8a7107"
+      },
+      {
+        "path": "cv/cv_00227.pdf",
+        "sha256": "7576184b9df8db4ac4ed281477637d6ddd1064d77854214dcfdcdcaec2c36dab"
+      },
+      {
+        "path": "cv/cv_00228.pdf",
+        "sha256": "66c0a3e28e711cb36fab9e046ce51bda7be50a30ea03b820a3db478ec722b528"
+      },
+      {
+        "path": "cv/cv_00229.pdf",
+        "sha256": "6a82843691e0238b370358d12fa0863143a1e48a96968a133133566af0b67e44"
+      },
+      {
+        "path": "cv/cv_00230.pdf",
+        "sha256": "3655f870c6a2ec757b6359ab3f5307f9dc1f1f08e9862b535ade2df6f9e74825"
+      },
+      {
+        "path": "cv/cv_00231.pdf",
+        "sha256": "7bccc3e13293d71ef330a21adcc9e93554fbbb2524df08bcb94d000f9410c358"
+      },
+      {
+        "path": "cv/cv_00232.pdf",
+        "sha256": "cfc33cde46643ea3bb2dd47a271d7afec8fda49c696c32e79040f88f2947bfcc"
+      },
+      {
+        "path": "cv/cv_00233.pdf",
+        "sha256": "9c40d9e966c1a5fc9a4ccefae1571dd9e6527964782ef60957958b5aecf71d39"
+      },
+      {
+        "path": "cv/cv_00234.pdf",
+        "sha256": "61c7d0c7461ceae509c54219093a6c173d8e74c0d096bf6da421c3fe3058a68a"
+      },
+      {
+        "path": "cv/cv_00235.pdf",
+        "sha256": "e50d990b1f0cfa991b6168968acd63b948a30ee7063aed5f5354447cfab4c6f3"
+      },
+      {
+        "path": "cv/cv_00236.pdf",
+        "sha256": "7881b946a9b521afe527dd9706e221e793f8de6b026f9a258ccc63ac88695671"
+      },
+      {
+        "path": "cv/cv_00237.pdf",
+        "sha256": "79c385b6293fd4ff912829021b2da70461c3ef1a9e797bc36792da1f953e7db8"
+      },
+      {
+        "path": "cv/cv_00238.pdf",
+        "sha256": "cd81a2dc7195babec005446e6a699f44d90cde0457afcaab9349772d0a14447d"
+      },
+      {
+        "path": "cv/cv_00239.pdf",
+        "sha256": "626561751cef97e3ff90728cd979df3b349aaa83a6d0f67aeeccfc4b1f84459f"
+      },
+      {
+        "path": "cv/cv_00240.pdf",
+        "sha256": "9b925f64b28a8dedbe77aedb88292a0bbae9896558e17a9b9a4ffa34b09e25aa"
+      },
+      {
+        "path": "cv/cv_00241.pdf",
+        "sha256": "6a39ae932c4356be464ed681ba649822762bc60a7f9c4b882c579b85f9dea217"
+      },
+      {
+        "path": "cv/cv_00242.pdf",
+        "sha256": "bcb3efa095957ac05ff3e016f2436fa4995c19ab2559d8fa19072abca921aef0"
+      },
+      {
+        "path": "cv/cv_00243.pdf",
+        "sha256": "262bb557b6c683219af0de3c7ab95a11d3cd46698f73da7dee944727b9e82906"
+      },
+      {
+        "path": "cv/cv_00244.pdf",
+        "sha256": "978e67c5ba74fc8aa878bd9a42fefb65ab1818ca1ce49829a4ad83efb7472700"
+      },
+      {
+        "path": "cv/cv_00245.pdf",
+        "sha256": "e5ec95fb20b65ea047d2b6fb03096b441e8cba116a329f9c494e6437875b74c7"
+      },
+      {
+        "path": "cv/cv_00246.pdf",
+        "sha256": "2c16b4286dbf14a366aa45c192c2064fce9d3e4c0def171efc39fb624116034f"
+      },
+      {
+        "path": "cv/cv_00247.pdf",
+        "sha256": "f320753f333ece92e46787873a060c0fd08c03587ea7ddd38ef7e88287f199e7"
+      },
+      {
+        "path": "cv/cv_00248.pdf",
+        "sha256": "5d92090db5a62508108d2acf510f14a148c5c0b932d64ba43e82a283395cecf7"
+      },
+      {
+        "path": "cv/cv_00249.pdf",
+        "sha256": "6295856aca81775d1b01850419b504b47f3b1e6fac1320a3c17a89cc5d27e4fe"
+      },
+      {
+        "path": "cv/cv_00250.pdf",
+        "sha256": "6520d36977fdbed5aa47b772cf9327f67fef31858877526c56e6efd0fef72188"
+      },
+      {
+        "path": "cv/cv_00251.pdf",
+        "sha256": "f57a36d25b191d69bb14ca1bb612ae3dce030490d43e2022a12827066a09b65d"
+      },
+      {
+        "path": "cv/cv_00252.pdf",
+        "sha256": "c0c9a073c5c81d00f0a484e4bffa8f94c6737f03d78878df3da577495188d8bf"
+      },
+      {
+        "path": "cv/cv_00253.pdf",
+        "sha256": "66026fa6a7e7c33a817fe9689cf0d7389bc3ca36aca242c74e2967110745a42e"
+      },
+      {
+        "path": "cv/cv_00254.pdf",
+        "sha256": "2b75aae1c49f435727555c3e65539d79aa04fbc61f46cf585101c9c5494524d9"
+      },
+      {
+        "path": "cv/cv_00255.pdf",
+        "sha256": "04158ed44913baa640a2ee350989566fb05fbdd7f5125f4840a7e3ab093e3647"
+      },
+      {
+        "path": "cv/cv_00256.pdf",
+        "sha256": "22ee6e8d082dfc9c90f23020d22a770391760a646d1b35fbd19651b13a591979"
+      },
+      {
+        "path": "cv/cv_00257.pdf",
+        "sha256": "f51a8a14da75b66c24be827d1091fd6ba3b3199e234477f4e4c26805243dc00d"
+      },
+      {
+        "path": "cv/cv_00258.pdf",
+        "sha256": "15a04dd6bee09d2693c078750e99920fe264eff2daabb10b910aaafbdce8b225"
+      },
+      {
+        "path": "cv/cv_00259.pdf",
+        "sha256": "f3741ab26f9fc962a04fcfc26b01c2251c60e9978a23431778b60219ed4846f5"
+      },
+      {
+        "path": "cv/cv_00260.pdf",
+        "sha256": "d7facbaeb2b81c8eb5c60e87a6f242548184701ace726143e790a5fc6ac92520"
+      },
+      {
+        "path": "cv/cv_00261.pdf",
+        "sha256": "2deebcf822f8f32348db61a65e49cb49b596e158e4aa425db2ef13a6f376642a"
+      },
+      {
+        "path": "cv/cv_00262.pdf",
+        "sha256": "6bba0414a9dd7de15d45a91b79324b0ffda96cc7adf2ab086f3af4c55fde30f7"
+      },
+      {
+        "path": "cv/cv_00263.pdf",
+        "sha256": "a5d13b6e34476aff329dbf44f52016908e8a27179b92825faf6a544c6cb7ebc7"
+      },
+      {
+        "path": "cv/cv_00264.pdf",
+        "sha256": "24a9a16dc4e791ca372f4b488a026e658244bbb534ff906fa9e38762f93e6a86"
+      },
+      {
+        "path": "cv/cv_00265.pdf",
+        "sha256": "3576188ac2cb998defdba4fb9880b7ecce5c614d39347a285a26413b43c5ca95"
+      },
+      {
+        "path": "cv/cv_00266.pdf",
+        "sha256": "21c36001b626e0d9f60a6001cb0cdef43f312d29d29d7fc8c0fb019777ab1cb0"
+      },
+      {
+        "path": "cv/cv_00267.pdf",
+        "sha256": "2f5f32662482d99b7608a09734fafb2e449cccb5bc160c23282903dd7d0a13f4"
+      },
+      {
+        "path": "cv/cv_00268.pdf",
+        "sha256": "1fc7ca074e96d55c5fad061f591de7d3d794d82df8a747f06b18d313f5cd37f3"
+      },
+      {
+        "path": "cv/cv_00269.pdf",
+        "sha256": "ac8b9f0cb1faaf8b079c2b49396eb9682f3f71b65237588ee30f1bc4b9e2c57d"
+      },
+      {
+        "path": "cv/cv_00270.pdf",
+        "sha256": "746d75d553323d5eca7ac687b4c14740049b761e129c583711bfcf6efc34cd93"
+      },
+      {
+        "path": "cv/cv_00271.pdf",
+        "sha256": "3dca38e1c398f12b1f51430e5aba2d5a955fa274eb439f828084cf00d3b66599"
+      },
+      {
+        "path": "cv/cv_00272.pdf",
+        "sha256": "0a096d62d23eb535ae9dd6b9ef09e41db064ab37947d4838f4f8818b3f9d7b95"
+      },
+      {
+        "path": "cv/cv_00273.pdf",
+        "sha256": "4ada634228f6b4f614fef7c58aa8a8fcad00e7638db3be9e0eb79ad8c536aba3"
+      },
+      {
+        "path": "cv/cv_00274.pdf",
+        "sha256": "94d6889f16647619bf2f17e3cc7165f38a58aa99bdde61551abd5af226e75524"
+      },
+      {
+        "path": "cv/cv_00275.pdf",
+        "sha256": "4c459930f4eee3d4812f95c62d44a752bcca7018bbadf2639dc8129fd99dd47c"
+      },
+      {
+        "path": "cv/cv_00276.pdf",
+        "sha256": "99d9e5511c41b20e67073aae532fce10458ea84eda043a9891cb18a18b767e2b"
+      },
+      {
+        "path": "cv/cv_00277.pdf",
+        "sha256": "548320a9ab0252a6631e48052d140e06407285e967403f97fcb39cd0120094b6"
+      },
+      {
+        "path": "cv/cv_00278.pdf",
+        "sha256": "91d15662e0a8548ae06abe6fbce84127c2d06d1f81c9bbb0a823d4826a2251cf"
+      },
+      {
+        "path": "cv/cv_00279.pdf",
+        "sha256": "e718719e47242d569329adf5a3e383bd16b46ba3ba32b4099e84d48f1e57d3cf"
+      },
+      {
+        "path": "cv/cv_00280.pdf",
+        "sha256": "aa4f021352a483ece57b5ea0ada791299048c7d252acce2e7d4be72b693cfb6f"
+      },
+      {
+        "path": "cv/cv_00281.pdf",
+        "sha256": "663e985788a8bd0ce91c6836e9d8e63cc280e963004fd66b4d8d5afecaa47e44"
+      },
+      {
+        "path": "cv/cv_00282.pdf",
+        "sha256": "894f27f42868b6a79ee1f4af65cef6d3dcc1feb3cbe2ebd197068f1356026edd"
+      },
+      {
+        "path": "cv/cv_00283.pdf",
+        "sha256": "6f1e889d95e13e55827902ae7762d2f6667df0f39907623614ed4f1a430cd23e"
+      },
+      {
+        "path": "cv/cv_00284.pdf",
+        "sha256": "61ebc34a96ee56a86bbfe2359331b6ed06a6b2fbba5b453fb0c5808183dc8609"
+      },
+      {
+        "path": "cv/cv_00285.pdf",
+        "sha256": "a17955d66960392033af0154e9b9420f6f84161a4c3898c608c434a2e5c38024"
+      },
+      {
+        "path": "cv/cv_00286.pdf",
+        "sha256": "35cd2e37741ee9bfad58f98b8471bfc5bf1549892aa95ce1d60777e802be92ab"
+      },
+      {
+        "path": "cv/cv_00287.pdf",
+        "sha256": "9632f55afda11480dcf7f9c2490389d11db0984b9743394e9ef99334d260bbd6"
+      },
+      {
+        "path": "cv/cv_00288.pdf",
+        "sha256": "9dade6fd00ccd09dc6847e858cd2978cfee6dcd2a10bdb85888d740d88c29364"
+      },
+      {
+        "path": "cv/cv_00289.pdf",
+        "sha256": "1e354f108d8de96a4febc88ebddcd2f2e4b3494b99d6d5ea776d8d6e62b49d96"
+      },
+      {
+        "path": "cv/cv_00290.pdf",
+        "sha256": "abe7f001edba24ab34be13843080444013f5aeabbcb9e36936b584ffeb2c647b"
+      },
+      {
+        "path": "cv/cv_00291.pdf",
+        "sha256": "67861766f59d8b257a9bea711750999f3bdfd44bba2ea58fea37c51ad1bd6aee"
+      },
+      {
+        "path": "cv/cv_00292.pdf",
+        "sha256": "e5a6d7368926eb5d49de1d81149195b4171cb56b97d4e578e082f70d1bf13d6c"
+      },
+      {
+        "path": "cv/cv_00293.pdf",
+        "sha256": "68428eb36034419ab81453261593bdf77d5d6bb99396f7533a103686869c6414"
+      },
+      {
+        "path": "cv/cv_00294.pdf",
+        "sha256": "cedf66496360d07f8b9ca40d77316b1b1b2b21d658e1677956bab79ec60dca57"
+      },
+      {
+        "path": "cv/cv_00295.pdf",
+        "sha256": "b8bcc74f240859fca70485560903754120976fa03b16fc495c5a7faaf57ee590"
+      },
+      {
+        "path": "cv/cv_00296.pdf",
+        "sha256": "ba68befa4beef934841e508bc17be70368640b13c0aa1d2821dd6ad7b6f70f30"
+      },
+      {
+        "path": "cv/cv_00297.pdf",
+        "sha256": "5066bb03ce0211784b4018bbb99bdda878aa1ae2dd95aabedb2becdfecb979b5"
+      },
+      {
+        "path": "cv/cv_00298.pdf",
+        "sha256": "3d714106f15e19bd24db4e66266ae53ba50455c9a526963be27a835179c60a66"
+      },
+      {
+        "path": "cv/cv_00299.pdf",
+        "sha256": "45107e95e80f571f3178367e63ce5579dce5d406c9175228f9e5d620c2edd7fb"
+      },
+      {
+        "path": "cv/Daniel Adif Nugroho.pdf",
+        "sha256": "e1c1efe1201b767c028477b2547959ea6461e95d476718a575cbe5c5c2dfb656"
+      }
+    ],
+    "posting": [
+      {
+        "path": "job-profile/AI Automation Specialist.txt",
+        "sha256": "d76a303dcab998f28590b4943f828bbfd7916bc0f251dd35108814b85fea4ea3"
+      },
+      {
+        "path": "job-profile/Analytics Engineer.txt",
+        "sha256": "0baf558443d848558bf63f3a986500cb128ecf92ee6cbabb6d5de26ed805d34e"
+      },
+      {
+        "path": "job-profile/Cloud Engineer.txt",
+        "sha256": "0b4ae8b63bbd0264e4a9e4ec66c9a14b076ff98b0a9055483685589cc218c184"
+      },
+      {
+        "path": "job-profile/Data Analyst.txt",
+        "sha256": "9ac533dc0896d51f62ea1969570627c28dc3f906fbe484bc3834f0dae7aca067"
+      },
+      {
+        "path": "job-profile/Data Engineer.txt",
+        "sha256": "2b0171eb0109bf6cb5c66d7417a65e1c3d5dae88ff72920dfae09ac6a7a10d2f"
+      },
+      {
+        "path": "job-profile/Data Scientist.txt",
+        "sha256": "ebb12287df258f5140f3cf7e4c3ad9aa259de8eb316e448b76100716d04f157d"
+      },
+      {
+        "path": "job-profile/DevOps Engineer.txt",
+        "sha256": "57286c57c94d41e13e8a92c54e9c11c01e9f3f4f1667804ca730795bbc8d6606"
+      },
+      {
+        "path": "job-profile/Full Stack AI Engineer.txt",
+        "sha256": "c4463db9eb639789f7819a80a14c8c52c358fcb8b549ad3d5163fbed0bb2dcb6"
+      },
+      {
+        "path": "job-profile/ML Engineer.txt",
+        "sha256": "43511d8ff4f2cdb25d3b5d4399242959a8e22cab2353516b12b4813822721214"
+      },
+      {
+        "path": "job-profile/Systems-Infrastructure-Engineer.txt",
+        "sha256": "58adf4ed6b6f9b5fcc6de30052837a8ff34d8a4e11739ec9e47ff904212b141c"
+      }
+    ],
+    "rubric": [
+      {
+        "path": "rubrics/ai-automation-specialist.json",
+        "sha256": "6c11acb21e1ae457e42db9eba646a5ab8704d7de53b58e9eb791a636fbcb3649"
+      },
+      {
+        "path": "rubrics/analytics-engineer.json",
+        "sha256": "3d23d56d60d9ede6f5df0f970a56e5c63f41afe59e45e7d358f649c34ee6ec55"
+      },
+      {
+        "path": "rubrics/cloud-engineer.json",
+        "sha256": "f686a854e3f3fa77078ef2a6506f665f6a3e3a15468dde2eaf304441ccdee680"
+      },
+      {
+        "path": "rubrics/data-analyst.json",
+        "sha256": "a2eec6f6845ed41259ecdd4a79623f83786c9632a0425ea1b53bf194e59ef6c8"
+      },
+      {
+        "path": "rubrics/data-engineer.json",
+        "sha256": "4949efaefa17cfab66512bf7a5bb0e4bd5ec5c5d3e7828263dc8b0f27851c0cb"
+      },
+      {
+        "path": "rubrics/data-scientist.json",
+        "sha256": "3e29199f8b1af918dd6382fc0d4d658d80b62a013880a26249a984b209968081"
+      },
+      {
+        "path": "rubrics/devops-engineer.json",
+        "sha256": "5275d66488d7913584ddd1a802a928aae118f3b1744021bdb582862901acf3ba"
+      },
+      {
+        "path": "rubrics/full-stack-ai-engineer.json",
+        "sha256": "62d8d5d4a696d8609163729fd657b6d18cb6209163d2545ebe3427b99de4fd24"
+      },
+      {
+        "path": "rubrics/ml-engineer.json",
+        "sha256": "6b9f1bae9dcf8dbdcb7fc9c7489940351ee39b9f12635e7bfe0e90bb4d63eb36"
+      },
+      {
+        "path": "rubrics/systems-infrastructure-engineer.json",
+        "sha256": "84c1bbcdffc7db98cea05c64538b3b706faa228be49b3af3d1522a6ce8425647"
+      }
+    ]
+  }
+}

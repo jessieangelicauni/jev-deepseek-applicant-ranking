@@ -1,0 +1,16 @@
+{
+  "source_results": "results/llm_comparison_t067",
+  "source_sha256": {
+    "evaluation_manifest.json": "17166c7cf9f43bc1227bbac29d2c2e12ac417469c528e4a5b814679e03075bf7"
+  },
+  "font_size_points": 6.5,
+  "format": "png",
+  "figures": [
+    {
+      "name": "repeatability_metrics",
+      "width_inches": 4.8,
+      "height_inches": 2.8,
+      "png_dpi": 600
+    }
+  ]
+}

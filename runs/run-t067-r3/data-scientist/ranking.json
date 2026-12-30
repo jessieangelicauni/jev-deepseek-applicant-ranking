@@ -1,0 +1,6232 @@
+{
+  "job_profile_id": "data-scientist",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "daniel-adif-nugroho",
+      "final_score": 0.5841176470588235,
+      "criterion_score": 0.5841176470588235,
+      "profile": {
+        "strong": 0.45294117647058824,
+        "partial": 0.26235294117647057,
+        "none": 0.28470588235294114
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.92,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.985,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.03,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.745,
+          "probabilities": {
+            "strong": 0.5,
+            "partial": 0.49,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5549999999999999,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.57,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.98,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.85,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.3,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.39,
+            "none": 0.61
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.7050000000000001,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.51,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.88,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.22,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.05,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00214",
+      "final_score": 0.435,
+      "criterion_score": 0.435,
+      "profile": {
+        "strong": 0.3035294117647059,
+        "partial": 0.26294117647058823,
+        "none": 0.4335294117647059
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7549999999999999,
+          "probabilities": {
+            "strong": 0.58,
+            "partial": 0.35,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.27,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.52,
+            "none": 0.47
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.88,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.18,
+            "partial": 0.76,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.27,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.695,
+          "probabilities": {
+            "strong": 0.41,
+            "partial": 0.57,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.06,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.75,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.89,
+          "probabilities": {
+            "strong": 0.79,
+            "partial": 0.2,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.04,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00213",
+      "final_score": 0.3969117647058824,
+      "criterion_score": 0.3844117647058824,
+      "profile": {
+        "strong": 0.21588235294117647,
+        "partial": 0.33705882352941174,
+        "none": 0.44705882352941173
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.86,
+          "probabilities": {
+            "strong": 0.74,
+            "partial": 0.24,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.7,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.85,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.905,
+          "probabilities": {
+            "strong": 0.81,
+            "partial": 0.19,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.365,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.61,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12000000000000001,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.2,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.78,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.88,
+          "probabilities": {
+            "strong": 0.78,
+            "partial": 0.2,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.93,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.69,
+          "probabilities": {
+            "strong": 0.4,
+            "partial": 0.58,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7799999999999999,
+          "probabilities": {
+            "strong": 0.57,
+            "partial": 0.42,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00205",
+      "final_score": 0.38036522719899807,
+      "criterion_score": 0.3802941176470588,
+      "profile": {
+        "strong": 0.29,
+        "partial": 0.18058823529411763,
+        "none": 0.5294117647058824
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.965,
+          "probabilities": {
+            "strong": 0.94,
+            "partial": 0.05,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.9,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.74,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16999999999999998,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.3,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.755,
+          "probabilities": {
+            "strong": 0.52,
+            "partial": 0.47,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.725,
+          "probabilities": {
+            "strong": 0.52,
+            "partial": 0.41,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.08,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.05,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00272",
+      "final_score": 0.37052145621619165,
+      "criterion_score": 0.3658823529411764,
+      "profile": {
+        "strong": 0.2741176470588235,
+        "partial": 0.18352941176470589,
+        "none": 0.5423529411764706
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9299999999999999,
+          "probabilities": {
+            "strong": 0.86,
+            "partial": 0.14,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.94,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.295,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.47,
+            "none": 0.47
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09999999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.18,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.7,
+          "probabilities": {
+            "strong": 0.41,
+            "partial": 0.58,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.78,
+          "probabilities": {
+            "strong": 0.58,
+            "partial": 0.4,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.04,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.85,
+          "probabilities": {
+            "strong": 0.72,
+            "partial": 0.26,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00284",
+      "final_score": 0.34859802789911654,
+      "criterion_score": 0.34470588235294114,
+      "profile": {
+        "strong": 0.25352941176470584,
+        "partial": 0.1823529411764706,
+        "none": 0.5641176470588235
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.4,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.54,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.94,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.925,
+          "probabilities": {
+            "strong": 0.86,
+            "partial": 0.13,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.38,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.72,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.845,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.29,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.77,
+          "probabilities": {
+            "strong": 0.55,
+            "partial": 0.44,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00218",
+      "final_score": 0.33505061147198384,
+      "criterion_score": 0.34529411764705875,
+      "profile": {
+        "strong": 0.19117647058823528,
+        "partial": 0.30823529411764705,
+        "none": 0.5005882352941177
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.38,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.54,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.99,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.72,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.27,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.635,
+          "probabilities": {
+            "strong": 0.28,
+            "partial": 0.71,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.85,
+          "probabilities": {
+            "strong": 0.71,
+            "partial": 0.28,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.76,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.0,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.855,
+          "probabilities": {
+            "strong": 0.72,
+            "partial": 0.27,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.31,
+            "partial": 0.67,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00270",
+      "final_score": 0.3333333333333333,
+      "criterion_score": 0.3417647058823529,
+      "profile": {
+        "strong": 0.23176470588235293,
+        "partial": 0.22,
+        "none": 0.548235294117647
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.925,
+          "probabilities": {
+            "strong": 0.86,
+            "partial": 0.13,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.9,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.02,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.75,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47500000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.93,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.39,
+            "partial": 0.55,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9199999999999999,
+          "probabilities": {
+            "strong": 0.85,
+            "partial": 0.14,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.865,
+          "probabilities": {
+            "strong": 0.74,
+            "partial": 0.25,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00249",
+      "final_score": 0.3164705882352941,
+      "criterion_score": 0.3164705882352941,
+      "profile": {
+        "strong": 0.19058823529411767,
+        "partial": 0.25176470588235295,
+        "none": 0.5576470588235294
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.55,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.4,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.76,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.85,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.62,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.74,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.685,
+          "probabilities": {
+            "strong": 0.41,
+            "partial": 0.55,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8250000000000001,
+          "probabilities": {
+            "strong": 0.66,
+            "partial": 0.33,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8,
+          "probabilities": {
+            "strong": 0.61,
+            "partial": 0.38,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00298",
+      "final_score": 0.23426470588235293,
+      "criterion_score": 0.22176470588235292,
+      "profile": {
+        "strong": 0.03411764705882353,
+        "partial": 0.37529411764705883,
+        "none": 0.5905882352941176
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.29,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.58,
+            "none": 0.42
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.91,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.89,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.14,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.82,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.635,
+          "probabilities": {
+            "strong": 0.28,
+            "partial": 0.71,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.7,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.85,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.585,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.75,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "candidate_id": "cv-00206",
+      "final_score": 0.19544117647058823,
+      "criterion_score": 0.20794117647058824,
+      "profile": {
+        "strong": 0.06941176470588235,
+        "partial": 0.27705882352941175,
+        "none": 0.6535294117647058
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.77,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.32,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.48500000000000004,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.93,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.06,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.83,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6100000000000001,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.68,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.2,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.305,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.61,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.875,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.21,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "candidate_id": "cv-00215",
+      "final_score": 0.1645038755574432,
+      "criterion_score": 0.15676470588235294,
+      "profile": {
+        "strong": 0.03,
+        "partial": 0.2535294117647059,
+        "none": 0.7164705882352941
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.77,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.49,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.98,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.255,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.51,
+            "none": 0.49
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.78,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.14,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.28,
+            "none": 0.72
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.215,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.43,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.05,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.69,
+          "probabilities": {
+            "strong": 0.44,
+            "partial": 0.5,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "candidate_id": "cv-00261",
+      "final_score": 0.14820188315786856,
+      "criterion_score": 0.16,
+      "profile": {
+        "strong": 0.026470588235294117,
+        "partial": 0.2670588235294118,
+        "none": 0.7064705882352941
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.92,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.95,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.215,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.43,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.465,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.91,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.4,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.78,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.7050000000000001,
+          "probabilities": {
+            "strong": 0.43,
+            "partial": 0.55,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "candidate_id": "cv-00271",
+      "final_score": 0.1428443181143004,
+      "criterion_score": 0.12941176470588234,
+      "profile": {
+        "strong": 0.028235294117647056,
+        "partial": 0.2023529411764706,
+        "none": 0.7694117647058824
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.49,
+            "none": 0.51
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.38,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.76,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.18,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.36,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.7,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.3,
+            "none": 0.7
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.29,
+            "none": 0.7
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.705,
+          "probabilities": {
+            "strong": 0.47,
+            "partial": 0.47,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "candidate_id": "cv-00252",
+      "final_score": 0.1401014036149855,
+      "criterion_score": 0.13941176470588235,
+      "profile": {
+        "strong": 0.04176470588235294,
+        "partial": 0.1952941176470588,
+        "none": 0.7629411764705882
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.74,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35000000000000003,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.66,
+            "none": 0.32
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.365,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.73,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.315,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.45,
+            "none": 0.46
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.6,
+            "partial": 0.32,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "candidate_id": "cv-00247",
+      "final_score": 0.1377315743500365,
+      "criterion_score": 0.1264705882352941,
+      "profile": {
+        "strong": 0.02411764705882353,
+        "partial": 0.20470588235294118,
+        "none": 0.7711764705882352
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.9,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.95,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.71,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.25,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.695,
+          "probabilities": {
+            "strong": 0.41,
+            "partial": 0.57,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "candidate_id": "cv-00201",
+      "final_score": 0.12022634389583567,
+      "criterion_score": 0.11617647058823528,
+      "profile": {
+        "strong": 0.023529411764705882,
+        "partial": 0.18529411764705883,
+        "none": 0.7911764705882353
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.92,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.295,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.59,
+            "none": 0.41
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.25,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.69,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.12,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.4,
+            "partial": 0.53,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "candidate_id": "cv-00237",
+      "final_score": 0.11887575498807319,
+      "criterion_score": 0.12088235294117648,
+      "profile": {
+        "strong": 0.0023529411764705885,
+        "partial": 0.23705882352941177,
+        "none": 0.7605882352941177
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.84,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.38,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.72,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.55,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.76,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41500000000000004,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.77,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "candidate_id": "cv-00235",
+      "final_score": 0.11826955510522218,
+      "criterion_score": 0.11235294117647059,
+      "profile": {
+        "strong": 0.02588235294117647,
+        "partial": 0.17294117647058824,
+        "none": 0.8011764705882353
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.92,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.13,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.395,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.79,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22999999999999998,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.42,
+            "none": 0.56
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6950000000000001,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.55,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "candidate_id": "cv-00229",
+      "final_score": 0.10598039215686275,
+      "criterion_score": 0.11147058823529411,
+      "profile": {
+        "strong": 0.012352941176470589,
+        "partial": 0.19823529411764707,
+        "none": 0.7894117647058824
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.9,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.17,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.7,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.165,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.31,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5900000000000001,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.78,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.18,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.36,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "candidate_id": "cv-00242",
+      "final_score": 0.10049019607843138,
+      "criterion_score": 0.09294117647058822,
+      "profile": {
+        "strong": 0.011764705882352941,
+        "partial": 0.1623529411764706,
+        "none": 0.8258823529411764
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.395,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.79,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.2,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.13,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.86,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.13,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.64,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "candidate_id": "cv-00293",
+      "final_score": 0.09379066434519935,
+      "criterion_score": 0.09323529411764706,
+      "profile": {
+        "strong": 0.0029411764705882353,
+        "partial": 0.18058823529411766,
+        "none": 0.8164705882352941
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.39,
+            "none": 0.61
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.34,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.68,
+            "none": 0.32
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.145,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.29,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.38,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.66,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "candidate_id": "cv-00233",
+      "final_score": 0.0839574236613673,
+      "criterion_score": 0.09500000000000001,
+      "profile": {
+        "strong": 0.006470588235294118,
+        "partial": 0.17705882352941174,
+        "none": 0.8164705882352942
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.29,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.58,
+            "none": 0.42
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.77,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.7,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.73,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "candidate_id": "cv-00256",
+      "final_score": 0.07495328482396467,
+      "criterion_score": 0.0811764705882353,
+      "profile": {
+        "strong": 0.001764705882352941,
+        "partial": 0.15882352941176472,
+        "none": 0.8394117647058823
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.53,
+            "none": 0.47
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.44,
+            "none": 0.56
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.19,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.95,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.49,
+            "none": 0.49
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "candidate_id": "cv-00210",
+      "final_score": 0.06630283425091953,
+      "criterion_score": 0.08029411764705884,
+      "profile": {
+        "strong": 0.00411764705882353,
+        "partial": 0.15235294117647058,
+        "none": 0.8435294117647059
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.465,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.93,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.25,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.115,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.23,
+            "none": 0.77
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.48,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.86,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.28,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "candidate_id": "cv-00276",
+      "final_score": 0.06223155316169794,
+      "criterion_score": 0.07264705882352941,
+      "profile": {
+        "strong": 0.0011764705882352942,
+        "partial": 0.14294117647058824,
+        "none": 0.8558823529411765
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.78,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47500000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.93,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.21000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.4,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "candidate_id": "cv-00279",
+      "final_score": 0.05156655962633193,
+      "criterion_score": 0.058235294117647066,
+      "profile": {
+        "strong": 0.0005882352941176471,
+        "partial": 0.11529411764705882,
+        "none": 0.8841176470588235
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.49,
+            "none": 0.51
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Statistical Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Econometrics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Statistics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.115,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.23,
+            "none": 0.77
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.92,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Power BI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Streamlit",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Forecasting",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Time Series",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Production Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Datasets",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Macroeconomic Data",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.8904109589041096,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00205||cv-00213": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00213||cv-00272": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00213||cv-00218": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00213||cv-00284": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00213||cv-00270": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00205||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00205||cv-00218": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ],
+      "cv-00205||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00205||cv-00270": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ],
+      "cv-00218||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00272||cv-00284": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00270||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00218||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00218||cv-00270": [
+        "cv-00270",
+        "cv-00270",
+        "cv-00270"
+      ],
+      "cv-00270||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00206||cv-00298": [
+        "cv-00298",
+        "cv-00298",
+        "cv-00298"
+      ],
+      "cv-00215||cv-00261": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00252||cv-00261": [
+        "cv-00252",
+        "cv-00252",
+        "cv-00252"
+      ],
+      "cv-00261||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00247||cv-00261": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00237||cv-00261": [
+        "cv-00237",
+        "cv-00237",
+        "cv-00237"
+      ],
+      "cv-00201||cv-00261": [
+        "cv-00201",
+        "cv-00201",
+        "cv-00201"
+      ],
+      "cv-00235||cv-00261": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00229||cv-00261": [
+        "cv-00229",
+        "cv-00229",
+        "cv-00229"
+      ],
+      "cv-00215||cv-00252": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00215||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00215"
+      ],
+      "cv-00215||cv-00247": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00215"
+      ],
+      "cv-00215||cv-00237": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00201||cv-00215": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00215||cv-00235": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00215||cv-00229": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00252||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00247||cv-00252": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00237||cv-00252": [
+        "cv-00252",
+        "cv-00252",
+        "cv-00252"
+      ],
+      "cv-00201||cv-00252": [
+        "cv-00252",
+        "cv-00201",
+        "cv-00252"
+      ],
+      "cv-00235||cv-00252": [
+        "cv-00235",
+        "cv-00252",
+        "cv-00235"
+      ],
+      "cv-00229||cv-00252": [
+        "cv-00252",
+        "cv-00252",
+        "cv-00252"
+      ],
+      "cv-00247||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00237||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00201||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00235||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00229||cv-00271": [
+        "cv-00271",
+        "cv-00271",
+        "cv-00271"
+      ],
+      "cv-00237||cv-00247": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00201||cv-00247": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00235||cv-00247": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00229||cv-00247": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00201||cv-00237": [
+        "cv-00201",
+        "cv-00201",
+        "cv-00201"
+      ],
+      "cv-00235||cv-00237": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00229||cv-00237": [
+        "cv-00237",
+        "cv-00229",
+        "cv-00237"
+      ],
+      "cv-00201||cv-00235": [
+        "cv-00235",
+        "cv-00201",
+        "cv-00235"
+      ],
+      "cv-00201||cv-00229": [
+        "cv-00201",
+        "cv-00201",
+        "cv-00201"
+      ],
+      "cv-00229||cv-00235": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00233||cv-00293": [
+        "cv-00293",
+        "cv-00293",
+        "cv-00293"
+      ],
+      "cv-00233||cv-00242": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00242"
+      ],
+      "cv-00233||cv-00256": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00256"
+      ],
+      "cv-00210||cv-00233": [
+        "cv-00233",
+        "cv-00210",
+        "cv-00233"
+      ],
+      "cv-00233||cv-00276": [
+        "cv-00233",
+        "cv-00233",
+        "cv-00233"
+      ],
+      "cv-00233||cv-00279": [
+        "cv-00279",
+        "cv-00233",
+        "cv-00233"
+      ],
+      "cv-00242||cv-00293": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00242"
+      ],
+      "cv-00256||cv-00293": [
+        "cv-00293",
+        "cv-00293",
+        "cv-00293"
+      ],
+      "cv-00210||cv-00293": [
+        "cv-00293",
+        "cv-00293",
+        "cv-00293"
+      ],
+      "cv-00276||cv-00293": [
+        "cv-00293",
+        "cv-00293",
+        "cv-00293"
+      ],
+      "cv-00279||cv-00293": [
+        "cv-00293",
+        "cv-00293",
+        "cv-00293"
+      ],
+      "cv-00242||cv-00256": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00242"
+      ],
+      "cv-00210||cv-00242": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00242"
+      ],
+      "cv-00242||cv-00276": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00242"
+      ],
+      "cv-00242||cv-00279": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00242"
+      ],
+      "cv-00210||cv-00256": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00256"
+      ],
+      "cv-00256||cv-00276": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00256"
+      ],
+      "cv-00256||cv-00279": [
+        "cv-00256",
+        "cv-00256",
+        "cv-00256"
+      ],
+      "cv-00210||cv-00276": [
+        "cv-00276",
+        "cv-00276",
+        "cv-00276"
+      ],
+      "cv-00210||cv-00279": [
+        "cv-00279",
+        "cv-00279",
+        "cv-00279"
+      ],
+      "cv-00276||cv-00279": [
+        "cv-00279",
+        "cv-00279",
+        "cv-00279"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00205||cv-00213": [
+        0.89,
+        0.86,
+        0.87
+      ],
+      "cv-00213||cv-00272": [
+        0.83,
+        0.81,
+        0.69
+      ],
+      "cv-00213||cv-00218": [
+        0.94,
+        0.93,
+        0.95
+      ],
+      "cv-00213||cv-00284": [
+        0.77,
+        0.74,
+        0.71
+      ],
+      "cv-00213||cv-00270": [
+        0.94,
+        0.92,
+        0.94
+      ],
+      "cv-00205||cv-00272": [
+        0.65,
+        0.57,
+        0.63
+      ],
+      "cv-00205||cv-00218": [
+        0.8,
+        0.82,
+        0.83
+      ],
+      "cv-00205||cv-00284": [
+        0.56,
+        0.58,
+        0.56
+      ],
+      "cv-00205||cv-00270": [
+        0.79,
+        0.79,
+        0.79
+      ],
+      "cv-00218||cv-00272": [
+        0.81,
+        0.86,
+        0.87
+      ],
+      "cv-00272||cv-00284": [
+        0.51,
+        0.52,
+        0.53
+      ],
+      "cv-00270||cv-00272": [
+        0.94,
+        0.82,
+        0.93
+      ],
+      "cv-00218||cv-00284": [
+        0.94,
+        0.7,
+        0.94
+      ],
+      "cv-00218||cv-00270": [
+        0.52,
+        0.59,
+        0.57
+      ],
+      "cv-00270||cv-00284": [
+        0.81,
+        0.84,
+        0.55
+      ],
+      "cv-00206||cv-00298": [
+        0.62,
+        0.64,
+        0.67
+      ],
+      "cv-00215||cv-00261": [
+        0.88,
+        0.71,
+        0.72
+      ],
+      "cv-00252||cv-00261": [
+        0.7,
+        0.72,
+        0.79
+      ],
+      "cv-00261||cv-00271": [
+        0.92,
+        0.91,
+        0.88
+      ],
+      "cv-00247||cv-00261": [
+        0.89,
+        0.86,
+        0.88
+      ],
+      "cv-00237||cv-00261": [
+        0.61,
+        0.7,
+        0.6
+      ],
+      "cv-00201||cv-00261": [
+        0.66,
+        0.74,
+        0.69
+      ],
+      "cv-00235||cv-00261": [
+        0.85,
+        0.8,
+        0.8
+      ],
+      "cv-00229||cv-00261": [
+        0.62,
+        0.62,
+        0.56
+      ],
+      "cv-00215||cv-00252": [
+        0.55,
+        0.84,
+        0.85
+      ],
+      "cv-00215||cv-00271": [
+        0.65,
+        0.66,
+        0.54
+      ],
+      "cv-00215||cv-00247": [
+        0.76,
+        0.73,
+        0.63
+      ],
+      "cv-00215||cv-00237": [
+        0.85,
+        0.55,
+        0.55
+      ],
+      "cv-00201||cv-00215": [
+        0.55,
+        0.8,
+        0.78
+      ],
+      "cv-00215||cv-00235": [
+        0.6,
+        0.52,
+        0.52
+      ],
+      "cv-00215||cv-00229": [
+        0.84,
+        0.68,
+        0.7
+      ],
+      "cv-00252||cv-00271": [
+        0.7,
+        0.75,
+        0.78
+      ],
+      "cv-00247||cv-00252": [
+        0.81,
+        0.56,
+        0.58
+      ],
+      "cv-00237||cv-00252": [
+        0.63,
+        0.59,
+        0.63
+      ],
+      "cv-00201||cv-00252": [
+        0.55,
+        0.67,
+        0.54
+      ],
+      "cv-00235||cv-00252": [
+        0.65,
+        0.52,
+        0.6
+      ],
+      "cv-00229||cv-00252": [
+        0.52,
+        0.72,
+        0.7
+      ],
+      "cv-00247||cv-00271": [
+        0.51,
+        0.53,
+        0.51
+      ],
+      "cv-00237||cv-00271": [
+        0.8,
+        0.78,
+        0.88
+      ],
+      "cv-00201||cv-00271": [
+        0.6,
+        0.63,
+        0.63
+      ],
+      "cv-00235||cv-00271": [
+        0.54,
+        0.78,
+        0.62
+      ],
+      "cv-00229||cv-00271": [
+        0.81,
+        0.81,
+        0.83
+      ],
+      "cv-00237||cv-00247": [
+        0.59,
+        0.6,
+        0.81
+      ],
+      "cv-00201||cv-00247": [
+        0.56,
+        0.55,
+        0.67
+      ],
+      "cv-00235||cv-00247": [
+        0.6,
+        0.62,
+        0.8
+      ],
+      "cv-00229||cv-00247": [
+        0.7,
+        0.74,
+        0.78
+      ],
+      "cv-00201||cv-00237": [
+        0.56,
+        0.57,
+        0.61
+      ],
+      "cv-00235||cv-00237": [
+        0.64,
+        0.7,
+        0.68
+      ],
+      "cv-00229||cv-00237": [
+        0.7,
+        0.59,
+        0.67
+      ],
+      "cv-00201||cv-00235": [
+        0.55,
+        0.53,
+        0.54
+      ],
+      "cv-00201||cv-00229": [
+        0.78,
+        0.78,
+        0.74
+      ],
+      "cv-00229||cv-00235": [
+        0.63,
+        0.74,
+        0.64
+      ],
+      "cv-00233||cv-00293": [
+        0.86,
+        0.87,
+        0.85
+      ],
+      "cv-00233||cv-00242": [
+        0.95,
+        0.94,
+        0.9
+      ],
+      "cv-00233||cv-00256": [
+        0.59,
+        0.55,
+        0.75
+      ],
+      "cv-00210||cv-00233": [
+        0.61,
+        0.52,
+        0.62
+      ],
+      "cv-00233||cv-00276": [
+        0.63,
+        0.64,
+        0.52
+      ],
+      "cv-00233||cv-00279": [
+        0.58,
+        0.59,
+        0.57
+      ],
+      "cv-00242||cv-00293": [
+        0.85,
+        0.86,
+        0.82
+      ],
+      "cv-00256||cv-00293": [
+        0.72,
+        0.73,
+        0.68
+      ],
+      "cv-00210||cv-00293": [
+        0.89,
+        0.88,
+        0.88
+      ],
+      "cv-00276||cv-00293": [
+        0.85,
+        0.87,
+        0.81
+      ],
+      "cv-00279||cv-00293": [
+        0.79,
+        0.88,
+        0.88
+      ],
+      "cv-00242||cv-00256": [
+        0.97,
+        0.93,
+        0.9
+      ],
+      "cv-00210||cv-00242": [
+        0.92,
+        0.98,
+        0.93
+      ],
+      "cv-00242||cv-00276": [
+        0.97,
+        0.97,
+        0.98
+      ],
+      "cv-00242||cv-00279": [
+        0.93,
+        0.9,
+        0.92
+      ],
+      "cv-00210||cv-00256": [
+        0.82,
+        0.79,
+        0.78
+      ],
+      "cv-00256||cv-00276": [
+        0.54,
+        0.56,
+        0.6
+      ],
+      "cv-00256||cv-00279": [
+        0.51,
+        0.64,
+        0.51
+      ],
+      "cv-00210||cv-00276": [
+        0.64,
+        0.7,
+        0.67
+      ],
+      "cv-00210||cv-00279": [
+        0.55,
+        0.8,
+        0.53
+      ],
+      "cv-00276||cv-00279": [
+        0.67,
+        0.65,
+        0.69
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00213",
+        "cv-00205",
+        "cv-00272",
+        "cv-00284",
+        "cv-00218",
+        "cv-00270",
+        "cv-00249",
+        "cv-00298",
+        "cv-00206",
+        "cv-00215",
+        "cv-00261",
+        "cv-00271",
+        "cv-00252",
+        "cv-00247",
+        "cv-00201",
+        "cv-00235",
+        "cv-00237",
+        "cv-00229",
+        "cv-00242",
+        "cv-00293",
+        "cv-00233",
+        "cv-00256",
+        "cv-00210",
+        "cv-00276",
+        "cv-00279"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00213",
+        "cv-00205",
+        "cv-00272",
+        "cv-00284",
+        "cv-00218",
+        "cv-00270",
+        "cv-00249",
+        "cv-00298",
+        "cv-00206",
+        "cv-00215",
+        "cv-00261",
+        "cv-00271",
+        "cv-00252",
+        "cv-00247",
+        "cv-00201",
+        "cv-00237",
+        "cv-00235",
+        "cv-00229",
+        "cv-00242",
+        "cv-00293",
+        "cv-00233",
+        "cv-00256",
+        "cv-00210",
+        "cv-00276",
+        "cv-00279"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00213",
+        "cv-00205",
+        "cv-00272",
+        "cv-00284",
+        "cv-00270",
+        "cv-00218",
+        "cv-00249",
+        "cv-00298",
+        "cv-00206",
+        "cv-00215",
+        "cv-00261",
+        "cv-00271",
+        "cv-00252",
+        "cv-00247",
+        "cv-00201",
+        "cv-00235",
+        "cv-00237",
+        "cv-00229",
+        "cv-00242",
+        "cv-00293",
+        "cv-00233",
+        "cv-00256",
+        "cv-00210",
+        "cv-00276",
+        "cv-00279"
+      ]
+    ]
+  }
+}

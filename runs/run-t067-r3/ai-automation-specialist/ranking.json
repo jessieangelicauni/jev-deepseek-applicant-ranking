@@ -1,0 +1,5277 @@
+{
+  "job_profile_id": "ai-automation-specialist",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "daniel-adif-nugroho",
+      "final_score": 0.70625,
+      "criterion_score": 0.70625,
+      "profile": {
+        "strong": 0.6825,
+        "partial": 0.0475,
+        "none": 0.27
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.47,
+            "partial": 0.11,
+            "none": 0.42
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.405,
+          "probabilities": {
+            "strong": 0.4,
+            "partial": 0.01,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.5800000000000001,
+          "probabilities": {
+            "strong": 0.54,
+            "partial": 0.08,
+            "none": 0.38
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.04,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.29,
+            "partial": 0.71,
+            "none": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00270",
+      "final_score": 0.5772499999999999,
+      "criterion_score": 0.56475,
+      "profile": {
+        "strong": 0.499,
+        "partial": 0.1315,
+        "none": 0.3695
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9199999999999999,
+          "probabilities": {
+            "strong": 0.85,
+            "partial": 0.14,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9299999999999999,
+          "probabilities": {
+            "strong": 0.87,
+            "partial": 0.12,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.10500000000000001,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.07,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.315,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.47,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.04,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.9,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.02,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.84,
+            "none": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00214",
+      "final_score": 0.5435000000000001,
+      "criterion_score": 0.556,
+      "profile": {
+        "strong": 0.491,
+        "partial": 0.13,
+        "none": 0.379
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.32,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.1,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.04,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.15,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.05,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9500000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.04,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.18,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.32,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.0,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.67,
+          "probabilities": {
+            "strong": 0.52,
+            "partial": 0.3,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.04,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.84,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.03,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.945,
+          "probabilities": {
+            "strong": 0.94,
+            "partial": 0.01,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47000000000000003,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.68,
+            "none": 0.19
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00284",
+      "final_score": 0.48525,
+      "criterion_score": 0.47275,
+      "profile": {
+        "strong": 0.374,
+        "partial": 0.1975,
+        "none": 0.4285
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.89,
+          "probabilities": {
+            "strong": 0.79,
+            "partial": 0.2,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.82,
+          "probabilities": {
+            "strong": 0.74,
+            "partial": 0.16,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.46,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.745,
+          "probabilities": {
+            "strong": 0.73,
+            "partial": 0.03,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.585,
+          "probabilities": {
+            "strong": 0.47,
+            "partial": 0.23,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.57,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.84,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.94,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.2,
+            "none": 0.38
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.915,
+          "probabilities": {
+            "strong": 0.91,
+            "partial": 0.01,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.78,
+            "none": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00231",
+      "final_score": 0.4783798977853492,
+      "criterion_score": 0.4694999999999999,
+      "profile": {
+        "strong": 0.343,
+        "partial": 0.253,
+        "none": 0.404
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15000000000000002,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.1,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.04,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.425,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.73,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.03,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.88,
+          "probabilities": {
+            "strong": 0.86,
+            "partial": 0.04,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.67,
+          "probabilities": {
+            "strong": 0.54,
+            "partial": 0.26,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.0,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.925,
+          "probabilities": {
+            "strong": 0.89,
+            "partial": 0.07,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.33,
+          "probabilities": {
+            "strong": 0.23,
+            "partial": 0.2,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.92,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.7,
+          "probabilities": {
+            "strong": 0.44,
+            "partial": 0.52,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.89,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.04,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.44,
+            "partial": 0.41,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42000000000000004,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.78,
+            "none": 0.19
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00205",
+      "final_score": 0.4775809199318569,
+      "criterion_score": 0.48250000000000004,
+      "profile": {
+        "strong": 0.3645,
+        "partial": 0.236,
+        "none": 0.3995
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.785,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.03,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.83,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.26,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.13,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045000000000000005,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.07,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.71,
+          "probabilities": {
+            "strong": 0.48,
+            "partial": 0.46,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42500000000000004,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.65,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.945,
+          "probabilities": {
+            "strong": 0.94,
+            "partial": 0.01,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.39,
+            "partial": 0.31,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.88,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.96,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.03,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.715,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.03,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.9,
+            "none": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00234",
+      "final_score": 0.4727287052810902,
+      "criterion_score": 0.4727499999999999,
+      "profile": {
+        "strong": 0.34900000000000003,
+        "partial": 0.2475,
+        "none": 0.4035
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.55,
+            "partial": 0.23,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.96,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9550000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.07,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9550000000000001,
+          "probabilities": {
+            "strong": 0.91,
+            "partial": 0.09,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.22,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.685,
+          "probabilities": {
+            "strong": 0.55,
+            "partial": 0.27,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.61,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9500000000000001,
+          "probabilities": {
+            "strong": 0.91,
+            "partial": 0.08,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.75,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09000000000000001,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.14,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.6,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.84,
+            "none": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00213",
+      "final_score": 0.44975000000000004,
+      "criterion_score": 0.46225000000000005,
+      "profile": {
+        "strong": 0.304,
+        "partial": 0.3165,
+        "none": 0.3795
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.15,
+            "none": 0.4
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.71,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.34,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41500000000000004,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.51,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.62,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.5800000000000001,
+          "probabilities": {
+            "strong": 0.53,
+            "partial": 0.1,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35500000000000004,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.55,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.735,
+          "probabilities": {
+            "strong": 0.49,
+            "partial": 0.49,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.06,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.84,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9450000000000001,
+          "probabilities": {
+            "strong": 0.91,
+            "partial": 0.07,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.0,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.89,
+            "none": 0.08
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00224",
+      "final_score": 0.32336168164313217,
+      "criterion_score": 0.31375,
+      "profile": {
+        "strong": 0.189,
+        "partial": 0.2495,
+        "none": 0.5615
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.034999999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.01,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9650000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.07,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.28,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.95,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.42,
+            "none": 0.55
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.39,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.47,
+            "none": 0.5
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.965,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.01,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.31,
+            "partial": 0.33,
+            "none": 0.36
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.89,
+          "probabilities": {
+            "strong": 0.79,
+            "partial": 0.2,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.89,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.105,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.19,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.29000000000000004,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.46,
+            "none": 0.48
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.3,
+            "none": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00254",
+      "final_score": 0.3153847678385996,
+      "criterion_score": 0.3015,
+      "profile": {
+        "strong": 0.188,
+        "partial": 0.227,
+        "none": 0.585
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.1,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.935,
+          "probabilities": {
+            "strong": 0.9,
+            "partial": 0.07,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.675,
+          "probabilities": {
+            "strong": 0.48,
+            "partial": 0.39,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.97,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.09,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.44499999999999995,
+          "probabilities": {
+            "strong": 0.29,
+            "partial": 0.31,
+            "none": 0.4
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.26,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.32,
+            "none": 0.58
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16499999999999998,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.03,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.595,
+          "probabilities": {
+            "strong": 0.51,
+            "partial": 0.17,
+            "none": 0.32
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.04,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.92,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.11,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.44500000000000006,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.55,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.175,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.35,
+            "none": 0.65
+          }
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "candidate_id": "cv-00285",
+      "final_score": 0.3025710074612868,
+      "criterion_score": 0.29625,
+      "profile": {
+        "strong": 0.1605,
+        "partial": 0.27149999999999996,
+        "none": 0.568
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.03,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.215,
+          "probabilities": {
+            "strong": 0.18,
+            "partial": 0.07,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.29,
+            "none": 0.7
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.97,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.34,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.66,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.36,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.255,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.43,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.88,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.92,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9299999999999999,
+          "probabilities": {
+            "strong": 0.86,
+            "partial": 0.14,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.2,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.14,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.28,
+            "none": 0.72
+          }
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "candidate_id": "cv-00253",
+      "final_score": 0.28542793031892094,
+      "criterion_score": 0.28900000000000003,
+      "profile": {
+        "strong": 0.195,
+        "partial": 0.188,
+        "none": 0.617
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.12,
+            "none": 0.72
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.915,
+          "probabilities": {
+            "strong": 0.88,
+            "partial": 0.07,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.73,
+          "probabilities": {
+            "strong": 0.66,
+            "partial": 0.14,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.25,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.1,
+            "none": 0.7
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.225,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.13,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.84,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.07,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5449999999999999,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.85,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.235,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.25,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.59,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.66,
+          "probabilities": {
+            "strong": 0.39,
+            "partial": 0.54,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "candidate_id": "cv-00210",
+      "final_score": 0.26191666666666663,
+      "criterion_score": 0.26375,
+      "profile": {
+        "strong": 0.2375,
+        "partial": 0.052500000000000005,
+        "none": 0.71
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9500000000000001,
+          "probabilities": {
+            "strong": 0.91,
+            "partial": 0.08,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.0,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.05,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.02,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.845,
+          "probabilities": {
+            "strong": 0.83,
+            "partial": 0.03,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.725,
+          "probabilities": {
+            "strong": 0.64,
+            "partial": 0.17,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.58,
+            "partial": 0.13,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.02,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.03,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7250000000000001,
+          "probabilities": {
+            "strong": 0.53,
+            "partial": 0.39,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "candidate_id": "cv-00247",
+      "final_score": 0.25975,
+      "criterion_score": 0.24724999999999997,
+      "profile": {
+        "strong": 0.13799999999999998,
+        "partial": 0.2185,
+        "none": 0.6435
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.845,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.29,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.94,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.97,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.61,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.215,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.37,
+            "none": 0.6
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.15,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "candidate_id": "cv-00297",
+      "final_score": 0.25059641638225255,
+      "criterion_score": 0.24825,
+      "profile": {
+        "strong": 0.1765,
+        "partial": 0.14350000000000002,
+        "none": 0.6799999999999999
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.20500000000000002,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.13,
+            "none": 0.73
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.92,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.08,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.94,
+            "partial": 0.06,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.365,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.47,
+            "none": 0.4
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.26,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.44,
+            "none": 0.52
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.61,
+          "probabilities": {
+            "strong": 0.3,
+            "partial": 0.62,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.15,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "candidate_id": "cv-00261",
+      "final_score": 0.24574999999999997,
+      "criterion_score": 0.25825,
+      "profile": {
+        "strong": 0.152,
+        "partial": 0.2125,
+        "none": 0.6355000000000001
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.985,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.01,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.9,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.06,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.97,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.48,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.94,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.97,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.21,
+            "none": 0.52
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.755,
+          "probabilities": {
+            "strong": 0.66,
+            "partial": 0.19,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "candidate_id": "cv-00242",
+      "final_score": 0.239089590443686,
+      "criterion_score": 0.24775,
+      "profile": {
+        "strong": 0.1775,
+        "partial": 0.1405,
+        "none": 0.682
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.985,
+          "probabilities": {
+            "strong": 0.98,
+            "partial": 0.01,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.935,
+          "probabilities": {
+            "strong": 0.88,
+            "partial": 0.11,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.99,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.0,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.09,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8200000000000001,
+          "probabilities": {
+            "strong": 0.65,
+            "partial": 0.34,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47500000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.93,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.49,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.96,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.34,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "candidate_id": "cv-00258",
+      "final_score": 0.186,
+      "criterion_score": 0.1735,
+      "profile": {
+        "strong": 0.057999999999999996,
+        "partial": 0.231,
+        "none": 0.7110000000000001
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.28,
+            "none": 0.69
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5700000000000001,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.86,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.97,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.02,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.97,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.97,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.97,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.47,
+            "none": 0.52
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "candidate_id": "cv-00259",
+      "final_score": 0.16749999999999998,
+      "criterion_score": 0.18,
+      "profile": {
+        "strong": 0.1385,
+        "partial": 0.08299999999999999,
+        "none": 0.7785
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.845,
+          "probabilities": {
+            "strong": 0.78,
+            "partial": 0.13,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.060000000000000005,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.02,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.175,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.11,
+            "none": 0.77
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.49,
+            "partial": 0.14,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.26,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.02,
+            "none": 0.73
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32499999999999996,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.47,
+            "none": 0.44
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.835,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.27,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.29,
+            "partial": 0.48,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "candidate_id": "cv-00286",
+      "final_score": 0.14636538461538462,
+      "criterion_score": 0.1555,
+      "profile": {
+        "strong": 0.0705,
+        "partial": 0.16999999999999998,
+        "none": 0.7595
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.01,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.14,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.06,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.89,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.91,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12000000000000001,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.2,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.395,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.49,
+            "none": 0.36
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.65,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "candidate_id": "cv-00283",
+      "final_score": 0.12324999999999997,
+      "criterion_score": 0.12324999999999997,
+      "profile": {
+        "strong": 0.056999999999999995,
+        "partial": 0.1325,
+        "none": 0.8105
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Java",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Large Language Models",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "OpenAI API",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "GPT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Natural Language Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Conversational AI",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Automation",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Chatbot Development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Virtual Assistants",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "API Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Telephony Integration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "AWS",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.93,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Google Cloud",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.060000000000000005,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.1,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Azure",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.92,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.51,
+            "none": 0.47
+          }
+        },
+        {
+          "requirement": "Predictive Analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Prompt Engineering",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.8666666666666667,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00214||cv-00270": [
+        "cv-00270",
+        "cv-00270",
+        "cv-00270"
+      ],
+      "cv-00205||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00205||cv-00234": [
+        "cv-00234",
+        "cv-00234",
+        "cv-00234"
+      ],
+      "cv-00205||cv-00231": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00205||cv-00213": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ],
+      "cv-00234||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00231||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00213||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00231||cv-00234": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00213||cv-00234": [
+        "cv-00234",
+        "cv-00234",
+        "cv-00234"
+      ],
+      "cv-00213||cv-00231": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00224||cv-00254": [
+        "cv-00254",
+        "cv-00254",
+        "cv-00254"
+      ],
+      "cv-00224||cv-00285": [
+        "cv-00224",
+        "cv-00224",
+        "cv-00224"
+      ],
+      "cv-00224||cv-00253": [
+        "cv-00224",
+        "cv-00224",
+        "cv-00224"
+      ],
+      "cv-00210||cv-00224": [
+        "cv-00224",
+        "cv-00224",
+        "cv-00224"
+      ],
+      "cv-00254||cv-00285": [
+        "cv-00254",
+        "cv-00254",
+        "cv-00254"
+      ],
+      "cv-00253||cv-00254": [
+        "cv-00254",
+        "cv-00254",
+        "cv-00254"
+      ],
+      "cv-00210||cv-00254": [
+        "cv-00254",
+        "cv-00254",
+        "cv-00254"
+      ],
+      "cv-00253||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00210||cv-00285": [
+        "cv-00285",
+        "cv-00285",
+        "cv-00285"
+      ],
+      "cv-00210||cv-00253": [
+        "cv-00253",
+        "cv-00253",
+        "cv-00253"
+      ],
+      "cv-00261||cv-00297": [
+        "cv-00297",
+        "cv-00297",
+        "cv-00297"
+      ],
+      "cv-00242||cv-00261": [
+        "cv-00242",
+        "cv-00242",
+        "cv-00261"
+      ],
+      "cv-00247||cv-00261": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00242||cv-00297": [
+        "cv-00242",
+        "cv-00297",
+        "cv-00297"
+      ],
+      "cv-00247||cv-00297": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00297"
+      ],
+      "cv-00242||cv-00247": [
+        "cv-00247",
+        "cv-00247",
+        "cv-00247"
+      ],
+      "cv-00258||cv-00259": [
+        "cv-00258",
+        "cv-00258",
+        "cv-00258"
+      ],
+      "cv-00259||cv-00286": [
+        "cv-00286",
+        "cv-00259",
+        "cv-00286"
+      ],
+      "cv-00258||cv-00286": [
+        "cv-00258",
+        "cv-00258",
+        "cv-00258"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00214||cv-00270": [
+        0.59,
+        0.82,
+        0.55
+      ],
+      "cv-00205||cv-00284": [
+        0.74,
+        0.78,
+        0.75
+      ],
+      "cv-00205||cv-00234": [
+        0.67,
+        0.66,
+        0.55
+      ],
+      "cv-00205||cv-00231": [
+        0.72,
+        0.72,
+        0.73
+      ],
+      "cv-00205||cv-00213": [
+        0.67,
+        0.66,
+        0.65
+      ],
+      "cv-00234||cv-00284": [
+        0.71,
+        0.74,
+        0.74
+      ],
+      "cv-00231||cv-00284": [
+        0.61,
+        0.59,
+        0.61
+      ],
+      "cv-00213||cv-00284": [
+        0.84,
+        0.81,
+        0.83
+      ],
+      "cv-00231||cv-00234": [
+        0.66,
+        0.7,
+        0.65
+      ],
+      "cv-00213||cv-00234": [
+        0.67,
+        0.72,
+        0.74
+      ],
+      "cv-00213||cv-00231": [
+        0.84,
+        0.84,
+        0.85
+      ],
+      "cv-00224||cv-00254": [
+        0.71,
+        0.75,
+        0.56
+      ],
+      "cv-00224||cv-00285": [
+        0.77,
+        0.76,
+        0.78
+      ],
+      "cv-00224||cv-00253": [
+        0.96,
+        0.87,
+        0.88
+      ],
+      "cv-00210||cv-00224": [
+        0.96,
+        0.97,
+        0.93
+      ],
+      "cv-00254||cv-00285": [
+        0.8,
+        0.83,
+        0.62
+      ],
+      "cv-00253||cv-00254": [
+        0.94,
+        0.95,
+        0.94
+      ],
+      "cv-00210||cv-00254": [
+        0.87,
+        0.89,
+        0.9
+      ],
+      "cv-00253||cv-00285": [
+        0.9,
+        0.74,
+        0.88
+      ],
+      "cv-00210||cv-00285": [
+        0.91,
+        0.91,
+        0.93
+      ],
+      "cv-00210||cv-00253": [
+        0.54,
+        0.6,
+        0.62
+      ],
+      "cv-00261||cv-00297": [
+        0.68,
+        0.52,
+        0.57
+      ],
+      "cv-00242||cv-00261": [
+        0.66,
+        0.63,
+        0.69
+      ],
+      "cv-00247||cv-00261": [
+        0.78,
+        0.82,
+        0.81
+      ],
+      "cv-00242||cv-00297": [
+        0.53,
+        0.5,
+        0.7
+      ],
+      "cv-00247||cv-00297": [
+        0.55,
+        0.56,
+        0.63
+      ],
+      "cv-00242||cv-00247": [
+        0.87,
+        0.51,
+        0.88
+      ],
+      "cv-00258||cv-00259": [
+        0.84,
+        0.86,
+        0.83
+      ],
+      "cv-00259||cv-00286": [
+        0.59,
+        0.55,
+        0.61
+      ],
+      "cv-00258||cv-00286": [
+        0.83,
+        0.82,
+        0.76
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "daniel-adif-nugroho",
+        "cv-00270",
+        "cv-00214",
+        "cv-00284",
+        "cv-00231",
+        "cv-00205",
+        "cv-00234",
+        "cv-00213",
+        "cv-00224",
+        "cv-00254",
+        "cv-00285",
+        "cv-00253",
+        "cv-00210",
+        "cv-00247",
+        "cv-00297",
+        "cv-00261",
+        "cv-00242",
+        "cv-00258",
+        "cv-00259",
+        "cv-00286",
+        "cv-00283"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00270",
+        "cv-00214",
+        "cv-00284",
+        "cv-00231",
+        "cv-00205",
+        "cv-00234",
+        "cv-00213",
+        "cv-00224",
+        "cv-00254",
+        "cv-00285",
+        "cv-00253",
+        "cv-00210",
+        "cv-00247",
+        "cv-00242",
+        "cv-00297",
+        "cv-00261",
+        "cv-00258",
+        "cv-00259",
+        "cv-00286",
+        "cv-00283"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00270",
+        "cv-00214",
+        "cv-00284",
+        "cv-00205",
+        "cv-00231",
+        "cv-00234",
+        "cv-00213",
+        "cv-00224",
+        "cv-00254",
+        "cv-00285",
+        "cv-00253",
+        "cv-00210",
+        "cv-00247",
+        "cv-00297",
+        "cv-00261",
+        "cv-00242",
+        "cv-00258",
+        "cv-00259",
+        "cv-00286",
+        "cv-00283"
+      ]
+    ]
+  }
+}

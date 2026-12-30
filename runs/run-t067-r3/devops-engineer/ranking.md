@@ -1,0 +1,26 @@
+# Ranking: devops-engineer
+
+> Ranked primarily by a transparent, per-criterion evidence score; Jev's pairwise judgment only breaks ties among candidates the transparent score alone can't separate.
+
+1. **cv-00236** (score=0.191 [strong=0.13 partial=0.12 none=0.75], final_score=0.1869)
+2. **cv-00226** (score=0.173 [strong=0.09 partial=0.16 none=0.75], final_score=0.1828)
+3. **cv-00240** (score=0.193 [strong=0.10 partial=0.18 none=0.72], final_score=0.1804)
+4. **cv-00286** (score=0.177 [strong=0.10 partial=0.15 none=0.75], final_score=0.1767)
+5. **cv-00299** (score=0.152 [strong=0.04 partial=0.22 none=0.74], final_score=0.1642)
+6. **cv-00211** (score=0.161 [strong=0.08 partial=0.17 none=0.75], final_score=0.1619)
+7. **cv-00245** (score=0.154 [strong=0.08 partial=0.14 none=0.78], final_score=0.1611)
+8. **cv-00296** (score=0.157 [strong=0.06 partial=0.19 none=0.75], final_score=0.1611)
+9. **cv-00283** (score=0.165 [strong=0.08 partial=0.16 none=0.76], final_score=0.1552)
+10. **cv-00268** (score=0.145 [strong=0.06 partial=0.16 none=0.78], final_score=0.1529)
+11. **cv-00231** (score=0.141 [strong=0.07 partial=0.15 none=0.78], final_score=0.1382)
+12. **cv-00227** (score=0.125 [strong=0.04 partial=0.18 none=0.79], final_score=0.1379)
+13. **cv-00244** (score=0.130 [strong=0.04 partial=0.17 none=0.78], final_score=0.1376)
+14. **cv-00235** (score=0.131 [strong=0.05 partial=0.17 none=0.78], final_score=0.1264)
+15. **cv-00266** (score=0.120 [strong=0.01 partial=0.22 none=0.77], final_score=0.1246)
+16. **cv-00239** (score=0.105 [strong=0.04 partial=0.14 none=0.83], final_score=0.1121)
+17. **cv-00255** (score=0.100 [strong=0.01 partial=0.18 none=0.81], final_score=0.0993)
+18. **cv-00234** (score=0.103 [strong=0.03 partial=0.14 none=0.83], final_score=0.0961)
+19. **cv-00265** (score=0.095 [strong=0.03 partial=0.14 none=0.84], final_score=0.0915)
+20. **cv-00228** (score=0.085 [strong=0.02 partial=0.13 none=0.85], final_score=0.0881)
+21. **cv-00280** (score=0.070 [strong=0.01 partial=0.12 none=0.87], final_score=0.0809)
+22. **cv-00281** (score=0.078 [strong=0.00 partial=0.15 none=0.85], final_score=0.0660)

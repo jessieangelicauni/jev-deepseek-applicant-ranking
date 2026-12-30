@@ -1,0 +1,7505 @@
+{
+  "job_profile_id": "devops-engineer",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "cv-00236",
+      "final_score": 0.1869055439655555,
+      "criterion_score": 0.1905769230769231,
+      "profile": {
+        "strong": 0.12884615384615386,
+        "partial": 0.12346153846153846,
+        "none": 0.7476923076923078
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.22,
+            "partial": 0.61,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.685,
+          "probabilities": {
+            "strong": 0.41,
+            "partial": 0.55,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.79,
+          "probabilities": {
+            "strong": 0.65,
+            "partial": 0.28,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8250000000000001,
+          "probabilities": {
+            "strong": 0.66,
+            "partial": 0.33,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.67,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9400000000000001,
+          "probabilities": {
+            "strong": 0.89,
+            "partial": 0.1,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.59,
+          "probabilities": {
+            "strong": 0.35,
+            "partial": 0.48,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00226",
+      "final_score": 0.1828119312885614,
+      "criterion_score": 0.17326923076923076,
+      "profile": {
+        "strong": 0.09307692307692307,
+        "partial": 0.16038461538461538,
+        "none": 0.7465384615384616
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.31,
+            "partial": 0.61,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.74,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.3,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.66,
+          "probabilities": {
+            "strong": 0.38,
+            "partial": 0.56,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.74,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.735,
+          "probabilities": {
+            "strong": 0.52,
+            "partial": 0.43,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.72,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.535,
+          "probabilities": {
+            "strong": 0.26,
+            "partial": 0.55,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00240",
+      "final_score": 0.18038461538461537,
+      "criterion_score": 0.19288461538461538,
+      "profile": {
+        "strong": 0.1026923076923077,
+        "partial": 0.18038461538461537,
+        "none": 0.716923076923077
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.71,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.81,
+          "probabilities": {
+            "strong": 0.63,
+            "partial": 0.36,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.62,
+          "probabilities": {
+            "strong": 0.3,
+            "partial": 0.64,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.94,
+          "probabilities": {
+            "strong": 0.88,
+            "partial": 0.12,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.78,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.685,
+          "probabilities": {
+            "strong": 0.38,
+            "partial": 0.61,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.61,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.74,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43499999999999994,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.57,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00286",
+      "final_score": 0.17671878467752675,
+      "criterion_score": 0.17653846153846153,
+      "profile": {
+        "strong": 0.10230769230769231,
+        "partial": 0.14846153846153845,
+        "none": 0.7492307692307693
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41500000000000004,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.81,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.105,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.19,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.06,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.79,
+          "probabilities": {
+            "strong": 0.61,
+            "partial": 0.36,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.3,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.48,
+            "none": 0.46
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.89,
+          "probabilities": {
+            "strong": 0.78,
+            "partial": 0.22,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045000000000000005,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.07,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.060000000000000005,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.1,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9550000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.07,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.475,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.53,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45999999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.86,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00299",
+      "final_score": 0.16423076923076924,
+      "criterion_score": 0.15173076923076922,
+      "profile": {
+        "strong": 0.04115384615384616,
+        "partial": 0.22115384615384615,
+        "none": 0.7376923076923076
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.82,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.14,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.3,
+            "partial": 0.44,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.18,
+            "partial": 0.76,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.92,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.28,
+            "partial": 0.59,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.73,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.26,
+            "none": 0.72
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.63,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00211",
+      "final_score": 0.16191131430600558,
+      "criterion_score": 0.16057692307692306,
+      "profile": {
+        "strong": 0.07538461538461538,
+        "partial": 0.17038461538461538,
+        "none": 0.7542307692307693
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.72,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.11,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.675,
+          "probabilities": {
+            "strong": 0.36,
+            "partial": 0.63,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.63,
+          "probabilities": {
+            "strong": 0.32,
+            "partial": 0.62,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.08,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.75,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.69,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43000000000000005,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.66,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00245",
+      "final_score": 0.16108548981312978,
+      "criterion_score": 0.15403846153846157,
+      "profile": {
+        "strong": 0.08461538461538462,
+        "partial": 0.13884615384615384,
+        "none": 0.7765384615384616
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.54,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.16,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.87,
+          "probabilities": {
+            "strong": 0.75,
+            "partial": 0.24,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.21,
+            "none": 0.76
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.36,
+            "partial": 0.61,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.72,
+          "probabilities": {
+            "strong": 0.47,
+            "partial": 0.5,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.61,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.26,
+            "partial": 0.56,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00296",
+      "final_score": 0.1610753917173421,
+      "criterion_score": 0.15653846153846154,
+      "profile": {
+        "strong": 0.061153846153846156,
+        "partial": 0.19076923076923077,
+        "none": 0.7480769230769231
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.73,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.79,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.11,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.72,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.54,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.67,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.775,
+          "probabilities": {
+            "strong": 0.56,
+            "partial": 0.43,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.44999999999999996,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.7,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.01,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.28,
+            "partial": 0.56,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.27,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00283",
+      "final_score": 0.15517843668161033,
+      "criterion_score": 0.16480769230769227,
+      "profile": {
+        "strong": 0.08499999999999999,
+        "partial": 0.15961538461538463,
+        "none": 0.7553846153846154
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.85,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.53,
+            "partial": 0.46,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.785,
+          "probabilities": {
+            "strong": 0.63,
+            "partial": 0.31,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.895,
+          "probabilities": {
+            "strong": 0.79,
+            "partial": 0.21,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.82,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.81,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22999999999999998,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.42,
+            "none": 0.56
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00268",
+      "final_score": 0.1529463136401971,
+      "criterion_score": 0.14461538461538462,
+      "profile": {
+        "strong": 0.06461538461538462,
+        "partial": 0.16,
+        "none": 0.7753846153846153
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.405,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.67,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.26,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.53,
+            "partial": 0.46,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13999999999999999,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.24,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.79,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.84,
+          "probabilities": {
+            "strong": 0.69,
+            "partial": 0.3,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.76,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45000000000000007,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.56,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "candidate_id": "cv-00231",
+      "final_score": 0.13820265432637738,
+      "criterion_score": 0.14115384615384616,
+      "profile": {
+        "strong": 0.065,
+        "partial": 0.1523076923076923,
+        "none": 0.7826923076923078
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.185,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.35,
+            "none": 0.64
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.8,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.905,
+          "probabilities": {
+            "strong": 0.81,
+            "partial": 0.19,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6950000000000001,
+          "probabilities": {
+            "strong": 0.43,
+            "partial": 0.53,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.625,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.71,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.8,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.37,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "candidate_id": "cv-00227",
+      "final_score": 0.13792021149756567,
+      "criterion_score": 0.12538461538461537,
+      "profile": {
+        "strong": 0.03692307692307692,
+        "partial": 0.1769230769230769,
+        "none": 0.7861538461538462
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.49,
+            "none": 0.51
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.19,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045000000000000005,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.07,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.37,
+            "partial": 0.59,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.415,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.59,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.77,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.32,
+            "partial": 0.65,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.04,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.34,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.64,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.52,
+            "none": 0.42
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "candidate_id": "cv-00244",
+      "final_score": 0.13760888467322002,
+      "criterion_score": 0.13,
+      "profile": {
+        "strong": 0.04269230769230769,
+        "partial": 0.17461538461538462,
+        "none": 0.7826923076923078
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.46,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.17,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.8,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9149999999999999,
+          "probabilities": {
+            "strong": 0.83,
+            "partial": 0.17,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.23,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09000000000000001,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.14,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42500000000000004,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.81,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.66,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.96,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "candidate_id": "cv-00235",
+      "final_score": 0.12643640011883844,
+      "criterion_score": 0.13115384615384615,
+      "profile": {
+        "strong": 0.046538461538461535,
+        "partial": 0.16923076923076924,
+        "none": 0.7842307692307693
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.2,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.4,
+            "none": 0.6
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7949999999999999,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.41,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.78,
+          "probabilities": {
+            "strong": 0.58,
+            "partial": 0.4,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.71,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.325,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.65,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.72,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.99,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "candidate_id": "cv-00266",
+      "final_score": 0.12460779119352561,
+      "criterion_score": 0.12000000000000001,
+      "profile": {
+        "strong": 0.01,
+        "partial": 0.22,
+        "none": 0.77
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43000000000000005,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.8,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.88,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.405,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.79,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.83,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.28500000000000003,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.53,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.44,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.86,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.8,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "candidate_id": "cv-00239",
+      "final_score": 0.11211129530023949,
+      "criterion_score": 0.10480769230769231,
+      "profile": {
+        "strong": 0.03538461538461539,
+        "partial": 0.13884615384615384,
+        "none": 0.8257692307692307
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.235,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.47,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.13,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.2,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.885,
+          "probabilities": {
+            "strong": 0.77,
+            "partial": 0.23,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.76,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.325,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.61,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.495,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.99,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "candidate_id": "cv-00255",
+      "final_score": 0.09925946810619024,
+      "criterion_score": 0.0996153846153846,
+      "profile": {
+        "strong": 0.008461538461538461,
+        "partial": 0.1823076923076923,
+        "none": 0.8092307692307692
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.87,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42000000000000004,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.8,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.82,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 1.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.49,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.98,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "candidate_id": "cv-00234",
+      "final_score": 0.09607815769875791,
+      "criterion_score": 0.10326923076923077,
+      "profile": {
+        "strong": 0.033461538461538466,
+        "partial": 0.1396153846153846,
+        "none": 0.8269230769230769
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.72,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.18,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43999999999999995,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.82,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8350000000000001,
+          "probabilities": {
+            "strong": 0.67,
+            "partial": 0.33,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.535,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.73,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.75,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "candidate_id": "cv-00265",
+      "final_score": 0.09147435897435897,
+      "criterion_score": 0.0948076923076923,
+      "profile": {
+        "strong": 0.02538461538461538,
+        "partial": 0.13884615384615384,
+        "none": 0.8357692307692308
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.15,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7949999999999999,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.41,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.84,
+            "none": 0.11
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.23500000000000001,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.45,
+            "none": 0.54
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.84,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.44,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.86,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "candidate_id": "cv-00228",
+      "final_score": 0.08814102564102563,
+      "criterion_score": 0.0848076923076923,
+      "profile": {
+        "strong": 0.01769230769230769,
+        "partial": 0.13423076923076924,
+        "none": 0.8480769230769231
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.2,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.105,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.21,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17500000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.33,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.72,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.22,
+            "none": 0.73
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5599999999999999,
+          "probabilities": {
+            "strong": 0.35,
+            "partial": 0.42,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.78,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.55,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "candidate_id": "cv-00280",
+      "final_score": 0.08085040364166576,
+      "criterion_score": 0.07038461538461539,
+      "profile": {
+        "strong": 0.008076923076923077,
+        "partial": 0.12461538461538463,
+        "none": 0.8673076923076923
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.15,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.44,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.84,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.28,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.56,
+            "none": 0.44
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5800000000000001,
+          "probabilities": {
+            "strong": 0.18,
+            "partial": 0.8,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.23500000000000001,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.45,
+            "none": 0.54
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.39,
+            "none": 0.61
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "candidate_id": "cv-00281",
+      "final_score": 0.06596153846153846,
+      "criterion_score": 0.07846153846153846,
+      "profile": {
+        "strong": 0.003076923076923077,
+        "partial": 0.15076923076923077,
+        "none": 0.8461538461538461
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "Linux",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Terraform",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Ansible",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.3,
+            "none": 0.7
+          }
+        },
+        {
+          "requirement": "Puppet",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "EC2",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "EBS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "S3",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Lambda",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Kubernetes",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.24,
+            "none": 0.76
+          }
+        },
+        {
+          "requirement": "EKS",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Docker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Diode",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "CI/CD",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.73,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Bash",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Go",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Git",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.76,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Hadoop",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Spark",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "PostgreSQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.465,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.93,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Elasticsearch",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.75,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Hive",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Drill",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Impala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Trino",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Presto",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.8809523809523809,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00236||cv-00240": [
+        "cv-00236",
+        "cv-00236",
+        "cv-00236"
+      ],
+      "cv-00240||cv-00286": [
+        "cv-00286",
+        "cv-00286",
+        "cv-00286"
+      ],
+      "cv-00226||cv-00240": [
+        "cv-00226",
+        "cv-00226",
+        "cv-00226"
+      ],
+      "cv-00240||cv-00283": [
+        "cv-00283",
+        "cv-00283",
+        "cv-00283"
+      ],
+      "cv-00211||cv-00240": [
+        "cv-00211",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00240||cv-00296": [
+        "cv-00296",
+        "cv-00296",
+        "cv-00296"
+      ],
+      "cv-00240||cv-00245": [
+        "cv-00245",
+        "cv-00245",
+        "cv-00245"
+      ],
+      "cv-00240||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00240||cv-00268": [
+        "cv-00268",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00236||cv-00286": [
+        "cv-00286",
+        "cv-00286",
+        "cv-00286"
+      ],
+      "cv-00226||cv-00236": [
+        "cv-00226",
+        "cv-00226",
+        "cv-00226"
+      ],
+      "cv-00236||cv-00283": [
+        "cv-00236",
+        "cv-00236",
+        "cv-00236"
+      ],
+      "cv-00211||cv-00236": [
+        "cv-00211",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00236||cv-00296": [
+        "cv-00296",
+        "cv-00296",
+        "cv-00296"
+      ],
+      "cv-00236||cv-00245": [
+        "cv-00245",
+        "cv-00245",
+        "cv-00245"
+      ],
+      "cv-00236||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00236||cv-00268": [
+        "cv-00268",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00226||cv-00286": [
+        "cv-00226",
+        "cv-00226",
+        "cv-00226"
+      ],
+      "cv-00283||cv-00286": [
+        "cv-00286",
+        "cv-00286",
+        "cv-00286"
+      ],
+      "cv-00211||cv-00286": [
+        "cv-00286",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00286||cv-00296": [
+        "cv-00296",
+        "cv-00296",
+        "cv-00296"
+      ],
+      "cv-00245||cv-00286": [
+        "cv-00245",
+        "cv-00245",
+        "cv-00245"
+      ],
+      "cv-00286||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00268||cv-00286": [
+        "cv-00268",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00226||cv-00283": [
+        "cv-00226",
+        "cv-00226",
+        "cv-00226"
+      ],
+      "cv-00211||cv-00226": [
+        "cv-00226",
+        "cv-00226",
+        "cv-00226"
+      ],
+      "cv-00226||cv-00296": [
+        "cv-00226",
+        "cv-00226",
+        "cv-00226"
+      ],
+      "cv-00226||cv-00245": [
+        "cv-00245",
+        "cv-00226",
+        "cv-00245"
+      ],
+      "cv-00226||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00226||cv-00268": [
+        "cv-00226",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00211||cv-00283": [
+        "cv-00211",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00283||cv-00296": [
+        "cv-00296",
+        "cv-00296",
+        "cv-00296"
+      ],
+      "cv-00245||cv-00283": [
+        "cv-00245",
+        "cv-00245",
+        "cv-00245"
+      ],
+      "cv-00283||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00268||cv-00283": [
+        "cv-00268",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00211||cv-00296": [
+        "cv-00296",
+        "cv-00296",
+        "cv-00296"
+      ],
+      "cv-00211||cv-00245": [
+        "cv-00245",
+        "cv-00245",
+        "cv-00245"
+      ],
+      "cv-00211||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00211||cv-00268": [
+        "cv-00268",
+        "cv-00211",
+        "cv-00211"
+      ],
+      "cv-00245||cv-00296": [
+        "cv-00245",
+        "cv-00296",
+        "cv-00296"
+      ],
+      "cv-00296||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00268||cv-00296": [
+        "cv-00296",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00245||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00245||cv-00268": [
+        "cv-00268",
+        "cv-00268",
+        "cv-00268"
+      ],
+      "cv-00268||cv-00299": [
+        "cv-00299",
+        "cv-00299",
+        "cv-00299"
+      ],
+      "cv-00231||cv-00235": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00231||cv-00244": [
+        "cv-00244",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00227||cv-00231": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00231||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00231||cv-00239": [
+        "cv-00239",
+        "cv-00239",
+        "cv-00239"
+      ],
+      "cv-00231||cv-00234": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00231||cv-00255": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00231||cv-00265": [
+        "cv-00231",
+        "cv-00231",
+        "cv-00231"
+      ],
+      "cv-00235||cv-00244": [
+        "cv-00244",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00227||cv-00235": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00235||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00235||cv-00239": [
+        "cv-00239",
+        "cv-00239",
+        "cv-00239"
+      ],
+      "cv-00234||cv-00235": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00235||cv-00255": [
+        "cv-00255",
+        "cv-00235",
+        "cv-00255"
+      ],
+      "cv-00235||cv-00265": [
+        "cv-00235",
+        "cv-00235",
+        "cv-00235"
+      ],
+      "cv-00227||cv-00244": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00244||cv-00266": [
+        "cv-00244",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00239||cv-00244": [
+        "cv-00239",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00234||cv-00244": [
+        "cv-00244",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00244||cv-00255": [
+        "cv-00244",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00244||cv-00265": [
+        "cv-00244",
+        "cv-00244",
+        "cv-00244"
+      ],
+      "cv-00227||cv-00266": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00227||cv-00239": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00227||cv-00234": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00227||cv-00255": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00227||cv-00265": [
+        "cv-00227",
+        "cv-00227",
+        "cv-00227"
+      ],
+      "cv-00239||cv-00266": [
+        "cv-00266",
+        "cv-00239",
+        "cv-00239"
+      ],
+      "cv-00234||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00255||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00265||cv-00266": [
+        "cv-00266",
+        "cv-00266",
+        "cv-00266"
+      ],
+      "cv-00234||cv-00239": [
+        "cv-00239",
+        "cv-00239",
+        "cv-00239"
+      ],
+      "cv-00239||cv-00255": [
+        "cv-00239",
+        "cv-00239",
+        "cv-00239"
+      ],
+      "cv-00239||cv-00265": [
+        "cv-00239",
+        "cv-00239",
+        "cv-00239"
+      ],
+      "cv-00234||cv-00255": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00234||cv-00265": [
+        "cv-00265",
+        "cv-00234",
+        "cv-00265"
+      ],
+      "cv-00255||cv-00265": [
+        "cv-00255",
+        "cv-00255",
+        "cv-00255"
+      ],
+      "cv-00228||cv-00281": [
+        "cv-00228",
+        "cv-00228",
+        "cv-00228"
+      ],
+      "cv-00228||cv-00280": [
+        "cv-00280",
+        "cv-00280",
+        "cv-00280"
+      ],
+      "cv-00280||cv-00281": [
+        "cv-00280",
+        "cv-00280",
+        "cv-00280"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00236||cv-00240": [
+        0.83,
+        0.86,
+        0.51
+      ],
+      "cv-00240||cv-00286": [
+        0.83,
+        0.96,
+        0.96
+      ],
+      "cv-00226||cv-00240": [
+        0.91,
+        0.95,
+        0.95
+      ],
+      "cv-00240||cv-00283": [
+        0.84,
+        0.83,
+        0.58
+      ],
+      "cv-00211||cv-00240": [
+        0.72,
+        0.73,
+        0.86
+      ],
+      "cv-00240||cv-00296": [
+        0.94,
+        0.85,
+        0.92
+      ],
+      "cv-00240||cv-00245": [
+        0.96,
+        0.96,
+        0.9
+      ],
+      "cv-00240||cv-00299": [
+        0.95,
+        0.98,
+        0.97
+      ],
+      "cv-00240||cv-00268": [
+        0.87,
+        0.89,
+        0.88
+      ],
+      "cv-00236||cv-00286": [
+        0.66,
+        0.65,
+        0.61
+      ],
+      "cv-00226||cv-00236": [
+        0.77,
+        0.69,
+        0.79
+      ],
+      "cv-00236||cv-00283": [
+        0.7,
+        0.67,
+        0.55
+      ],
+      "cv-00211||cv-00236": [
+        0.64,
+        0.7,
+        0.64
+      ],
+      "cv-00236||cv-00296": [
+        0.57,
+        0.85,
+        0.57
+      ],
+      "cv-00236||cv-00245": [
+        0.84,
+        0.81,
+        0.82
+      ],
+      "cv-00236||cv-00299": [
+        0.83,
+        0.9,
+        0.88
+      ],
+      "cv-00236||cv-00268": [
+        0.72,
+        0.72,
+        0.73
+      ],
+      "cv-00226||cv-00286": [
+        0.89,
+        0.7,
+        0.68
+      ],
+      "cv-00283||cv-00286": [
+        0.89,
+        0.9,
+        0.83
+      ],
+      "cv-00211||cv-00286": [
+        0.63,
+        0.51,
+        0.53
+      ],
+      "cv-00286||cv-00296": [
+        0.79,
+        0.77,
+        0.55
+      ],
+      "cv-00245||cv-00286": [
+        0.85,
+        0.61,
+        0.85
+      ],
+      "cv-00286||cv-00299": [
+        0.84,
+        0.84,
+        0.85
+      ],
+      "cv-00268||cv-00286": [
+        0.84,
+        0.8,
+        0.62
+      ],
+      "cv-00226||cv-00283": [
+        0.93,
+        0.93,
+        0.92
+      ],
+      "cv-00211||cv-00226": [
+        0.81,
+        0.7,
+        0.54
+      ],
+      "cv-00226||cv-00296": [
+        0.69,
+        0.74,
+        0.7
+      ],
+      "cv-00226||cv-00245": [
+        0.53,
+        0.74,
+        0.55
+      ],
+      "cv-00226||cv-00299": [
+        0.52,
+        0.58,
+        0.55
+      ],
+      "cv-00226||cv-00268": [
+        0.64,
+        0.53,
+        0.52
+      ],
+      "cv-00211||cv-00283": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "cv-00283||cv-00296": [
+        0.86,
+        0.82,
+        0.86
+      ],
+      "cv-00245||cv-00283": [
+        0.89,
+        0.94,
+        0.89
+      ],
+      "cv-00283||cv-00299": [
+        0.95,
+        0.97,
+        0.94
+      ],
+      "cv-00268||cv-00283": [
+        0.96,
+        0.95,
+        0.9
+      ],
+      "cv-00211||cv-00296": [
+        0.62,
+        0.7,
+        0.64
+      ],
+      "cv-00211||cv-00245": [
+        0.61,
+        0.61,
+        0.6
+      ],
+      "cv-00211||cv-00299": [
+        0.8,
+        0.82,
+        0.8
+      ],
+      "cv-00211||cv-00268": [
+        0.74,
+        0.53,
+        0.56
+      ],
+      "cv-00245||cv-00296": [
+        0.59,
+        0.55,
+        0.53
+      ],
+      "cv-00296||cv-00299": [
+        0.71,
+        0.79,
+        0.72
+      ],
+      "cv-00268||cv-00296": [
+        0.64,
+        0.84,
+        0.83
+      ],
+      "cv-00245||cv-00299": [
+        0.59,
+        0.58,
+        0.75
+      ],
+      "cv-00245||cv-00268": [
+        0.7,
+        0.51,
+        0.7
+      ],
+      "cv-00268||cv-00299": [
+        0.64,
+        0.52,
+        0.67
+      ],
+      "cv-00231||cv-00235": [
+        0.64,
+        0.69,
+        0.57
+      ],
+      "cv-00231||cv-00244": [
+        0.78,
+        0.92,
+        0.93
+      ],
+      "cv-00227||cv-00231": [
+        0.96,
+        0.97,
+        0.97
+      ],
+      "cv-00231||cv-00266": [
+        0.72,
+        0.62,
+        0.72
+      ],
+      "cv-00231||cv-00239": [
+        0.63,
+        0.71,
+        0.69
+      ],
+      "cv-00231||cv-00234": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "cv-00231||cv-00255": [
+        0.52,
+        0.51,
+        0.64
+      ],
+      "cv-00231||cv-00265": [
+        0.72,
+        0.68,
+        0.73
+      ],
+      "cv-00235||cv-00244": [
+        0.83,
+        0.83,
+        0.85
+      ],
+      "cv-00227||cv-00235": [
+        0.95,
+        0.96,
+        0.97
+      ],
+      "cv-00235||cv-00266": [
+        0.83,
+        0.65,
+        0.83
+      ],
+      "cv-00235||cv-00239": [
+        0.81,
+        0.79,
+        0.78
+      ],
+      "cv-00234||cv-00235": [
+        0.73,
+        0.69,
+        0.67
+      ],
+      "cv-00235||cv-00255": [
+        0.75,
+        0.75,
+        0.78
+      ],
+      "cv-00235||cv-00265": [
+        0.65,
+        0.71,
+        0.66
+      ],
+      "cv-00227||cv-00244": [
+        0.61,
+        0.78,
+        0.61
+      ],
+      "cv-00244||cv-00266": [
+        0.74,
+        0.75,
+        0.58
+      ],
+      "cv-00239||cv-00244": [
+        0.5,
+        0.7,
+        0.53
+      ],
+      "cv-00234||cv-00244": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "cv-00244||cv-00255": [
+        0.78,
+        0.82,
+        0.87
+      ],
+      "cv-00244||cv-00265": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "cv-00227||cv-00266": [
+        0.89,
+        0.88,
+        0.86
+      ],
+      "cv-00227||cv-00239": [
+        0.78,
+        0.82,
+        0.87
+      ],
+      "cv-00227||cv-00234": [
+        0.97,
+        0.99,
+        0.99
+      ],
+      "cv-00227||cv-00255": [
+        0.9,
+        0.94,
+        0.92
+      ],
+      "cv-00227||cv-00265": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "cv-00239||cv-00266": [
+        0.56,
+        0.5,
+        0.52
+      ],
+      "cv-00234||cv-00266": [
+        0.92,
+        0.93,
+        0.91
+      ],
+      "cv-00255||cv-00266": [
+        0.64,
+        0.79,
+        0.79
+      ],
+      "cv-00265||cv-00266": [
+        0.9,
+        0.79,
+        0.88
+      ],
+      "cv-00234||cv-00239": [
+        0.97,
+        0.95,
+        0.95
+      ],
+      "cv-00239||cv-00255": [
+        0.84,
+        0.83,
+        0.83
+      ],
+      "cv-00239||cv-00265": [
+        0.84,
+        0.85,
+        0.82
+      ],
+      "cv-00234||cv-00255": [
+        0.64,
+        0.75,
+        0.78
+      ],
+      "cv-00234||cv-00265": [
+        0.66,
+        0.54,
+        0.63
+      ],
+      "cv-00255||cv-00265": [
+        0.57,
+        0.57,
+        0.54
+      ],
+      "cv-00228||cv-00281": [
+        0.77,
+        0.84,
+        0.75
+      ],
+      "cv-00228||cv-00280": [
+        0.61,
+        0.56,
+        0.63
+      ],
+      "cv-00280||cv-00281": [
+        0.86,
+        0.86,
+        0.85
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "cv-00236",
+        "cv-00226",
+        "cv-00240",
+        "cv-00286",
+        "cv-00299",
+        "cv-00296",
+        "cv-00245",
+        "cv-00211",
+        "cv-00283",
+        "cv-00268",
+        "cv-00231",
+        "cv-00227",
+        "cv-00244",
+        "cv-00235",
+        "cv-00266",
+        "cv-00239",
+        "cv-00255",
+        "cv-00234",
+        "cv-00265",
+        "cv-00228",
+        "cv-00280",
+        "cv-00281"
+      ],
+      [
+        "cv-00236",
+        "cv-00226",
+        "cv-00240",
+        "cv-00286",
+        "cv-00299",
+        "cv-00211",
+        "cv-00296",
+        "cv-00245",
+        "cv-00283",
+        "cv-00268",
+        "cv-00227",
+        "cv-00231",
+        "cv-00244",
+        "cv-00235",
+        "cv-00266",
+        "cv-00239",
+        "cv-00255",
+        "cv-00234",
+        "cv-00265",
+        "cv-00228",
+        "cv-00280",
+        "cv-00281"
+      ],
+      [
+        "cv-00236",
+        "cv-00226",
+        "cv-00240",
+        "cv-00286",
+        "cv-00299",
+        "cv-00211",
+        "cv-00245",
+        "cv-00296",
+        "cv-00283",
+        "cv-00268",
+        "cv-00231",
+        "cv-00227",
+        "cv-00244",
+        "cv-00235",
+        "cv-00266",
+        "cv-00239",
+        "cv-00255",
+        "cv-00234",
+        "cv-00265",
+        "cv-00228",
+        "cv-00280",
+        "cv-00281"
+      ]
+    ]
+  }
+}

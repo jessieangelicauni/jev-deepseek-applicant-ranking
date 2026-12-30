@@ -1,0 +1,4683 @@
+{
+  "job_profile_id": "analytics-engineer",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "daniel-adif-nugroho",
+      "final_score": 0.3121296296296296,
+      "criterion_score": 0.2996296296296296,
+      "profile": {
+        "strong": 0.13333333333333333,
+        "partial": 0.3325925925925926,
+        "none": 0.534074074074074
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.88,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.76,
+          "probabilities": {
+            "strong": 0.53,
+            "partial": 0.46,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.18,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.27,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.54,
+            "none": 0.46
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7949999999999999,
+          "probabilities": {
+            "strong": 0.59,
+            "partial": 0.41,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.365,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.65,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.58,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.84,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.87,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.69,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.62,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.88,
+          "probabilities": {
+            "strong": 0.76,
+            "partial": 0.24,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.335,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.63,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.595,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.81,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.545,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.91,
+            "none": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00214",
+      "final_score": 0.297540705124967,
+      "criterion_score": 0.2914814814814815,
+      "profile": {
+        "strong": 0.12074074074074073,
+        "partial": 0.3414814814814815,
+        "none": 0.5377777777777778
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.62,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.72,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.085,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.17,
+            "none": 0.83
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.675,
+          "probabilities": {
+            "strong": 0.5,
+            "partial": 0.35,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45499999999999996,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.69,
+            "none": 0.2
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33499999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.61,
+            "none": 0.36
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.58,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.82,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42000000000000004,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.78,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.13,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.29000000000000004,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.56,
+            "none": 0.43
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.74,
+          "probabilities": {
+            "strong": 0.5,
+            "partial": 0.48,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.3,
+            "none": 0.69
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.595,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.77,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.24,
+            "partial": 0.75,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.465,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.91,
+            "none": 0.08
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00270",
+      "final_score": 0.28606784254171735,
+      "criterion_score": 0.2901851851851851,
+      "profile": {
+        "strong": 0.10888888888888888,
+        "partial": 0.3625925925925926,
+        "none": 0.5285185185185185
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.87,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.405,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.75,
+            "none": 0.22
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.25,
+            "none": 0.75
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.08,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.73,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.375,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.69,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.595,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.79,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.535,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.91,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.27,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.22,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.23500000000000001,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.39,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.47,
+            "none": 0.52
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.71,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.25,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.97,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.40499999999999997,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.59,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.04,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.91,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00213",
+      "final_score": 0.2708799124276338,
+      "criterion_score": 0.26666666666666666,
+      "profile": {
+        "strong": 0.0737037037037037,
+        "partial": 0.38592592592592595,
+        "none": 0.5403703703703704
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33499999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.61,
+            "none": 0.36
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.57,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.72,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.22,
+            "partial": 0.71,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.76,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22999999999999998,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.42,
+            "none": 0.56
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.20500000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.39,
+            "none": 0.6
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.82,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.08,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.94,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.66,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.44,
+            "none": 0.56
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.43,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.82,
+            "none": 0.16
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.8049999999999999,
+          "probabilities": {
+            "strong": 0.63,
+            "partial": 0.35,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.62,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.74,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.71,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.9,
+            "none": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00272",
+      "final_score": 0.26882892058302815,
+      "criterion_score": 0.2624074074074074,
+      "profile": {
+        "strong": 0.10555555555555556,
+        "partial": 0.3137037037037037,
+        "none": 0.5807407407407408
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47500000000000003,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.79,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.56,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.72,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.2,
+            "none": 0.8
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7949999999999999,
+          "probabilities": {
+            "strong": 0.6,
+            "partial": 0.39,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.61,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33499999999999996,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.59,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.585,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.79,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.115,
+          "probabilities": {
+            "strong": 0.07,
+            "partial": 0.09,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.82,
+            "none": 0.17
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.65,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.62,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17500000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.33,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.13,
+            "none": 0.87
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09999999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.18,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.52,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9500000000000001,
+          "probabilities": {
+            "strong": 0.9,
+            "partial": 0.1,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.73,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00218",
+      "final_score": 0.2658997327221782,
+      "criterion_score": 0.26796296296296296,
+      "profile": {
+        "strong": 0.06222222222222222,
+        "partial": 0.41148148148148145,
+        "none": 0.5262962962962963
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.49,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.96,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.85,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.185,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.37,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.105,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.15,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.24000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.46,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.29000000000000004,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.56,
+            "none": 0.43
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.465,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.91,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.445,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.85,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.1,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.67,
+            "none": 0.28
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.355,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.71,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.38,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.76,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.71,
+          "probabilities": {
+            "strong": 0.43,
+            "partial": 0.56,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.38,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.845,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.29,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.9,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.59,
+          "probabilities": {
+            "strong": 0.18,
+            "partial": 0.82,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.285,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.57,
+            "none": 0.43
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00249",
+      "final_score": 0.24382716049382713,
+      "criterion_score": 0.2522222222222222,
+      "profile": {
+        "strong": 0.10333333333333333,
+        "partial": 0.2977777777777778,
+        "none": 0.5988888888888889
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33499999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.61,
+            "none": 0.36
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.84,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.09,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.31000000000000005,
+          "probabilities": {
+            "strong": 0.17,
+            "partial": 0.28,
+            "none": 0.55
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.66,
+          "probabilities": {
+            "strong": 0.34,
+            "partial": 0.64,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.4,
+            "partial": 0.53,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.31000000000000005,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.56,
+            "none": 0.41
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5549999999999999,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.87,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.32,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.14,
+            "none": 0.61
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41000000000000003,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.66,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.155,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.31,
+            "none": 0.69
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.23,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.44,
+            "none": 0.55
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.85,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.98,
+          "probabilities": {
+            "strong": 0.96,
+            "partial": 0.04,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.57,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.84,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00284",
+      "final_score": 0.23543209876543209,
+      "criterion_score": 0.22703703703703704,
+      "profile": {
+        "strong": 0.10111111111111111,
+        "partial": 0.2518518518518518,
+        "none": 0.647037037037037
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.72,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.975,
+          "probabilities": {
+            "strong": 0.95,
+            "partial": 0.05,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.34,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.64,
+            "none": 0.34
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15000000000000002,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.28,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.51,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.94,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.02,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42500000000000004,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.79,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.66,
+          "probabilities": {
+            "strong": 0.34,
+            "partial": 0.64,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.105,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.21,
+            "none": 0.79
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.92,
+            "partial": 0.08,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.55,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.86,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.9,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.26,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.52,
+            "none": 0.48
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00205",
+      "final_score": 0.1934259259259259,
+      "criterion_score": 0.2059259259259259,
+      "profile": {
+        "strong": 0.08777777777777779,
+        "partial": 0.23629629629629628,
+        "none": 0.6759259259259259
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.265,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.53,
+            "none": 0.47
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.14,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9600000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.06,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.81,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42000000000000004,
+          "probabilities": {
+            "strong": 0.08,
+            "partial": 0.68,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.07,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.14,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.565,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.83,
+            "none": 0.02
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.52,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.94,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.165,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.33,
+            "none": 0.67
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.21,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.42,
+            "none": 0.58
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.035,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.07,
+            "none": 0.93
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.66,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.245,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.45,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00206",
+      "final_score": 0.09490740740740738,
+      "criterion_score": 0.08240740740740739,
+      "profile": {
+        "strong": 0.0022222222222222222,
+        "partial": 0.16037037037037039,
+        "none": 0.8374074074074074
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.68,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.37,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.72,
+            "none": 0.27
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.76,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.125,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.21,
+            "none": 0.77
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.75,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.235,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.47,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.18,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.1,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.2,
+            "none": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "candidate_id": "cv-00289",
+      "final_score": 0.08087528935185184,
+      "criterion_score": 0.09185185185185184,
+      "profile": {
+        "strong": 0.01740740740740741,
+        "partial": 0.14888888888888888,
+        "none": 0.8337037037037037
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.9,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32499999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.59,
+            "none": 0.38
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.23500000000000001,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.45,
+            "none": 0.54
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.17,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.645,
+          "probabilities": {
+            "strong": 0.34,
+            "partial": 0.61,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.33999999999999997,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.62,
+            "none": 0.35
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.27,
+            "none": 0.73
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "candidate_id": "cv-00215",
+      "final_score": 0.07401475694444445,
+      "criterion_score": 0.06944444444444445,
+      "profile": {
+        "strong": 0.0014814814814814814,
+        "partial": 0.13592592592592592,
+        "none": 0.8625925925925926
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.295,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.59,
+            "none": 0.41
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.305,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.59,
+            "none": 0.4
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.4,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.78,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08499999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.15,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.68,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.09,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.18,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.15,
+            "none": 0.85
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.19,
+            "none": 0.81
+          }
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "candidate_id": "cv-00255",
+      "final_score": 0.06953703703703702,
+      "criterion_score": 0.08203703703703702,
+      "profile": {
+        "strong": 0.0022222222222222222,
+        "partial": 0.15962962962962962,
+        "none": 0.8381481481481481
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.185,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.37,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.45499999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.85,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.12,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.24,
+            "none": 0.76
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.225,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.45,
+            "none": 0.55
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.19,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.32999999999999996,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.6,
+            "none": 0.37
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.335,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.67,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.335,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.67,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "candidate_id": "cv-00203",
+      "final_score": 0.030555555555555555,
+      "criterion_score": 0.030555555555555555,
+      "profile": {
+        "strong": 0.0007407407407407407,
+        "partial": 0.05962962962962962,
+        "none": 0.9396296296296297
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dimensional Modeling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Third Normal Form",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Data Vault",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.145,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.29,
+            "none": 0.71
+          }
+        },
+        {
+          "requirement": "Scala",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ETL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "ELT",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Pipelines",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Snowflake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.045,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.09,
+            "none": 0.91
+          }
+        },
+        {
+          "requirement": "Data Lake",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Sigma",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Looker",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Redshift",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Databricks",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Database Fundamentals",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Performance Tuning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Quality",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.05,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.1,
+            "none": 0.9
+          }
+        },
+        {
+          "requirement": "Workflow Orchestration",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Real-time Processing",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.28500000000000003,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.53,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Stream Processing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Machine Learning",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.205,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.41,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "Data Warehousing",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboarding",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data Visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.9285714285714286,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00214||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00270||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00218||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00213||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00272||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00249||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00214||cv-00270": [
+        "cv-00214",
+        "cv-00214",
+        "cv-00214"
+      ],
+      "cv-00214||cv-00218": [
+        "cv-00214",
+        "cv-00214",
+        "cv-00214"
+      ],
+      "cv-00213||cv-00214": [
+        "cv-00214",
+        "cv-00214",
+        "cv-00214"
+      ],
+      "cv-00214||cv-00272": [
+        "cv-00214",
+        "cv-00214",
+        "cv-00272"
+      ],
+      "cv-00214||cv-00249": [
+        "cv-00214",
+        "cv-00214",
+        "cv-00214"
+      ],
+      "cv-00218||cv-00270": [
+        "cv-00218",
+        "cv-00270",
+        "cv-00218"
+      ],
+      "cv-00213||cv-00270": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00270||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00249||cv-00270": [
+        "cv-00270",
+        "cv-00270",
+        "cv-00270"
+      ],
+      "cv-00213||cv-00218": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00218||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00218||cv-00249": [
+        "cv-00218",
+        "cv-00218",
+        "cv-00218"
+      ],
+      "cv-00213||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00213||cv-00249": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00249||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00205||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00206||cv-00289": [
+        "cv-00206",
+        "cv-00206",
+        "cv-00206"
+      ],
+      "cv-00255||cv-00289": [
+        "cv-00289",
+        "cv-00289",
+        "cv-00289"
+      ],
+      "cv-00215||cv-00289": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ],
+      "cv-00206||cv-00255": [
+        "cv-00206",
+        "cv-00206",
+        "cv-00206"
+      ],
+      "cv-00206||cv-00215": [
+        "cv-00206",
+        "cv-00206",
+        "cv-00206"
+      ],
+      "cv-00215||cv-00255": [
+        "cv-00215",
+        "cv-00215",
+        "cv-00215"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00214||daniel-adif-nugroho": [
+        0.79,
+        0.78,
+        0.81
+      ],
+      "cv-00270||daniel-adif-nugroho": [
+        0.91,
+        0.86,
+        0.92
+      ],
+      "cv-00218||daniel-adif-nugroho": [
+        0.93,
+        0.93,
+        0.82
+      ],
+      "cv-00213||daniel-adif-nugroho": [
+        0.81,
+        0.76,
+        0.8
+      ],
+      "cv-00272||daniel-adif-nugroho": [
+        0.81,
+        0.8,
+        0.76
+      ],
+      "cv-00249||daniel-adif-nugroho": [
+        0.91,
+        0.91,
+        0.91
+      ],
+      "cv-00214||cv-00270": [
+        0.74,
+        0.88,
+        0.79
+      ],
+      "cv-00214||cv-00218": [
+        0.85,
+        0.85,
+        0.84
+      ],
+      "cv-00213||cv-00214": [
+        0.57,
+        0.61,
+        0.55
+      ],
+      "cv-00214||cv-00272": [
+        0.53,
+        0.55,
+        0.61
+      ],
+      "cv-00214||cv-00249": [
+        0.91,
+        0.94,
+        0.95
+      ],
+      "cv-00218||cv-00270": [
+        0.59,
+        0.53,
+        0.56
+      ],
+      "cv-00213||cv-00270": [
+        0.67,
+        0.7,
+        0.66
+      ],
+      "cv-00270||cv-00272": [
+        0.84,
+        0.84,
+        0.67
+      ],
+      "cv-00249||cv-00270": [
+        0.75,
+        0.79,
+        0.71
+      ],
+      "cv-00213||cv-00218": [
+        0.72,
+        0.67,
+        0.71
+      ],
+      "cv-00218||cv-00272": [
+        0.64,
+        0.52,
+        0.68
+      ],
+      "cv-00218||cv-00249": [
+        0.69,
+        0.68,
+        0.74
+      ],
+      "cv-00213||cv-00272": [
+        0.62,
+        0.62,
+        0.58
+      ],
+      "cv-00213||cv-00249": [
+        0.87,
+        0.91,
+        0.86
+      ],
+      "cv-00249||cv-00272": [
+        0.91,
+        0.89,
+        0.92
+      ],
+      "cv-00205||cv-00284": [
+        0.61,
+        0.62,
+        0.63
+      ],
+      "cv-00206||cv-00289": [
+        0.96,
+        0.96,
+        0.97
+      ],
+      "cv-00255||cv-00289": [
+        0.6,
+        0.59,
+        0.57
+      ],
+      "cv-00215||cv-00289": [
+        0.9,
+        0.91,
+        0.96
+      ],
+      "cv-00206||cv-00255": [
+        0.92,
+        0.92,
+        0.93
+      ],
+      "cv-00206||cv-00215": [
+        0.87,
+        0.77,
+        0.81
+      ],
+      "cv-00215||cv-00255": [
+        0.95,
+        0.87,
+        0.94
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00270",
+        "cv-00213",
+        "cv-00272",
+        "cv-00218",
+        "cv-00249",
+        "cv-00284",
+        "cv-00205",
+        "cv-00206",
+        "cv-00289",
+        "cv-00215",
+        "cv-00255",
+        "cv-00203"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00270",
+        "cv-00213",
+        "cv-00272",
+        "cv-00218",
+        "cv-00249",
+        "cv-00284",
+        "cv-00205",
+        "cv-00206",
+        "cv-00289",
+        "cv-00215",
+        "cv-00255",
+        "cv-00203"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00270",
+        "cv-00213",
+        "cv-00272",
+        "cv-00218",
+        "cv-00249",
+        "cv-00284",
+        "cv-00205",
+        "cv-00206",
+        "cv-00289",
+        "cv-00215",
+        "cv-00255",
+        "cv-00203"
+      ]
+    ]
+  }
+}

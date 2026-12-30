@@ -1,0 +1,1236 @@
+{
+  "top_k": 5,
+  "ordinal_confusion": [
+    [
+      6085,
+      1240,
+      32
+    ],
+    [
+      171,
+      1642,
+      102
+    ],
+    [
+      26,
+      436,
+      580
+    ]
+  ],
+  "linear_weighted_kappa": 0.6716385838111657,
+  "observations": 231,
+  "targets": {
+    "jev": {
+      "disagreements": 4,
+      "budgets": {
+        "2": {
+          "reviewed": 20,
+          "hits": {
+            "criterion_deletion": 3,
+            "score_margin": 3
+          },
+          "random_expected_hits": 0.3891402714932127
+        },
+        "4": {
+          "reviewed": 40,
+          "hits": {
+            "criterion_deletion": 4,
+            "score_margin": 4
+          },
+          "random_expected_hits": 0.7782805429864253
+        },
+        "6": {
+          "reviewed": 60,
+          "hits": {
+            "criterion_deletion": 4,
+            "score_margin": 4
+          },
+          "random_expected_hits": 1.167420814479638
+        }
+      }
+    },
+    "deepseek": {
+      "disagreements": 30,
+      "budgets": {
+        "2": {
+          "reviewed": 20,
+          "hits": {
+            "criterion_deletion": 12,
+            "score_margin": 12
+          },
+          "random_expected_hits": 2.7380543204072616
+        },
+        "4": {
+          "reviewed": 40,
+          "hits": {
+            "criterion_deletion": 16,
+            "score_margin": 15
+          },
+          "random_expected_hits": 5.476108640814523,
+          "capture_difference_ci": [
+            0.0,
+            0.11538461538461539
+          ]
+        },
+        "6": {
+          "reviewed": 60,
+          "hits": {
+            "criterion_deletion": 20,
+            "score_margin": 19
+          },
+          "random_expected_hits": 8.214162961221785
+        }
+      }
+    }
+  },
+  "roles": {
+    "ai-automation-specialist": {
+      "shortlist": [
+        "study-013",
+        "study-079",
+        "study-065",
+        "study-086",
+        "study-076"
+      ],
+      "switched_on_omission": {
+        "study-013": [],
+        "study-079": [],
+        "study-065": [],
+        "study-086": [
+          8,
+          14,
+          16,
+          18,
+          19
+        ],
+        "study-076": [
+          1,
+          3,
+          6,
+          11,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "study-037": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "study-028": [
+          3,
+          6,
+          8,
+          11
+        ],
+        "study-012": [
+          1,
+          14,
+          16,
+          18,
+          19
+        ],
+        "study-042": [],
+        "study-036": [],
+        "study-080": [],
+        "study-088": [],
+        "study-083": [],
+        "study-019": [],
+        "study-073": [],
+        "study-092": [],
+        "study-003": [],
+        "study-054": [],
+        "study-057": [],
+        "study-032": [],
+        "study-048": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-076",
+          "study-037",
+          "study-012",
+          "study-086",
+          "study-028",
+          "study-065",
+          "study-079",
+          "study-042",
+          "study-036",
+          "study-080",
+          "study-088",
+          "study-083",
+          "study-019",
+          "study-073",
+          "study-092",
+          "study-003",
+          "study-013",
+          "study-054",
+          "study-057",
+          "study-032",
+          "study-048"
+        ],
+        "score_margin": [
+          "study-037",
+          "study-076",
+          "study-028",
+          "study-012",
+          "study-086",
+          "study-065",
+          "study-079",
+          "study-042",
+          "study-036",
+          "study-080",
+          "study-088",
+          "study-083",
+          "study-019",
+          "study-073",
+          "study-092",
+          "study-003",
+          "study-013",
+          "study-054",
+          "study-057",
+          "study-032",
+          "study-048"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-037",
+          "study-076"
+        ]
+      }
+    },
+    "analytics-engineer": {
+      "shortlist": [
+        "study-013",
+        "study-065",
+        "study-079",
+        "study-028",
+        "study-027"
+      ],
+      "switched_on_omission": {
+        "study-013": [],
+        "study-065": [],
+        "study-079": [],
+        "study-028": [
+          7,
+          21,
+          27
+        ],
+        "study-027": [
+          11,
+          22,
+          26
+        ],
+        "study-018": [
+          7,
+          11,
+          21,
+          26,
+          27
+        ],
+        "study-066": [
+          22
+        ],
+        "study-076": [],
+        "study-086": [],
+        "study-026": [],
+        "study-084": [],
+        "study-091": [],
+        "study-005": [],
+        "study-063": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-018",
+          "study-027",
+          "study-028",
+          "study-066",
+          "study-076",
+          "study-079",
+          "study-065",
+          "study-013",
+          "study-086",
+          "study-026",
+          "study-084",
+          "study-091",
+          "study-005",
+          "study-063"
+        ],
+        "score_margin": [
+          "study-018",
+          "study-027",
+          "study-028",
+          "study-066",
+          "study-076",
+          "study-079",
+          "study-065",
+          "study-013",
+          "study-086",
+          "study-026",
+          "study-084",
+          "study-091",
+          "study-005",
+          "study-063"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": []
+      }
+    },
+    "cloud-engineer": {
+      "shortlist": [
+        "study-043",
+        "study-007",
+        "study-071",
+        "study-037",
+        "study-031"
+      ],
+      "switched_on_omission": {
+        "study-043": [],
+        "study-007": [],
+        "study-071": [],
+        "study-037": [
+          11
+        ],
+        "study-031": [
+          16
+        ],
+        "study-042": [
+          11,
+          16
+        ],
+        "study-091": [],
+        "study-060": [],
+        "study-026": [],
+        "study-003": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-042",
+          "study-031",
+          "study-037",
+          "study-091",
+          "study-060",
+          "study-026",
+          "study-071",
+          "study-003",
+          "study-007",
+          "study-043"
+        ],
+        "score_margin": [
+          "study-031",
+          "study-042",
+          "study-037",
+          "study-091",
+          "study-060",
+          "study-026",
+          "study-071",
+          "study-003",
+          "study-007",
+          "study-043"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-007",
+          "study-042"
+        ]
+      }
+    },
+    "data-analyst": {
+      "shortlist": [
+        "study-013",
+        "study-065",
+        "study-028",
+        "study-079",
+        "study-018"
+      ],
+      "switched_on_omission": {
+        "study-013": [],
+        "study-065": [],
+        "study-028": [],
+        "study-079": [
+          1
+        ],
+        "study-018": [
+          2,
+          4,
+          7,
+          8,
+          12
+        ],
+        "study-027": [
+          2,
+          4,
+          7
+        ],
+        "study-076": [
+          1,
+          8,
+          12
+        ],
+        "study-086": [],
+        "study-045": [],
+        "study-060": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-018",
+          "study-027",
+          "study-076",
+          "study-079",
+          "study-086",
+          "study-028",
+          "study-045",
+          "study-065",
+          "study-013",
+          "study-060"
+        ],
+        "score_margin": [
+          "study-018",
+          "study-027",
+          "study-076",
+          "study-079",
+          "study-086",
+          "study-028",
+          "study-045",
+          "study-065",
+          "study-013",
+          "study-060"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-018",
+          "study-076"
+        ]
+      }
+    },
+    "data-engineer": {
+      "shortlist": [
+        "study-079",
+        "study-065",
+        "study-018",
+        "study-066",
+        "study-086"
+      ],
+      "switched_on_omission": {
+        "study-079": [],
+        "study-065": [],
+        "study-018": [],
+        "study-066": [],
+        "study-086": [
+          22
+        ],
+        "study-013": [],
+        "study-037": [
+          22
+        ],
+        "study-009": [],
+        "study-027": [],
+        "study-010": [],
+        "study-031": [],
+        "study-071": [],
+        "study-076": [],
+        "study-028": [],
+        "study-012": [],
+        "study-039": [],
+        "study-007": [],
+        "study-060": [],
+        "study-043": [],
+        "study-080": [],
+        "study-022": [],
+        "study-077": [],
+        "study-042": [],
+        "study-019": [],
+        "study-082": [],
+        "study-050": [],
+        "study-084": [],
+        "study-017": [],
+        "study-001": [],
+        "study-091": [],
+        "study-090": [],
+        "study-003": [],
+        "study-075": [],
+        "study-045": [],
+        "study-036": [],
+        "study-023": [],
+        "study-005": [],
+        "study-092": [],
+        "study-026": [],
+        "study-025": [],
+        "study-030": [],
+        "study-070": [],
+        "study-061": [],
+        "study-058": [],
+        "study-040": [],
+        "study-074": [],
+        "study-047": [],
+        "study-064": [],
+        "study-057": [],
+        "study-015": [],
+        "study-085": [],
+        "study-052": [],
+        "study-049": [],
+        "study-035": [],
+        "study-063": [],
+        "study-053": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-037",
+          "study-086",
+          "study-013",
+          "study-009",
+          "study-027",
+          "study-066",
+          "study-010",
+          "study-031",
+          "study-071",
+          "study-076",
+          "study-028",
+          "study-012",
+          "study-018",
+          "study-039",
+          "study-007",
+          "study-060",
+          "study-043",
+          "study-065",
+          "study-080",
+          "study-022",
+          "study-077",
+          "study-042",
+          "study-019",
+          "study-082",
+          "study-050",
+          "study-084",
+          "study-017",
+          "study-001",
+          "study-091",
+          "study-090",
+          "study-003",
+          "study-075",
+          "study-045",
+          "study-079",
+          "study-036",
+          "study-023",
+          "study-005",
+          "study-092",
+          "study-026",
+          "study-025",
+          "study-030",
+          "study-070",
+          "study-061",
+          "study-058",
+          "study-040",
+          "study-074",
+          "study-047",
+          "study-064",
+          "study-057",
+          "study-015",
+          "study-085",
+          "study-052",
+          "study-049",
+          "study-035",
+          "study-063",
+          "study-053"
+        ],
+        "score_margin": [
+          "study-013",
+          "study-037",
+          "study-086",
+          "study-009",
+          "study-027",
+          "study-066",
+          "study-010",
+          "study-031",
+          "study-071",
+          "study-076",
+          "study-028",
+          "study-012",
+          "study-018",
+          "study-039",
+          "study-007",
+          "study-060",
+          "study-043",
+          "study-065",
+          "study-080",
+          "study-022",
+          "study-077",
+          "study-042",
+          "study-019",
+          "study-082",
+          "study-050",
+          "study-084",
+          "study-017",
+          "study-001",
+          "study-091",
+          "study-090",
+          "study-003",
+          "study-075",
+          "study-045",
+          "study-079",
+          "study-036",
+          "study-023",
+          "study-005",
+          "study-092",
+          "study-026",
+          "study-025",
+          "study-030",
+          "study-070",
+          "study-061",
+          "study-058",
+          "study-040",
+          "study-074",
+          "study-047",
+          "study-064",
+          "study-057",
+          "study-015",
+          "study-085",
+          "study-052",
+          "study-049",
+          "study-035",
+          "study-063",
+          "study-053"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-003",
+          "study-018",
+          "study-019",
+          "study-037",
+          "study-065",
+          "study-066"
+        ]
+      }
+    },
+    "data-scientist": {
+      "shortlist": [
+        "study-013",
+        "study-065",
+        "study-028",
+        "study-086",
+        "study-018"
+      ],
+      "switched_on_omission": {
+        "study-013": [],
+        "study-065": [],
+        "study-028": [],
+        "study-086": [],
+        "study-018": [
+          1,
+          3
+        ],
+        "study-076": [
+          3
+        ],
+        "study-027": [
+          1
+        ],
+        "study-079": [],
+        "study-066": [],
+        "study-045": [],
+        "study-084": [],
+        "study-019": [],
+        "study-005": [],
+        "study-082": [],
+        "study-060": [],
+        "study-092": [],
+        "study-070": [],
+        "study-071": [],
+        "study-075": [],
+        "study-011": [],
+        "study-061": [],
+        "study-029": [],
+        "study-003": [],
+        "study-034": [],
+        "study-083": [],
+        "study-049": [],
+        "study-008": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-018",
+          "study-076",
+          "study-027",
+          "study-079",
+          "study-086",
+          "study-028",
+          "study-066",
+          "study-065",
+          "study-045",
+          "study-084",
+          "study-019",
+          "study-005",
+          "study-082",
+          "study-060",
+          "study-013",
+          "study-092",
+          "study-070",
+          "study-071",
+          "study-075",
+          "study-011",
+          "study-061",
+          "study-029",
+          "study-003",
+          "study-034",
+          "study-083",
+          "study-049",
+          "study-008"
+        ],
+        "score_margin": [
+          "study-018",
+          "study-076",
+          "study-027",
+          "study-079",
+          "study-086",
+          "study-028",
+          "study-066",
+          "study-065",
+          "study-045",
+          "study-084",
+          "study-019",
+          "study-005",
+          "study-082",
+          "study-060",
+          "study-013",
+          "study-092",
+          "study-070",
+          "study-071",
+          "study-075",
+          "study-011",
+          "study-061",
+          "study-029",
+          "study-003",
+          "study-034",
+          "study-083",
+          "study-049",
+          "study-008"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-076",
+          "study-086"
+        ]
+      }
+    },
+    "devops-engineer": {
+      "shortlist": [
+        "study-069",
+        "study-043",
+        "study-032",
+        "study-067",
+        "study-048"
+      ],
+      "switched_on_omission": {
+        "study-069": [],
+        "study-043": [],
+        "study-032": [
+          16,
+          21
+        ],
+        "study-067": [
+          14,
+          15
+        ],
+        "study-048": [
+          1,
+          2,
+          9,
+          11,
+          13,
+          15
+        ],
+        "study-007": [
+          1,
+          2,
+          15,
+          21
+        ],
+        "study-062": [
+          14,
+          16
+        ],
+        "study-059": [
+          11,
+          15
+        ],
+        "study-004": [
+          13
+        ],
+        "study-081": [],
+        "study-037": [
+          9
+        ],
+        "study-075": [],
+        "study-009": [],
+        "study-068": [],
+        "study-031": [],
+        "study-012": [],
+        "study-077": [],
+        "study-091": [],
+        "study-025": [],
+        "study-050": [],
+        "study-030": [],
+        "study-064": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-048",
+          "study-007",
+          "study-062",
+          "study-067",
+          "study-059",
+          "study-032",
+          "study-004",
+          "study-037",
+          "study-081",
+          "study-043",
+          "study-075",
+          "study-069",
+          "study-009",
+          "study-068",
+          "study-031",
+          "study-012",
+          "study-077",
+          "study-091",
+          "study-025",
+          "study-050",
+          "study-030",
+          "study-064"
+        ],
+        "score_margin": [
+          "study-007",
+          "study-048",
+          "study-062",
+          "study-067",
+          "study-059",
+          "study-004",
+          "study-032",
+          "study-081",
+          "study-037",
+          "study-043",
+          "study-075",
+          "study-069",
+          "study-009",
+          "study-068",
+          "study-031",
+          "study-012",
+          "study-077",
+          "study-091",
+          "study-025",
+          "study-050",
+          "study-030",
+          "study-064"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-007",
+          "study-048",
+          "study-059",
+          "study-067",
+          "study-069",
+          "study-075"
+        ]
+      }
+    },
+    "full-stack-ai-engineer": {
+      "shortlist": [
+        "study-079",
+        "study-031",
+        "study-065",
+        "study-009",
+        "study-039"
+      ],
+      "switched_on_omission": {
+        "study-079": [],
+        "study-031": [],
+        "study-065": [],
+        "study-009": [
+          13,
+          14,
+          20,
+          23,
+          25
+        ],
+        "study-039": [
+          4,
+          7,
+          13,
+          16,
+          20,
+          21,
+          23,
+          24,
+          25,
+          28
+        ],
+        "study-066": [
+          4,
+          7,
+          14,
+          16,
+          20,
+          23,
+          24,
+          28
+        ],
+        "study-086": [
+          20,
+          21,
+          23,
+          25
+        ],
+        "study-037": [
+          25
+        ],
+        "study-018": [
+          13
+        ],
+        "study-076": [
+          13
+        ],
+        "study-013": [],
+        "study-012": [],
+        "study-050": [],
+        "study-082": [],
+        "study-022": [],
+        "study-044": [],
+        "study-077": [],
+        "study-072": [],
+        "study-017": [],
+        "study-042": [],
+        "study-028": [],
+        "study-001": [],
+        "study-080": [],
+        "study-060": [],
+        "study-036": [],
+        "study-089": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-039",
+          "study-066",
+          "study-009",
+          "study-086",
+          "study-037",
+          "study-018",
+          "study-076",
+          "study-013",
+          "study-012",
+          "study-050",
+          "study-082",
+          "study-065",
+          "study-022",
+          "study-031",
+          "study-044",
+          "study-077",
+          "study-072",
+          "study-017",
+          "study-079",
+          "study-042",
+          "study-028",
+          "study-001",
+          "study-080",
+          "study-060",
+          "study-036",
+          "study-089"
+        ],
+        "score_margin": [
+          "study-039",
+          "study-066",
+          "study-086",
+          "study-037",
+          "study-018",
+          "study-076",
+          "study-013",
+          "study-012",
+          "study-009",
+          "study-050",
+          "study-082",
+          "study-065",
+          "study-022",
+          "study-031",
+          "study-044",
+          "study-077",
+          "study-072",
+          "study-017",
+          "study-079",
+          "study-042",
+          "study-028",
+          "study-001",
+          "study-080",
+          "study-060",
+          "study-036",
+          "study-089"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [
+          "study-039",
+          "study-066"
+        ],
+        "deepseek": [
+          "study-009",
+          "study-017",
+          "study-039",
+          "study-050",
+          "study-079",
+          "study-086"
+        ]
+      }
+    },
+    "ml-engineer": {
+      "shortlist": [
+        "study-065",
+        "study-013",
+        "study-018",
+        "study-079",
+        "study-076"
+      ],
+      "switched_on_omission": {
+        "study-065": [],
+        "study-013": [],
+        "study-018": [],
+        "study-079": [
+          14
+        ],
+        "study-076": [
+          1,
+          7,
+          16
+        ],
+        "study-086": [
+          7,
+          16
+        ],
+        "study-027": [
+          1,
+          14
+        ],
+        "study-028": [],
+        "study-054": [],
+        "study-012": [],
+        "study-049": [],
+        "study-091": [],
+        "study-033": [],
+        "study-074": [],
+        "study-089": [],
+        "study-063": [],
+        "study-041": [],
+        "study-008": [],
+        "study-070": [],
+        "study-034": [],
+        "study-036": [],
+        "study-040": [],
+        "study-075": [],
+        "study-015": [],
+        "study-056": [],
+        "study-078": [],
+        "study-057": [],
+        "study-046": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-076",
+          "study-086",
+          "study-027",
+          "study-079",
+          "study-028",
+          "study-018",
+          "study-013",
+          "study-065",
+          "study-054",
+          "study-012",
+          "study-049",
+          "study-091",
+          "study-033",
+          "study-074",
+          "study-089",
+          "study-063",
+          "study-041",
+          "study-008",
+          "study-070",
+          "study-034",
+          "study-036",
+          "study-040",
+          "study-075",
+          "study-015",
+          "study-056",
+          "study-078",
+          "study-057",
+          "study-046"
+        ],
+        "score_margin": [
+          "study-076",
+          "study-086",
+          "study-027",
+          "study-079",
+          "study-028",
+          "study-018",
+          "study-013",
+          "study-065",
+          "study-054",
+          "study-012",
+          "study-049",
+          "study-091",
+          "study-033",
+          "study-074",
+          "study-089",
+          "study-063",
+          "study-041",
+          "study-008",
+          "study-070",
+          "study-034",
+          "study-036",
+          "study-040",
+          "study-075",
+          "study-015",
+          "study-056",
+          "study-078",
+          "study-057",
+          "study-046"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [],
+        "deepseek": [
+          "study-076",
+          "study-086"
+        ]
+      }
+    },
+    "systems-infrastructure-engineer": {
+      "shortlist": [
+        "study-017",
+        "study-042",
+        "study-037",
+        "study-001",
+        "study-060"
+      ],
+      "switched_on_omission": {
+        "study-017": [],
+        "study-042": [],
+        "study-037": [
+          2
+        ],
+        "study-001": [
+          3,
+          6,
+          8,
+          20,
+          21,
+          22
+        ],
+        "study-060": [
+          1,
+          9,
+          10,
+          11,
+          13,
+          19,
+          20,
+          21,
+          22
+        ],
+        "study-022": [
+          8,
+          9,
+          10,
+          13,
+          20,
+          21,
+          22
+        ],
+        "study-050": [
+          11,
+          19,
+          20,
+          21
+        ],
+        "study-031": [
+          1,
+          6,
+          22
+        ],
+        "study-012": [
+          3
+        ],
+        "study-080": [
+          2
+        ],
+        "study-009": [],
+        "study-071": [],
+        "study-036": [],
+        "study-039": [],
+        "study-082": [],
+        "study-065": [],
+        "study-013": []
+      },
+      "priority": {
+        "criterion_deletion": [
+          "study-060",
+          "study-022",
+          "study-001",
+          "study-050",
+          "study-031",
+          "study-012",
+          "study-080",
+          "study-037",
+          "study-009",
+          "study-071",
+          "study-036",
+          "study-042",
+          "study-017",
+          "study-039",
+          "study-082",
+          "study-065",
+          "study-013"
+        ],
+        "score_margin": [
+          "study-022",
+          "study-060",
+          "study-050",
+          "study-001",
+          "study-031",
+          "study-012",
+          "study-080",
+          "study-009",
+          "study-071",
+          "study-036",
+          "study-037",
+          "study-042",
+          "study-017",
+          "study-039",
+          "study-082",
+          "study-065",
+          "study-013"
+        ]
+      },
+      "repeat_disagreement": {
+        "jev": [
+          "study-050",
+          "study-060"
+        ],
+        "deepseek": [
+          "study-012",
+          "study-060"
+        ]
+      }
+    }
+  }
+}

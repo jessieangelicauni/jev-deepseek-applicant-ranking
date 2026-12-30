@@ -1,0 +1,193 @@
+{
+  "pairs": 40,
+  "reference_tied_pairs": 5,
+  "rubric_tie_responses_on_reference_ties": 0,
+  "overall": {
+    "n": 140,
+    "agreement": 0.4357142857142857,
+    "mean_selected_probability": 0.7371428571428571,
+    "model_tie_responses": 0
+  },
+  "rubric": {
+    "n": 140,
+    "agreement": 0.5,
+    "mean_selected_probability": 0.638,
+    "model_tie_responses": 11
+  },
+  "rubric_minus_overall_agreement": 0.06428571428571428,
+  "rubric_minus_overall_cv_bootstrap_ci95": [
+    -0.125,
+    0.29310344827586204
+  ],
+  "repeatability": {
+    "overall": {
+      "same": {
+        "n": 80,
+        "agreement": 0.9375,
+        "agreement_cv_bootstrap_ci95": [
+          0.8260597826086956,
+          1.0
+        ]
+      },
+      "swapped": {
+        "n": 160,
+        "agreement": 0.8625,
+        "agreement_cv_bootstrap_ci95": [
+          0.6999528301886792,
+          1.0
+        ]
+      },
+      "same_minus_swapped": {
+        "agreement_difference": 0.07499999999999996,
+        "agreement_cv_bootstrap_ci95": [
+          0.0,
+          0.24600409836065512
+        ]
+      }
+    },
+    "rubric": {
+      "same": {
+        "n": 80,
+        "agreement": 0.9625,
+        "agreement_cv_bootstrap_ci95": [
+          0.865664466130884,
+          1.0
+        ]
+      },
+      "swapped": {
+        "n": 160,
+        "agreement": 0.8375,
+        "agreement_cv_bootstrap_ci95": [
+          0.65,
+          1.0
+        ]
+      },
+      "same_minus_swapped": {
+        "agreement_difference": 0.125,
+        "agreement_cv_bootstrap_ci95": [
+          0.0,
+          0.30772727272727257
+        ]
+      }
+    }
+  },
+  "journal": {
+    "overall": {
+      "attempts_by_status": [
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 160
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T03:22:17.779749+00:00",
+        "2026-12-17T03:22:57.910577+00:00"
+      ],
+      "reported_input_tokens": 450752,
+      "reported_output_tokens": 5280
+    },
+    "rubric": {
+      "attempts_by_status": [
+        {
+          "model": "jev-1.14.0",
+          "status": "ok",
+          "count": 160
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T03:22:17.781511+00:00",
+        "2026-12-17T03:22:59.685614+00:00"
+      ],
+      "reported_input_tokens": 800840,
+      "reported_output_tokens": 6080
+    }
+  },
+  "plans": {
+    "overall": {
+      "scenario": "pair-archived-overall",
+      "roles": [
+        "ai-automation-specialist",
+        "analytics-engineer",
+        "cloud-engineer",
+        "data-analyst",
+        "data-engineer",
+        "data-scientist",
+        "devops-engineer",
+        "full-stack-ai-engineer",
+        "ml-engineer",
+        "systems-infrastructure-engineer"
+      ],
+      "cv_count": 100,
+      "controlled_pairs": 40,
+      "order_repeats": 2,
+      "thresholds": [
+        0.64,
+        0.67,
+        0.7
+      ],
+      "jev": "jev-1.14.0",
+      "deepseek": "deepseek-flash",
+      "dataset_digest": "2d794a268b8b9a0fde5c8711",
+      "encoder_revision": null,
+      "input_digest": "07fbe7154b09dcfe69b5619f"
+    },
+    "rubric": {
+      "scenario": "pair-archived-rubric",
+      "roles": [
+        "ai-automation-specialist",
+        "analytics-engineer",
+        "cloud-engineer",
+        "data-analyst",
+        "data-engineer",
+        "data-scientist",
+        "devops-engineer",
+        "full-stack-ai-engineer",
+        "ml-engineer",
+        "systems-infrastructure-engineer"
+      ],
+      "cv_count": 100,
+      "controlled_pairs": 40,
+      "order_repeats": 2,
+      "thresholds": [
+        0.64,
+        0.67,
+        0.7
+      ],
+      "jev": "jev-1.14.0",
+      "deepseek": "deepseek-flash",
+      "dataset_digest": "2d794a268b8b9a0fde5c8711",
+      "encoder_revision": null,
+      "input_digest": "07fbe7154b09dcfe69b5619f"
+    }
+  },
+  "direct_reference": {
+    "reference_requests": 80,
+    "jev_responses": 160,
+    "agreement_count": 103,
+    "agreement": 0.64375,
+    "agreement_cv_bootstrap_ci95": [
+      0.46621621621621623,
+      0.808841036414566
+    ],
+    "mean_selected_probability": 0.650875,
+    "brier": 0.54225125,
+    "deepseek_tie_responses": 20,
+    "pairs_with_reference_order_disagreement": 21,
+    "journal": {
+      "attempts_by_status": [
+        {
+          "model": "deepseek-flash",
+          "status": "ok",
+          "count": 80
+        }
+      ],
+      "utc_window": [
+        "2026-12-17T07:35:59.203143+00:00",
+        "2026-12-17T07:37:16.819573+00:00"
+      ],
+      "reported_input_tokens": 356209,
+      "reported_output_tokens": 420
+    }
+  }
+}

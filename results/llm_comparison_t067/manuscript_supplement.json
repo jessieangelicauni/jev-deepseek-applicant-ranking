@@ -1,0 +1,127 @@
+{
+  "source_run": "runs/run-t067-r3",
+  "baseline_dir": "results/llm_baseline_t067",
+  "source_sha256": {
+    "scripts/analyze_manuscript_supplement.py": "b1070190ca766ecd5601dba3ae15627e16fdb4a37b020dcfc70c8d4adea15859",
+    "results/llm_baseline_t067/llm_baseline.csv": "0cf61a73345d7c4172450b75917e1242cd183f1e9cf5c7ba10cb56b66c249260",
+    "runs/run-t067-r3/ai-automation-specialist/assessments.json": "98d5ea2828add8382dfc703363b0692992b7b0af231255248d0ce481d63b3fc8",
+    "runs/run-t067-r3/ai-automation-specialist/ranking.json": "a3e50b9c1760e87586937b5132ab3eb1d95e4581817065c03e890764b4a0cd93",
+    "runs/run-t067-r3/analytics-engineer/assessments.json": "e765a4740eac9d99d7e2a2b4447bcf5d778582e2cc44d55476b0186dd9ba2ea3",
+    "runs/run-t067-r3/analytics-engineer/ranking.json": "10f1f545ee5a883a7b2a1ffb6abd4315cb4d9b91c1c75908150f3fb1b7732dce",
+    "runs/run-t067-r3/cloud-engineer/assessments.json": "3f98ff62f71ca4ff503ed155d7c4882dbe3a7bd0d4877419845a2d72ca94a1cf",
+    "runs/run-t067-r3/cloud-engineer/ranking.json": "f061f1fd6190ad3bce6108251cdc24ec38a48e0aa15ef617a52eaeffe6e301bb",
+    "runs/run-t067-r3/data-analyst/assessments.json": "d6afdf368e6d8b585bb8e5321a3a913da407e8031afb2b9e6fe2df0bc3ebcbf8",
+    "runs/run-t067-r3/data-analyst/ranking.json": "ac1c564479209c29629948f6715688d181972e8972be521ad68e00474f41b72e",
+    "runs/run-t067-r3/data-engineer/assessments.json": "b407998008e4dee502d97d2d2620303cc6d1b4ae2f3019b0a7f72878516b7c27",
+    "runs/run-t067-r3/data-engineer/ranking.json": "23dcce85d29774cc8b16fbae61c586c99ff35edf1938d4fa932f942976f2a6b8",
+    "runs/run-t067-r3/data-scientist/assessments.json": "5e03aac4cd2fd2f871410ed829d554a48bb69eb71c0d93e2d6b6da6e340618ac",
+    "runs/run-t067-r3/data-scientist/ranking.json": "62b73c2773c8d944f30f2d374b26b774d61397ae282178e7cf60a55eb175d172",
+    "runs/run-t067-r3/devops-engineer/assessments.json": "b93dc8650cd92ac7dc0619b86a1dd8d1360de02509677a28a164f06cff1ecad9",
+    "runs/run-t067-r3/devops-engineer/ranking.json": "ac3a667b31a5a3ddef11296939ab06502a466a4bd55520a633a22bf1b7024d7d",
+    "runs/run-t067-r3/full-stack-ai-engineer/assessments.json": "f9113d8eb45da6236b1b24b226dbd7ba119a2b80a485f0612ff50fd7452b2016",
+    "runs/run-t067-r3/full-stack-ai-engineer/ranking.json": "a3bb6a301ad3971d3362a55f01f4cef3573e1b8dba87203a3a2346939a65f203",
+    "runs/run-t067-r3/ml-engineer/assessments.json": "830e443ba1130f11c12b485f0d6ae2757378e56b644cb82fd2fa46fd91c4bc4a",
+    "runs/run-t067-r3/ml-engineer/ranking.json": "d483973e6985b41cbfb4b8f45c27f499479c82db42fd77eebc46659c5114b55b",
+    "runs/run-t067-r3/systems-infrastructure-engineer/assessments.json": "1b3f72baed38dd7f460159d5334a19726ede7c6ea549cd6efb43149d2b31ac15",
+    "runs/run-t067-r3/systems-infrastructure-engineer/ranking.json": "9ec04012a7162d8a72fd04949f8dcbcf4e40b1937a5565f83fb39d356b1ce79f"
+  },
+  "n_roles": 10,
+  "seed": 0,
+  "n_bootstrap": 1000,
+  "fisher_pooled": {
+    "jev_hard": {
+      "rho": 0.7857610167072542,
+      "q": 29.478419511212177,
+      "i_squared": 0.6946919085476468,
+      "ci_lo": 0.7261391804950574,
+      "ci_hi": 0.851742132232124,
+      "valid_bootstrap_samples": 999
+    },
+    "jev_prob": {
+      "rho": 0.8197047950800828,
+      "q": 30.086052585271226,
+      "i_squared": 0.700858064563578,
+      "ci_lo": 0.7635459967255321,
+      "ci_hi": 0.9097506417647502,
+      "valid_bootstrap_samples": 999
+    },
+    "jev_final": {
+      "rho": 0.8024700926047358,
+      "q": 24.391521210662717,
+      "i_squared": 0.6310193233841577,
+      "ci_lo": 0.7419597563847365,
+      "ci_hi": 0.8841167372833704,
+      "valid_bootstrap_samples": 999
+    }
+  },
+  "fisher_interpretation": "Descriptive Fisher-z summary weighted by n-3; roles share CVs and an LLM reference.",
+  "equal_pool_size": 10,
+  "n_subsamples": 500,
+  "equal_pool": {
+    "jev_hard": {
+      "mean_rho": 0.7351476427044179,
+      "p05": 0.6590388021893614,
+      "p95": 0.802975696570145
+    },
+    "jev_prob": {
+      "mean_rho": 0.7827790221463722,
+      "p05": 0.7150119712707732,
+      "p95": 0.8434947938605754
+    },
+    "jev_final": {
+      "mean_rho": 0.7580698514266869,
+      "p05": 0.6871354407514538,
+      "p95": 0.8167970416838791
+    }
+  },
+  "subsample_interpretation": "Mean and central 90% of 500 subsample estimates, not a confidence interval.",
+  "pairwise": {
+    "n_decisions": 2202,
+    "n_unique_role_pairs": 734,
+    "excluded_tied_reference_decisions": 414,
+    "agreement": 0.5740236148955495,
+    "mean_probability": 0.7514032697547682,
+    "ece": 0.17737965485921883,
+    "bins": [
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 395,
+        "mean_probability": 0.5469620253164558,
+        "agreement": 0.4936708860759494
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 420,
+        "mean_probability": 0.645595238095238,
+        "agreement": 0.5238095238095238
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 440,
+        "mean_probability": 0.745090909090909,
+        "agreement": 0.5772727272727273
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 521,
+        "mean_probability": 0.842341650671785,
+        "agreement": 0.564299424184261
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 426,
+        "mean_probability": 0.9405868544600937,
+        "agreement": 0.7065727699530516
+      }
+    ],
+    "interpretation": "Pooled repeat decisions against the rubric-based LLM, excluding reference ties. Decisions are dependent and do not establish human calibration."
+  },
+  "within_cluster_pairs_per_repeat": 872,
+  "all_possible_role_pairs_per_repeat": 3352,
+  "mean_repeat_tau": 0.9856798510131844
+}

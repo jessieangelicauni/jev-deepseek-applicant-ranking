@@ -1,0 +1,91 @@
+{
+  "source_run": "runs/run-t067-r3",
+  "jev_model": "jev-1.14.0",
+  "llm_system_prompt_sha256": "e6276e429bbb269efe1e33181de51e098b29d1537ecbb9c7963602649c655cf1",
+  "n_roles": 10,
+  "n_role_candidate_pairs": 231,
+  "n_matched": 231,
+  "roles": {
+    "ai-automation-specialist": {
+      "n_pool": 21,
+      "n_matched": 21,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "7d3095c3dcc609e928fd4a50a0302a386a0173d9e78352cf2213ecda5c7d7088",
+      "jev_request_keys_sha256": "8882d073832cfb39c9d1088f7426820d51e6ceb330b52d6803d8750034afd63e"
+    },
+    "analytics-engineer": {
+      "n_pool": 14,
+      "n_matched": 14,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "188aae0ea35c9206b74dd7a5999b56092c58a88a876871d577137fa144dbeb8c",
+      "jev_request_keys_sha256": "107c538f4406eb511e1507c4a16bc9c63f4fed45fe8724ab22168cd6f59ebb7a"
+    },
+    "cloud-engineer": {
+      "n_pool": 10,
+      "n_matched": 10,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "ada671fbd03a4bb207ab723f33ac6ed7ccf0d4dff628804cf757474b9f4516fb",
+      "jev_request_keys_sha256": "f22acc28ab30b4f7cfc4ad258dff2bc4d3cb84d5a95550cb5cf37575568a8a2c"
+    },
+    "data-analyst": {
+      "n_pool": 10,
+      "n_matched": 10,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "1da88fde97646551d66696f9f6b03fdc08b775648730dc6a02bc240021ba3fbf",
+      "jev_request_keys_sha256": "de3b07bf40d423cad5519175d8f9b057e29ad5ec1b29e39b34f93e2c33a37651"
+    },
+    "data-engineer": {
+      "n_pool": 56,
+      "n_matched": 56,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "29af4063e0e23032e199b4f924591905e1f0754d75331151a3cf31293c87a66e",
+      "jev_request_keys_sha256": "40a4cea23918e8b1b1ed6630d469da68ebf49f8cedf49baa4329238591dbcf8f"
+    },
+    "data-scientist": {
+      "n_pool": 27,
+      "n_matched": 27,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "5e36942a334ba89d3762a055d46119ddfadec8b2ec886eded4f34273fac32075",
+      "jev_request_keys_sha256": "afa9540c024c734ce74fee8c04ad03a24a774e2147ed6aa258b6576af2d7227d"
+    },
+    "devops-engineer": {
+      "n_pool": 22,
+      "n_matched": 22,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "28dec4982c04d422a907376dabbe5323d437e0d158ebb06bd3925b7dc6445fe8",
+      "jev_request_keys_sha256": "97a76653fe9b885768a4fc16dd2df034bd3e9d6aad44ac86ada94d49a1d08bec"
+    },
+    "full-stack-ai-engineer": {
+      "n_pool": 26,
+      "n_matched": 26,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "fa598bf87d33ef12f336e2f216ff19e72ca299e979fa4f8d1d204b93a6fc4c20",
+      "jev_request_keys_sha256": "003201d82cc731e7831a3a8722ad37ea3b5748f44b175b1ab6a4e2bb3811b742"
+    },
+    "ml-engineer": {
+      "n_pool": 28,
+      "n_matched": 28,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "79a156e1264c37a40cb1da839486024a3b682bcd83b005540a30b3db2eccbac0",
+      "jev_request_keys_sha256": "eefd10b7d10dd64fb3471e293344264c6b2d47fadd0a05e792f5c9bc2733660d"
+    },
+    "systems-infrastructure-engineer": {
+      "n_pool": 17,
+      "n_matched": 17,
+      "missing_current_request": [],
+      "mismatched_saved_answers": [],
+      "rubric_sha256": "39fceec8f29c05741e1d0266125da4306fb8fc04620c990f5f784599455ea18a",
+      "jev_request_keys_sha256": "6d46e34e09977a15ac9f488c074d64dcb3279aa458ebabf0ffcbe537643964c3"
+    }
+  },
+  "scope": "Current rubric instructions, label definitions and CV text reproduce the cached Jev request and saved answers. LLM uses these rubric fields and CV text with its text/JSON wrapper."
+}

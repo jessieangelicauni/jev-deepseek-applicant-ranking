@@ -1,0 +1,2101 @@
+{
+  "job_profile_id": "data-analyst",
+  "rankings": [
+    {
+      "rank": 1,
+      "candidate_id": "daniel-adif-nugroho",
+      "final_score": 0.41718750000000004,
+      "criterion_score": 0.40468750000000003,
+      "profile": {
+        "strong": 0.23375,
+        "partial": 0.341875,
+        "none": 0.424375
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.41,
+          "probabilities": {
+            "strong": 0.11,
+            "partial": 0.6,
+            "none": 0.29
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 1.0,
+          "probabilities": {
+            "strong": 1.0,
+            "partial": 0.0,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.54,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.9,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.36,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7999999999999999,
+          "probabilities": {
+            "strong": 0.7,
+            "partial": 0.2,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.65,
+          "probabilities": {
+            "strong": 0.38,
+            "partial": 0.54,
+            "none": 0.08
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.49,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.88,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.71,
+          "probabilities": {
+            "strong": 0.45,
+            "partial": 0.52,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9500000000000001,
+          "probabilities": {
+            "strong": 0.9,
+            "partial": 0.1,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.455,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.89,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.27999999999999997,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.48,
+            "none": 0.48
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "cv-00214",
+      "final_score": 0.36937500000000006,
+      "criterion_score": 0.3818750000000001,
+      "profile": {
+        "strong": 0.16,
+        "partial": 0.44375000000000003,
+        "none": 0.39625
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.28,
+          "probabilities": {
+            "strong": 0.05,
+            "partial": 0.46,
+            "none": 0.49
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.615,
+          "probabilities": {
+            "strong": 0.3,
+            "partial": 0.63,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.3,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.6,
+            "none": 0.4
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.5,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.92,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.17,
+            "none": 0.82
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.82,
+          "probabilities": {
+            "strong": 0.69,
+            "partial": 0.26,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6699999999999999,
+          "probabilities": {
+            "strong": 0.37,
+            "partial": 0.6,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.535,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.81,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.65,
+          "probabilities": {
+            "strong": 0.31,
+            "partial": 0.68,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.735,
+          "probabilities": {
+            "strong": 0.48,
+            "partial": 0.51,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.275,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.55,
+            "none": 0.45
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.26,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.295,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.35,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.2,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.28,
+            "none": 0.66
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "cv-00213",
+      "final_score": 0.29254120879120893,
+      "criterion_score": 0.2962500000000001,
+      "profile": {
+        "strong": 0.098125,
+        "partial": 0.39625,
+        "none": 0.505625
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.37,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6950000000000001,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.55,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.345,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.69,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.12,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.4,
+          "probabilities": {
+            "strong": 0.1,
+            "partial": 0.6,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6100000000000001,
+          "probabilities": {
+            "strong": 0.28,
+            "partial": 0.66,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.53,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.88,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.69,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.66,
+          "probabilities": {
+            "strong": 0.33,
+            "partial": 0.66,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.38,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.28,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.26,
+            "none": 0.59
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.24,
+            "none": 0.73
+          }
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "cv-00272",
+      "final_score": 0.29218749999999993,
+      "criterion_score": 0.2796874999999999,
+      "profile": {
+        "strong": 0.1425,
+        "partial": 0.274375,
+        "none": 0.583125
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.40499999999999997,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.73,
+            "none": 0.23
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.89,
+          "probabilities": {
+            "strong": 0.78,
+            "partial": 0.22,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.97,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.065,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.11,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.685,
+          "probabilities": {
+            "strong": 0.49,
+            "partial": 0.39,
+            "none": 0.12
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.685,
+          "probabilities": {
+            "strong": 0.42,
+            "partial": 0.53,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.13,
+            "none": 0.86
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.745,
+          "probabilities": {
+            "strong": 0.49,
+            "partial": 0.51,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.26,
+            "none": 0.74
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.08,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.16,
+            "none": 0.84
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.145,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.25,
+            "none": 0.73
+          }
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "cv-00270",
+      "final_score": 0.2897802197802197,
+      "criterion_score": 0.2924999999999999,
+      "profile": {
+        "strong": 0.1675,
+        "partial": 0.25,
+        "none": 0.5825
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.585,
+          "probabilities": {
+            "strong": 0.27,
+            "partial": 0.63,
+            "none": 0.1
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.985,
+          "probabilities": {
+            "strong": 0.97,
+            "partial": 0.03,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6,
+          "probabilities": {
+            "strong": 0.21,
+            "partial": 0.78,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.79,
+          "probabilities": {
+            "strong": 0.65,
+            "partial": 0.28,
+            "none": 0.07
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.385,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.71,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.06,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.12,
+            "none": 0.88
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.6950000000000001,
+          "probabilities": {
+            "strong": 0.39,
+            "partial": 0.61,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.30000000000000004,
+          "probabilities": {
+            "strong": 0.14,
+            "partial": 0.32,
+            "none": 0.54
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.13,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.22,
+            "none": 0.76
+          }
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "cv-00284",
+      "final_score": 0.27774038461538464,
+      "criterion_score": 0.275625,
+      "profile": {
+        "strong": 0.13375,
+        "partial": 0.28375,
+        "none": 0.5825
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.995,
+          "probabilities": {
+            "strong": 0.99,
+            "partial": 0.01,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.42500000000000004,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.79,
+            "none": 0.18
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.02,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.04,
+            "none": 0.96
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.7749999999999999,
+          "probabilities": {
+            "strong": 0.6,
+            "partial": 0.35,
+            "none": 0.05
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.48,
+          "probabilities": {
+            "strong": 0.09,
+            "partial": 0.78,
+            "none": 0.13
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.34500000000000003,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.65,
+            "none": 0.33
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.62,
+          "probabilities": {
+            "strong": 0.25,
+            "partial": 0.74,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11499999999999999,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.21,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.11,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.22,
+            "none": 0.78
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.215,
+          "probabilities": {
+            "strong": 0.12,
+            "partial": 0.19,
+            "none": 0.69
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.135,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.21,
+            "none": 0.76
+          }
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "cv-00218",
+      "final_score": 0.2621875,
+      "criterion_score": 0.27468750000000003,
+      "profile": {
+        "strong": 0.08625,
+        "partial": 0.376875,
+        "none": 0.536875
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.46,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.9,
+            "none": 0.09
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.2,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.08,
+            "none": 0.76
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.235,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.47,
+            "none": 0.53
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.47,
+          "probabilities": {
+            "strong": 0.15,
+            "partial": 0.64,
+            "none": 0.21
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.485,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.91,
+            "none": 0.06
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.74,
+            "none": 0.24
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.665,
+          "probabilities": {
+            "strong": 0.33,
+            "partial": 0.67,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.74,
+          "probabilities": {
+            "strong": 0.48,
+            "partial": 0.52,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.19,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.38,
+            "none": 0.62
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.17,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.34,
+            "none": 0.66
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.31,
+          "probabilities": {
+            "strong": 0.19,
+            "partial": 0.24,
+            "none": 0.57
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.075,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.13,
+            "none": 0.86
+          }
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "cv-00205",
+      "final_score": 0.2613839285714286,
+      "criterion_score": 0.26531250000000006,
+      "profile": {
+        "strong": 0.138125,
+        "partial": 0.254375,
+        "none": 0.6075
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.255,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.49,
+            "none": 0.5
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.9650000000000001,
+          "probabilities": {
+            "strong": 0.93,
+            "partial": 0.07,
+            "none": 0.0
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35000000000000003,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.68,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.03,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.06,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "strong",
+          "weight": 1.0,
+          "expected_strength": 0.655,
+          "probabilities": {
+            "strong": 0.46,
+            "partial": 0.39,
+            "none": 0.15
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.68,
+          "probabilities": {
+            "strong": 0.4,
+            "partial": 0.56,
+            "none": 0.04
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.015,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.03,
+            "none": 0.97
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.575,
+          "probabilities": {
+            "strong": 0.16,
+            "partial": 0.83,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.08,
+            "none": 0.92
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.14,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.28,
+            "none": 0.72
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.2,
+            "partial": 0.32,
+            "none": 0.48
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.15,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.22,
+            "none": 0.74
+          }
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "cv-00298",
+      "final_score": 0.24093749999999997,
+      "criterion_score": 0.24093749999999997,
+      "profile": {
+        "strong": 0.011875,
+        "partial": 0.458125,
+        "none": 0.53
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.22,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.44,
+            "none": 0.56
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.405,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.81,
+            "none": 0.19
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.505,
+          "probabilities": {
+            "strong": 0.04,
+            "partial": 0.93,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.185,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.37,
+            "none": 0.63
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.21,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.42,
+            "none": 0.58
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.39,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.72,
+            "none": 0.25
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.01,
+            "partial": 0.85,
+            "none": 0.14
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.36,
+          "probabilities": {
+            "strong": 0.03,
+            "partial": 0.66,
+            "none": 0.31
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.525,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.93,
+            "none": 0.01
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.195,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.39,
+            "none": 0.61
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.35,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.7,
+            "none": 0.3
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.04,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.04,
+            "none": 0.94
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "candidate_id": "cv-00271",
+      "final_score": 0.10156249999999999,
+      "criterion_score": 0.10156249999999999,
+      "profile": {
+        "strong": 0.013125,
+        "partial": 0.176875,
+        "none": 0.81
+      },
+      "criterion_breakdown": [
+        {
+          "requirement": "SQL",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.095,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.19,
+            "none": 0.81
+          }
+        },
+        {
+          "requirement": "Python",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.315,
+          "probabilities": {
+            "strong": 0.02,
+            "partial": 0.59,
+            "none": 0.39
+          }
+        },
+        {
+          "requirement": "R",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "NLP",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.16,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.32,
+            "none": 0.68
+          }
+        },
+        {
+          "requirement": "Social listening",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Topic tagging",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Data pipelines",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.435,
+          "probabilities": {
+            "strong": 0.13,
+            "partial": 0.61,
+            "none": 0.26
+          }
+        },
+        {
+          "requirement": "Statistical analysis",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.055,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.11,
+            "none": 0.89
+          }
+        },
+        {
+          "requirement": "Data visualization",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Tableau",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Dashboard development",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.005,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.01,
+            "none": 0.99
+          }
+        },
+        {
+          "requirement": "Relational databases",
+          "evidence_strength": "partial",
+          "weight": 0.5,
+          "expected_strength": 0.515,
+          "probabilities": {
+            "strong": 0.06,
+            "partial": 0.91,
+            "none": 0.03
+          }
+        },
+        {
+          "requirement": "Data storytelling",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.01,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.02,
+            "none": 0.98
+          }
+        },
+        {
+          "requirement": "Marketing analytics",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Social media measurement",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.0,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.0,
+            "none": 1.0
+          }
+        },
+        {
+          "requirement": "Data mining",
+          "evidence_strength": "none",
+          "weight": 0.0,
+          "expected_strength": 0.025,
+          "probabilities": {
+            "strong": 0.0,
+            "partial": 0.05,
+            "none": 0.95
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "repeat_consistency": 0.875,
+    "n_repeats": 3,
+    "pair_winners": {
+      "cv-00214||daniel-adif-nugroho": [
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho",
+        "daniel-adif-nugroho"
+      ],
+      "cv-00213||cv-00270": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00213||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00213||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00213||cv-00218": [
+        "cv-00213",
+        "cv-00213",
+        "cv-00213"
+      ],
+      "cv-00205||cv-00213": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ],
+      "cv-00270||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00270||cv-00284": [
+        "cv-00270",
+        "cv-00270",
+        "cv-00284"
+      ],
+      "cv-00218||cv-00270": [
+        "cv-00270",
+        "cv-00270",
+        "cv-00270"
+      ],
+      "cv-00205||cv-00270": [
+        "cv-00270",
+        "cv-00205",
+        "cv-00270"
+      ],
+      "cv-00272||cv-00284": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00218||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00205||cv-00272": [
+        "cv-00272",
+        "cv-00272",
+        "cv-00272"
+      ],
+      "cv-00218||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00205||cv-00284": [
+        "cv-00284",
+        "cv-00284",
+        "cv-00284"
+      ],
+      "cv-00205||cv-00218": [
+        "cv-00205",
+        "cv-00205",
+        "cv-00205"
+      ]
+    },
+    "pair_confidences": {
+      "cv-00214||daniel-adif-nugroho": [
+        0.75,
+        0.7,
+        0.63
+      ],
+      "cv-00213||cv-00270": [
+        0.56,
+        0.55,
+        0.51
+      ],
+      "cv-00213||cv-00272": [
+        0.9,
+        0.83,
+        0.8
+      ],
+      "cv-00213||cv-00284": [
+        0.63,
+        0.65,
+        0.68
+      ],
+      "cv-00213||cv-00218": [
+        0.7,
+        0.69,
+        0.7
+      ],
+      "cv-00205||cv-00213": [
+        0.57,
+        0.5,
+        0.5
+      ],
+      "cv-00270||cv-00272": [
+        0.77,
+        0.92,
+        0.76
+      ],
+      "cv-00270||cv-00284": [
+        0.58,
+        0.61,
+        0.66
+      ],
+      "cv-00218||cv-00270": [
+        0.67,
+        0.69,
+        0.71
+      ],
+      "cv-00205||cv-00270": [
+        0.58,
+        0.67,
+        0.57
+      ],
+      "cv-00272||cv-00284": [
+        0.83,
+        0.82,
+        0.7
+      ],
+      "cv-00218||cv-00272": [
+        0.88,
+        0.91,
+        0.91
+      ],
+      "cv-00205||cv-00272": [
+        0.85,
+        0.85,
+        0.82
+      ],
+      "cv-00218||cv-00284": [
+        0.88,
+        0.9,
+        0.89
+      ],
+      "cv-00205||cv-00284": [
+        0.58,
+        0.72,
+        0.72
+      ],
+      "cv-00205||cv-00218": [
+        0.74,
+        0.62,
+        0.66
+      ]
+    },
+    "per_repeat_rankings": [
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00272",
+        "cv-00213",
+        "cv-00270",
+        "cv-00284",
+        "cv-00205",
+        "cv-00218",
+        "cv-00298",
+        "cv-00271"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00213",
+        "cv-00272",
+        "cv-00270",
+        "cv-00284",
+        "cv-00218",
+        "cv-00205",
+        "cv-00298",
+        "cv-00271"
+      ],
+      [
+        "daniel-adif-nugroho",
+        "cv-00214",
+        "cv-00213",
+        "cv-00272",
+        "cv-00270",
+        "cv-00284",
+        "cv-00218",
+        "cv-00205",
+        "cv-00298",
+        "cv-00271"
+      ]
+    ]
+  }
+}

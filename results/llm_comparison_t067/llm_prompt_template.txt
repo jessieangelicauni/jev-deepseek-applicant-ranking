@@ -1,0 +1,21 @@
+SYSTEM PROMPT
+You evaluate a candidate CV against a list of job criteria.
+For EACH criterion, choose one label using that criterion's definitions: "strong", "partial", or "none".
+Judge only on evidence in the CV. Ignore the candidate's name and CV formatting.
+Return JSON only: {"answers": [{"criterion": "<label>", "strength": "strong|partial|none"}]} with one entry per criterion, in order.
+
+USER PROMPT TEMPLATE
+CRITERIA:
+1. {criterion.label}
+   guidance: {criterion.instructions}
+   strong: {criterion.strong}
+   partial: {criterion.partial}
+   none: {criterion.none}
+2. ...
+
+CANDIDATE CV:
+{cv_text}
+
+Each criterion's instructions and strong/partial/none definitions, and the CV text, match the current cached Jev assessment requests. API wrappers differ.
+Scoring: mean(1 for strong, 0.5 for partial, 0 for none); descending order per role.
+Jev hard uses the same scoring. Probability and final pairwise results are secondary.

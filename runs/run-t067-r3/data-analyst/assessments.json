@@ -1,0 +1,1662 @@
+{
+  "cv-00205": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00205",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.49,
+          "none": 0.5
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python, Scala, SQL with track record of building and scaling engineering teams",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.93,
+          "partial": 0.07,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "AI, Hugging Face Endpoints, RAG, NLP, Statistical Modeling, LLM Evaluation, Prompt Engineering",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.68,
+          "none": 0.31
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.06,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.46,
+          "partial": 0.39,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.4,
+          "partial": 0.56,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.83,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.28,
+          "none": 0.72
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.2,
+          "partial": 0.32,
+          "none": 0.48
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.22,
+          "none": 0.74
+        }
+      }
+    ]
+  },
+  "cv-00213": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00213",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.37,
+          "none": 0.62
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python, R with track record of building and scaling engineering teams",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.42,
+          "partial": 0.55,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "Python, R with track record of building and scaling engineering teams",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.69,
+          "none": 0.31
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.12,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.1,
+          "partial": 0.6,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.28,
+          "partial": 0.66,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "Developed data visualization tools using NumPy, used by 50000+ analysts",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.88,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.69,
+          "none": 0.15
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.33,
+          "partial": 0.66,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.38,
+          "none": 0.62
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.22,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.26,
+          "none": 0.59
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.24,
+          "none": 0.73
+        }
+      }
+    ]
+  },
+  "cv-00214": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00214",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.46,
+          "none": 0.49
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Engineering leader with deep technical background in Python, SQL, and Go",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.3,
+          "partial": 0.63,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "R",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.6,
+          "none": 0.4
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "Implemented NLP solution using Computer Vision, processing 50000+ text documents daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.92,
+          "none": 0.04
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.17,
+          "none": 0.82
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.69,
+          "partial": 0.26,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.37,
+          "partial": 0.6,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "Developed data visualization tools using Azure ML, used by 1000+ analysts",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.81,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.31,
+          "partial": 0.68,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.51,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.55,
+          "none": 0.45
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.26,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.35,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.28,
+          "none": 0.66
+        }
+      }
+    ]
+  },
+  "cv-00218": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00218",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "Designed data warehousing solution using SQL, enabling analytics on 1000+ records",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.9,
+          "none": 0.09
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.16,
+          "partial": 0.08,
+          "none": 0.76
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.47,
+          "none": 0.53
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.15,
+          "partial": 0.64,
+          "none": 0.21
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.91,
+          "none": 0.06
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.74,
+          "none": 0.24
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.33,
+          "partial": 0.67,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.48,
+          "partial": 0.52,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.38,
+          "none": 0.62
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.34,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.19,
+          "partial": 0.24,
+          "none": 0.57
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.13,
+          "none": 0.86
+        }
+      }
+    ]
+  },
+  "cv-00270": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00270",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "Implemented ML Model Training Pipeline using SQL, achieving 99.9% uptime and handling 50k+ requests daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.27,
+          "partial": 0.63,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Seasoned software professional with deep expertise in SQL, Go, and Python",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.97,
+          "partial": 0.03,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "NLP Engineer at Uber (2018-07 \u2013 2022-01)",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.21,
+          "partial": 0.78,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.65,
+          "partial": 0.28,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.71,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.12,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.39,
+          "partial": 0.61,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.14,
+          "partial": 0.32,
+          "none": 0.54
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.22,
+          "none": 0.76
+        }
+      }
+    ]
+  },
+  "cv-00271": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00271",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.19,
+          "none": 0.81
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.59,
+          "none": 0.39
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.32,
+          "none": 0.68
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.13,
+          "partial": 0.61,
+          "none": 0.26
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.11,
+          "none": 0.89
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.91,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      }
+    ]
+  },
+  "cv-00272": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00272",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "Built ML model serving infrastructure using SQL, handling 100000+ predictions/day",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.73,
+          "none": 0.23
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Implemented A/B testing framework using Python, running 100+ experiments",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.78,
+          "partial": 0.22,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "Implemented NLP solution using Go, processing 100+ text documents daily",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.97,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.03,
+          "none": 0.97
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.11,
+          "none": 0.88
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.49,
+          "partial": 0.39,
+          "none": 0.12
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.42,
+          "partial": 0.53,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.08,
+          "none": 0.92
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.13,
+          "none": 0.86
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.49,
+          "partial": 0.51,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.26,
+          "none": 0.74
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.16,
+          "none": 0.84
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.02,
+          "none": 0.98
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.25,
+          "none": 0.73
+        }
+      }
+    ]
+  },
+  "cv-00284": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00284",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Seasoned software professional with deep expertise in Python, MATLAB, and OpenCV",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.99,
+          "partial": 0.01,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "NLP Engineer at Figma 2023-04 \u2013 Present",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.79,
+          "none": 0.18
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.04,
+          "none": 0.96
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.6,
+          "partial": 0.35,
+          "none": 0.05
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.78,
+          "none": 0.13
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.65,
+          "none": 0.33
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.25,
+          "partial": 0.74,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.21,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.34,
+          "none": 0.66
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.22,
+          "none": 0.78
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.12,
+          "partial": 0.19,
+          "none": 0.69
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.21,
+          "none": 0.76
+        }
+      }
+    ]
+  },
+  "cv-00298": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "cv-00298",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.44,
+          "none": 0.56
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Python",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.81,
+          "none": 0.19
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "Developed OKR tracking using R, achieving 46% of quarterly goals",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.93,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.01,
+          "none": 0.99
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.37,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.42,
+          "none": 0.58
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.72,
+          "none": 0.25
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "Led product development using Tableau, launching features used by 100000+ users",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.85,
+          "none": 0.14
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.03,
+          "partial": 0.66,
+          "none": 0.31
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.06,
+          "partial": 0.93,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.39,
+          "none": 0.61
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.7,
+          "none": 0.3
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.02,
+          "partial": 0.04,
+          "none": 0.94
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.05,
+          "none": 0.95
+        }
+      }
+    ]
+  },
+  "daniel-adif-nugroho": {
+    "job_profile_id": "data-analyst",
+    "candidate_id": "daniel-adif-nugroho",
+    "evaluations": [
+      {
+        "requirement": "SQL",
+        "evidence": "Contributed to ETL process design, collecting and integrating data from AS400, Excel, and SQL sources",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.11,
+          "partial": 0.6,
+          "none": 0.29
+        }
+      },
+      {
+        "requirement": "Python",
+        "evidence": "Results-driven Digital Transformation Engineer with 4+ years at PT Mattel Indonesia, specializing in Python-",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 1.0,
+          "partial": 0.0,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "R",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "NLP",
+        "evidence": "Applied NLP techniques to analyze unstructured text from daily gemba reports, identifying recurring",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.09,
+          "partial": 0.9,
+          "none": 0.01
+        }
+      },
+      {
+        "requirement": "Social listening",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Topic tagging",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.36,
+          "none": 0.63
+        }
+      },
+      {
+        "requirement": "Data pipelines",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.7,
+          "partial": 0.2,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Statistical analysis",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.38,
+          "partial": 0.54,
+          "none": 0.08
+        }
+      },
+      {
+        "requirement": "Data visualization",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.05,
+          "partial": 0.88,
+          "none": 0.07
+        }
+      },
+      {
+        "requirement": "Tableau",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Dashboard development",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.45,
+          "partial": 0.52,
+          "none": 0.03
+        }
+      },
+      {
+        "requirement": "Relational databases",
+        "evidence": "",
+        "evidence_strength": "strong",
+        "probabilities": {
+          "strong": 0.9,
+          "partial": 0.1,
+          "none": 0.0
+        }
+      },
+      {
+        "requirement": "Data storytelling",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.01,
+          "partial": 0.89,
+          "none": 0.1
+        }
+      },
+      {
+        "requirement": "Marketing analytics",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Social media measurement",
+        "evidence": "",
+        "evidence_strength": "none",
+        "probabilities": {
+          "strong": 0.0,
+          "partial": 0.0,
+          "none": 1.0
+        }
+      },
+      {
+        "requirement": "Data mining",
+        "evidence": "",
+        "evidence_strength": "partial",
+        "probabilities": {
+          "strong": 0.04,
+          "partial": 0.48,
+          "none": 0.48
+        }
+      }
+    ]
+  }
+}

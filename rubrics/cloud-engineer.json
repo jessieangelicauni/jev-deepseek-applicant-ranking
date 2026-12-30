@@ -1,0 +1,163 @@
+{
+  "input_hash": "b39a97386e2d98bc",
+  "value": {
+    "id": "cloud-engineer",
+    "raw_text": "Software Engineer (L4) - Cloud Network Engineering\n\nNetflix is one of the world's leading entertainment services, with 283 million paid memberships in over 190 countries enjoying TV series, films and games across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time.\n\nThe Cloud Network Engineering team’s goal is to create network architectures that can readily evolve with the needs of our product services and initiatives. We achieve this goal by developing tools and services that improve network availability, scale, performance, and security. Our domain ownership is divided into two high-level segments: Cloud Network (network infrastructure) and Host Networking (the network stack). Our goals are to scale streaming services and support our expanded business use cases of Studio, Gaming, and Animation. We deliver on these goals via our mission to evolve, manage, optimize, and scale the network on Netflix’s compute infrastructure.\n\nMust Have Skills & Experience\n\n\nExperience developing solutions using cloud-native technologies and frameworks, with a strong focus on scalability and resilience.\nExpertise in cloud networking, particularly within AWS, including VPC design, subnetting, security groups, and routing.\nExperience with C++, Go, Python, or similar object-oriented programming languages and a demonstrated ability to write clean, maintainable, and efficient code.\nSolid understanding of networking fundamentals across layers L2 to L7, including knowledge of network protocols, and troubleshooting in production environments.\nA deep commitment to continuous learning, coupled with a pragmatic approach to thinking and the ability to navigate ambiguous areas and break down complex problems.\nA passion for technology combined with the ability to navigate ambiguous areas, breaking down complex problems into actionable solutions.\n\n\nNice To Have Skills\n\n\nExperience with container and orchestration technologies such as Docker and Kubernetes.\nExperience building and operating microservices within a highly reliable and distributed systems environment.\nDemonstrated ability to ensure service resilience and scalability.\nFamiliarity with Temporal or similar workflow orchestration tools for managing complex application workflows and ensuring fault-tolerant service execution.\n\n\nWhat You’ll Be Doing In This Role\n\n\nBalancing bias to action with the ability to make well-informed bets.\nEngaging directly with end engineering users to understand their needs and improve their experience.\nUnderstanding and solving business needs at scale with high-quality solutions.\nLeaning into proactiveness and effective communication in pursuit of cross-functional alignment.\nWriting and maintaining code to solve complex network problems, automate network configuration, and streamline management processes, enhancing the overall efficiency and reliability of our network infrastructure.\nContributing to the design and architecture of network components, including VPCs, load balancers, network gateways, and IPv6 configurations, ensuring they meet the evolving needs of the platform.\nEngaging directly with end engineering users to understand their needs and continuously improve their experience with our network solutions.\nUnderstanding and addressing business needs at scale, delivering high-quality solutions that align with our organizational goals and strategy.\n\n\nYou Will Be Successful In The Role If\n\n\nYou thrive in ambiguity; complex and fuzzy requirements are more common than clearly defined customer expectations.\nYou take incremental steps toward solving big problems; test and learn approaches work better than heads down development.\nYou are independent and self driven; progress is often self-directed by teams & individuals;\nYou’ve read about Netflix’s culture and think you would thrive here.\n\n\nHere are a few recent talks and posts from members of the team to highlight the work we do:\n\n\nHow Netflix is able to enrich VPC Flow logs\nHow Netflix is using IPv6 to enable hyperscale networking\nNATless IPv6/IPv4 Address Translation\n\n\nOur compensation structure consists solely of an annual salary; we do not have bonuses. You choose each year how much of your compensation you want in salary versus stock options. To determine your personal top-of-market compensation, we rely on market indicators and consider your specific job family, background, skills, and experience to determine your compensation in the market range. The range for this role is $100,000 - $720,000.\n\nNetflix provides comprehensive benefits including Health Plans, Mental Health support, a 401(k) Retirement Plan with employer match, Stock Option Program, Disability Programs, Health Savings and Flexible Spending Accounts, Family-forming benefits, and Life and Serious Injury Benefits. We also offer paid leave of absence programs. Full-time hourly employees accrue 35 days annually for paid time off to be used for vacation, holidays, and sick paid time off. Full-time salaried employees are immediately entitled to flexible time off. See more details about our Benefits here.\n\nNetflix has a unique culture and environment. Learn more here.\n\nInclusion is a Netflix value and we strive to host a meaningful interview experience for all candidates. If you want an accommodation/adjustment for a disability or any other reason during the hiring process, please send a request to your recruiting partner.\n\nWe are an equal-opportunity employer and celebrate diversity, recognizing that diversity builds stronger teams. We approach diversity and inclusion seriously and thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex, sexual orientation, gender, gender identity or expression, age, disability, medical condition, pregnancy, genetic makeup, marital status, or military service.\n\nJob is open for no less than 7 days and will be removed when the position is filled.",
+    "technical_skills": [
+      "AWS",
+      "VPC Design",
+      "Subnetting",
+      "Security Groups",
+      "Routing",
+      "Load Balancers",
+      "Network Gateways",
+      "IPv6",
+      "C++",
+      "Go",
+      "Python",
+      "Network Protocols",
+      "Production Troubleshooting",
+      "Network Automation",
+      "Docker",
+      "Kubernetes",
+      "Microservices",
+      "Distributed Systems",
+      "Temporal"
+    ],
+    "evaluation_criteria": [
+      {
+        "label": "AWS",
+        "instructions": "Look for hands-on AWS ownership in production, especially networking-adjacent services. Strong candidates should show scale, failure-mode reasoning, and operational responsibility rather than a list of service names.",
+        "strong": "Owned AWS networking or infrastructure in production at meaningful scale, with multi-account/VPC exposure and operational tradeoffs.",
+        "partial": "Used several AWS services in application or development contexts, but with limited evidence of network ownership or scale.",
+        "none": "No AWS experience, or only course-level exposure."
+      },
+      {
+        "label": "VPC Design",
+        "instructions": "Assess whether the candidate has designed VPC layouts, not merely used existing ones. Favor evidence of account segmentation, peering/transit choices, and operational consequences.",
+        "strong": "Designed or significantly evolved production VPC topologies, including account segmentation, peering/transit, and failure-domain tradeoffs.",
+        "partial": "Edited existing VPCs or followed established subnet layouts, but did not lead topology decisions.",
+        "none": "No evidence of VPC design or cloud network layout."
+      },
+      {
+        "label": "Subnetting",
+        "instructions": "Judge CIDR and address-planning ability in cloud environments. Strong evidence includes non-overlapping allocations that support growth and multi-VPC connectivity.",
+        "strong": "Planned CIDR allocations across large multi-VPC or multi-account environments, avoiding overlaps and supporting growth and IPv6.",
+        "partial": "Configured subnets within a pre-existing address plan and understands basic CIDR concepts.",
+        "none": "Cannot demonstrate subnet or address-planning experience."
+      },
+      {
+        "label": "Security Groups",
+        "instructions": "Look for least-privilege network access design in AWS. Strong candidates should show automation, auditing, or incident handling beyond basic rule edits.",
+        "strong": "Authored least-privilege security-group models at scale, including automation, audit practices, or incident response.",
+        "partial": "Managed security groups for applications under guidance or with limited scope.",
+        "none": "No security group or network ACL experience."
+      },
+      {
+        "label": "Routing",
+        "instructions": "Assess cloud routing design and debugging. Strong evidence includes route-table ownership, peering/transit/hybrid routing, and diagnosis of blackholes or asymmetric paths.",
+        "strong": "Designed route tables and cloud routing for production, including peering, transit, or hybrid paths, and diagnosed complex routing failures.",
+        "partial": "Modified route tables or debugged simple routing issues in existing environments.",
+        "none": "No routing experience."
+      },
+      {
+        "label": "Load Balancers",
+        "instructions": "Judge experience with production traffic distribution and health management. Look for ownership of listeners, health checks, TLS, and traffic shifting rather than incidental use.",
+        "strong": "Designed or operated ALB/NLB or equivalent for high-scale production traffic, including health checks, TLS, and traffic shifting.",
+        "partial": "Used load balancers in application deployments with limited design ownership.",
+        "none": "No load balancer experience."
+      },
+      {
+        "label": "Network Gateways",
+        "instructions": "Look for experience with cloud gateway components such as NAT, internet, transit, or VPN gateways. Strong candidates should show HA, scale, and cost tradeoffs.",
+        "strong": "Designed NAT/IGW/TGW/VPN gateway architectures for production, including high availability and scale or cost tradeoffs.",
+        "partial": "Configured gateway components in existing environments under established patterns.",
+        "none": "No gateway configuration or design experience."
+      },
+      {
+        "label": "IPv6",
+        "instructions": "Assess practical IPv6 work in cloud networking. Strong evidence includes dual-stack or IPv6-only design, addressing, routing, and migration planning.",
+        "strong": "Implemented dual-stack or IPv6-only cloud networking, including addressing, routing, and migration considerations.",
+        "partial": "Familiar with IPv6 fundamentals or has done small-scale IPv6 configuration.",
+        "none": "No IPv6 experience or only conceptual awareness."
+      },
+      {
+        "label": "C++",
+        "instructions": "Judge production C++ use in systems or network contexts. Look for concurrency, debugging, and maintainability evidence, not just academic projects.",
+        "strong": "Production C++ work in systems or network services, with evidence of code quality, concurrency, and debugging.",
+        "partial": "Academic or small C++ projects with limited production exposure.",
+        "none": "No C++ experience."
+      },
+      {
+        "label": "Go",
+        "instructions": "Look for Go used in production services, automation, or control-plane tooling. Strong candidates should show idiomatic code, testing, and operational ownership.",
+        "strong": "Production Go work for network automation, services, or control-plane tooling, with idiomatic code and testing.",
+        "partial": "Some Go experience, but not in production network or distributed-system contexts.",
+        "none": "No Go experience."
+      },
+      {
+        "label": "Python",
+        "instructions": "Assess Python for automation and tooling at scale. Favor production scripts or services with APIs, error handling, and maintainability over ad hoc notebooks.",
+        "strong": "Production Python automation or tooling at scale, including APIs, error handling, and maintainability.",
+        "partial": "Python scripts or notebooks used for ad hoc tasks.",
+        "none": "No Python experience."
+      },
+      {
+        "label": "Network Protocols",
+        "instructions": "Judge L2-L7 protocol depth through concrete debugging and design examples. Strong candidates should reason about TCP/IP, DNS, HTTP/TLS, or routing protocols in production.",
+        "strong": "Deep L2-L7 knowledge evidenced by protocol debugging, packet analysis, and production reasoning about TCP/IP, DNS, HTTP/TLS, or BGP.",
+        "partial": "Understands common networking protocols but has limited production debugging depth.",
+        "none": "No meaningful networking protocol knowledge."
+      },
+      {
+        "label": "Production Troubleshooting",
+        "instructions": "Look for incident ownership in production network or cloud environments. Strong evidence includes logs, metrics, packet captures, root-cause analysis, and follow-through.",
+        "strong": "Led production network or cloud incident diagnosis using logs, metrics, packet captures, and root-cause follow-through.",
+        "partial": "Debugged application issues involving some network components, but not as primary network owner.",
+        "none": "No production troubleshooting evidence."
+      },
+      {
+        "label": "Network Automation",
+        "instructions": "Assess whether the candidate has automated safe network changes. Strong evidence includes validation, rollback, observability, and scale rather than one-off scripts.",
+        "strong": "Built automation that safely changes network configuration at scale, with validation, rollback, and observability.",
+        "partial": "Wrote scripts to automate small or repetitive network tasks.",
+        "none": "No network automation experience."
+      },
+      {
+        "label": "Docker",
+        "instructions": "Judge container experience in production or CI contexts. Strong candidates should understand image hygiene, runtime behavior, and container networking basics.",
+        "strong": "Built and operated containerized production services, including image hygiene and container networking considerations.",
+        "partial": "Used Docker locally or in CI with limited production operation.",
+        "none": "No Docker experience."
+      },
+      {
+        "label": "Kubernetes",
+        "instructions": "Assess Kubernetes operational depth, especially networking. Strong evidence includes services, ingress, CNI, and failure-mode handling in production.",
+        "strong": "Operated Kubernetes workloads or networking in production, understanding services, ingress, CNI, and failure modes.",
+        "partial": "Deployed to Kubernetes or used managed clusters with limited networking depth.",
+        "none": "No Kubernetes experience."
+      },
+      {
+        "label": "Microservices",
+        "instructions": "Look for ownership of microservice reliability patterns. Strong candidates should show service discovery, retries, observability, and failure isolation.",
+        "strong": "Designed or operated microservices with service discovery, retries, observability, and failure isolation.",
+        "partial": "Contributed to microservices but did not own reliability or operational patterns.",
+        "none": "No microservices evidence."
+      },
+      {
+        "label": "Distributed Systems",
+        "instructions": "Judge whether the candidate has built for failure and scale. Strong evidence includes fault tolerance, consistency/partition tradeoffs, and operational maturity.",
+        "strong": "Built fault-tolerant distributed systems with explicit handling of consistency, partitions, or failure recovery.",
+        "partial": "Worked in distributed environments but did not design for failure or scale.",
+        "none": "No distributed systems evidence."
+      },
+      {
+        "label": "Temporal",
+        "instructions": "Look for Temporal or comparable workflow orchestration experience. Strong evidence includes fault-tolerant execution, retries, and long-running workflow ownership.",
+        "strong": "Used Temporal or a direct equivalent for fault-tolerant workflows, retries, and long-running orchestration in production.",
+        "partial": "Familiar with workflow orchestration concepts or has used a similar tool lightly.",
+        "none": "No workflow orchestration experience."
+      }
+    ]
+  }
+}
