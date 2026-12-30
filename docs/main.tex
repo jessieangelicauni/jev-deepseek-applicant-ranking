@@ -126,6 +126,8 @@ Hoque et al.\ rank software engineers from 100 LinkedIn profiles scored by exper
 
 All five studies measure how well a system matches human ratings or recorded hiring decisions. Lo et al.\ and Chowdhury et al.\ test several LLMs, but they compare each one with human scores, not with the other models. Yuksel et al.\ track how their ranking settles over 30 iterations, but the rubric is also refined at each iteration. None of the five reports how often two LLMs give an applicant the same label, or how often one LLM repeats its own label under a fixed rubric. The present study measures both, and it follows their effect on the rankings.
 
+A sixth study, a November 2026 preprint, evaluates Jev itself. Ul~Haq et al.\ test Jev, another decision model, and two generative LLMs as CV screeners \cite{ulhaq}. In seven runs on 572 CVs, disagreement among the top five applicants was 2.9\% for Jev and 18.3\% and 29.6\% for the generative models. Jev was also faster and cheaper than both, although candidate names had small but measurable effects on its scores. The study does not include DeepSeek or report how often two models give a CV the same label. The present study adds that comparison for each rubric criterion.
+
 Broader recruitment work uses occupational taxonomies for semantic matching \cite{alonso,rosenberger}, builds screening and retrieval tools \cite{tran,abhishek,chong}, and learns person--job fit or talent-search rankings from historical records \cite{xue,li}. Studies of explainability and bias motivate independent recruiter assessment and subgroup audits \cite{zhang,ip}.
 
 A decision model answers a closed question by assigning probabilities to the allowed options. Wolfe describes how independent questions can share one input prefix \cite{wolfe}. In Fig.~\ref{fig:interface}(a), the CV is that shared input, and Jev returns a label, option probabilities, and a confidence value for each rubric question \cite{almeida,choice}. Of Jev's question types, this study uses Choice, which selects among named options.
@@ -413,6 +415,9 @@ P.~Frazzetto, M.~U. Ul~Haq, F.~Fabris, and A.~Sperduti, ``Graph neural networks 
 
 \bibitem{hoque}
 S.~Hoque, A.~A.~J. Karim, M.~G.~R. Alam, and N.~Gope, ``When LLM meets fuzzy-TOPSIS for personnel selection through automated profile analysis,'' \emph{IEEE Access}, vol.~14, pp.~15778--15794, 2026, doi: 10.1109/ACCESS.2026.3658575.
+
+\bibitem{ulhaq}
+M.~U. Ul~Haq, D.~Rigoni, A.~Sperduti, and F.~Fabris, ``Fast, cheap, and fair? Evaluating decision models,'' 2026, \emph{arXiv:2611.04510}.
 
 \bibitem{alonso}
 R.~Alonso, D.~Dess\'i, A.~Meloni, and D.~Reforgiato~Recupero, ``A novel approach for job matching and skill recommendation using transformers and the O*NET database,'' \emph{Big Data Res.}, vol.~39, Feb.~2025, Art.\ no.~100509, doi: 10.1016/j.bdr.2025.100509.
